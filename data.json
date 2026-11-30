@@ -1,6 +1,466 @@
 {
-  "updated": "2026-11-27T17:56:24+01:00",
+  "updated": "2026-11-30T18:20:00+01:00",
   "editions": [
+    {
+      "date": "2026-11-30",
+      "marketUpdate": {
+        "summary": "Die Erholung stockt auf hohem Niveau: Europa nur leicht im Plus (DAX um 25.500, kaum verändert), Asien dagegen mit Rekorden – Nikkei erstmals über 60.000, KOSPI +6,2 %. Wall Street zum Monatsende leicht fester; Öl bleibt nervös, Anleger warten auf Huang-Anhörung, Eurozone-Inflation und die Fed am 9.12.",
+        "highlights": [
+          "Asien im Chip-Rausch: Der Nikkei 225 schließt erstmals über 60.000 Punkten (60.070,75, +2,3 %), obwohl in Tokio mehr Aktien fielen als stiegen. KOSPI +6,2 % auf 5.221,17, Taiwans Taiex +4,6 %. Kioxia +12,4 %.",
+          "Spanien: Nach dem Wahlsieg von PP und Vox (zusammen absolute Mehrheit, Ende der Ära Sánchez) steigen Banken, weil die PP die Sondersteuer auf Bankgewinne abschaffen will (Santander +0,7 %, BBVA +0,5 %). Telefónica dagegen ca. −1 %.",
+          "Deutschland: Inflation im November nur 2,6 % (Destatis, vorläufig), gedrückt vom Tankrabatt. MTU Aero Engines fällt am Kapitalmarkttag um bis zu 5 %, weil die Ziele für 2030 nur bestätigt und nicht erhöht wurden. Clariant +1 % nach der Übernahme von Ashland (ca. 4,7 Mrd. $)."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "KI- und Chip-Erholung geht weiter, verliert aber in Europa an Schwung: Nach der besten US-Woche seit Langem (S&P 500 +5,6 %) kaufen Anleger in Asien Halbleiter. Gleichzeitig drücken Sorgen um Software (Anthropic-Chef Amodei zum Ersatz klassischer Software) auf Werte wie Salesforce. Ab Dienstag wird Nvidia-Chef Huang im Kongress befragt (Repräsentantenhaus Di., Senat Do.).",
+            "markets": "Halbleiter, Korea/Japan/Taiwan, Nasdaq, Software"
+          },
+          {
+            "scope": "global",
+            "text": "Zinsen: Die Fed dürfte am 9. Dezember um 0,25 Prozentpunkte erhöhen; US-Renditen steigen heute um 2–6 bp, der Dollar-Index nahe 20-Monats-Hoch. EZB-Chefin Lagarde sieht die Inflationsrisiken weiter nach oben gerichtet; der Markt erwartet im Dezember eine Erhöhung.",
+            "markets": "Anleihen, Dollar, Euro, Wachstumsaktien"
+          },
+          {
+            "scope": "global",
+            "text": "Öl: Die OPEC+ beendete ihr Treffen ohne Förderziele für 2027; sieben Förderländer äußern Sorge über Angriffe auf Energieanlagen. Tanker-Angriffe rund um Hormus halten den Preis hoch, trotzdem steuert Öl auf das erste Monatsminus seit Juni zu (Brent laut Investrade ca. −18 % im November).",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Spanien-Wahl: PP und Vox kommen zusammen auf eine absolute Mehrheit. Märkte begrüßen das (IBEX ca. +0,3 bis +0,5 %), vor allem Banken wegen der geplanten Abschaffung der Bankensteuer.",
+            "markets": "Spanien, europäische Banken, Telefónica"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Inflation in Europa uneinheitlich: Deutschland 2,6 % (Tankrabatt), Italien 5,6 % (erwartet 5,7 %). Commerzbank rechnet mit über 3 % in Deutschland, sobald der Rabatt ausläuft. Frankreich: S&P setzt den Ausblick für die Bonität (A+) auf negativ, Aktien reagieren kaum.",
+            "markets": "Euro-Anleihen, Frankreich, EZB-Erwartung"
+          },
+          {
+            "scope": "punktuell",
+            "text": "China/Japan-Daten: Chinas Industrie schrumpft den zweiten Monat (Einkaufsmanagerindex 49,4; unter 50 = Schrumpfung), Japans Industrieproduktion fällt im Oktober um 1,6 % (erwartet +2,1 %). Die Börsen ignorieren das wegen Pekings Stützungsversprechen und der Chip-Rally.",
+            "markets": "China, Japan, Rohstoffe"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Stände um 13:28 Uhr (Dow Jones via finanzen.at), DAX später laut dpa-AFX (15:08) bei ca. 25.477 (+0,1 %); ein undatierter Ticker bei investing.com zeigt am Abend 25.412 (−0,1 %). Schlussstände waren bei Redaktionsschluss nicht bestätigt. FTSE MIB und Stoxx 600: kein Tageswert gefunden.",
+            "indices": [
+              {
+                "n": "DAX (13:28)",
+                "v": "25.499,39",
+                "c": "+0,2 %"
+              },
+              {
+                "n": "MDAX (13:28)",
+                "v": "29.671,79",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "EuroStoxx 50 (13:28)",
+                "v": "6.112,29",
+                "c": "+0,4 %"
+              },
+              {
+                "n": "CAC 40 (13:28)",
+                "v": "8.176,31",
+                "c": "+0,3 %"
+              },
+              {
+                "n": "FTSE 100 (13:28)",
+                "v": "10.720,24",
+                "c": "+0,2 %"
+              },
+              {
+                "n": "SMI (13:28)",
+                "v": "14.884,68",
+                "c": "+0,0 %"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35 (13:28)",
+                "v": "n. v.",
+                "c": "+0,3 %"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Erholung stockt zu Wochenbeginn: DAX pendelt zwischen 25.416 und 25.619 Punkten um den Freitagsschluss (25.441). Gefragt: Chipwerte (STMicro +3,3 bis +3,7 %, ASML +2,8 %, Infineon ca. +2 %), Siemens Energy (+2 bis +3 %) und Minen (Rio Tinto +2,6 %).",
+              "Verlierer: MTU (−2 bis −5 %) nach bloß bestätigten 2030-Zielen, Rheinmetall (−2 bis −3 %) nach gesenkten Mittelfrist-Zielen vom Freitag, Novartis (ca. −2 %) nach gemischten Studiendaten, Wolters Kluwer (−1,3 %) nach Cyberangriff, Commerzbank (−1 bis −2 %).",
+              "Spanien: Banken steigen nach dem Wahlsieg von PP und Vox. Handel und Medien sind die schwächsten Branchen."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände laut AP (ksat.com) und NERO (Yonhap, Focus Taiwan, Kabutan). Hang Seng: RTTNews nennt 22.902,43 (+0,9 %). CSI 300, Shenzhen und Indien: kein Schlusswert gefunden (Nifty 50 früh ca. +1,0 %).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.070,75",
+                "c": "+2,3 %"
+              },
+              {
+                "n": "Topix",
+                "v": "3.878,66",
+                "c": "+1,7 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.674,49",
+                "c": "+1,9 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.877,69",
+                "c": "+0,8 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.221,17",
+                "c": "+6,2 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "41.119,55",
+                "c": "+4,6 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "8.929,00",
+                "c": "+1,1 %"
+              }
+            ],
+            "news": [
+              "Erstmals über 60.000: Der Nikkei steigt mit Chipwerten (Kioxia +12,4 %, Advantest ca. +4,8 %), aber die Breite ist schwach (731 Gewinner, 776 Verlierer im Prime-Segment). BoJ-Chef Ueda hält eine Erhöhung im Dezember offen (Wahrscheinlichkeit laut Modellen ca. 77–86 %).",
+              "Seoul und Taipeh führen die Chip-Rally an; China legt dank Pekings Börsen-Stützungsversprechen zu, obwohl der Industrie-Einkaufsmanagerindex mit 49,4 weiter Schrumpfung zeigt."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand ca. 11:01 Uhr New York = 17:01 Uhr MEZ (Yahoo Finance). Nasdaq 100: kein Kassa-Wert mit Uhrzeit gefunden. Vortagesschluss Freitag 27.11. (verkürzter Handel bis 19 Uhr MEZ) laut Zacks/AP.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:01 MEZ)",
+                "v": "7.322,69",
+                "c": "+0,35 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:01 MEZ)",
+                "v": "24.325,19",
+                "c": "+0,8 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Dow Jones (17:02 MEZ)",
+                "v": "50.825,62",
+                "c": "+0,1 %"
+              },
+              {
+                "n": "S&P 500 Schluss Fr. 27.11.",
+                "v": "7.297,49",
+                "c": "+1,6 %"
+              },
+              {
+                "n": "Nasdaq Composite Schluss Fr. 27.11.",
+                "v": "24.129,50",
+                "c": "+2,3 %"
+              },
+              {
+                "n": "Dow Jones Schluss Fr. 27.11.",
+                "v": "50.774,94",
+                "c": "+1,2 %"
+              }
+            ],
+            "news": [
+              "Leichte Gewinne zum Monatsende nach der besten Woche seit über einem Jahr (S&P 500 +5,6 %, Nasdaq +6,7 %). VIX am Freitag 22,8. Chicago-Einkaufsmanagerindex mit 57,4 klar über den Erwartungen (55,0).",
+              "Gewinner: Marvell ca. +7 %, Seagate und Western Digital ca. +10 %, Tesla ca. +3 % (WSJ: Fusionsgespräche mit SpaceX), Goldman Sachs +2 % (UBS-Kaufempfehlung), Anthropic ca. +8 % auf 91,88 $. Verlierer: Nvidia ca. −1 % vor der Kongress-Befragung, Salesforce −1,3 % (Software-Sorgen).",
+              "Black Friday online ca. 13 Mrd. $ Umsatz (+13 %); für Cyber Monday werden ca. 15 Mrd. $ (+6 %) erwartet."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "3,08 %",
+              "c": "n. v.",
+              "note": "Schluss Freitag 27.11. (aktiencheck); Montagswert nicht gefunden"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,25 %",
+              "c": "−1 bp",
+              "note": "13:45 Uhr (RTTNews via finanzen.at), Vortag 3,27 %"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,76 %",
+              "c": "+6 bp",
+              "note": "Investrade, Vormittag New York"
+            },
+            {
+              "n": "US 10J",
+              "v": "4,97 %",
+              "c": "+3 bis +4 bp",
+              "note": "Investrade 4,968 %, Yahoo ca. 11:00 ET 4,976 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,35 %",
+              "c": "+2 bp",
+              "note": "Investrade"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "ca. 105 bp",
+              "c": "n. v.",
+              "note": "Stand 26./27.11. (aktiencheck/Trading Economics), BTP 10J 4,33 %; OAT 10J 4,74 % (Spread ca. 146 bp)"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,71 %",
+              "c": "n. v.",
+              "note": "Stand 27.11. (Finanzministerium Japan via NERO)"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            }
+          ],
+          "comment": [
+            "Europa: Bundrenditen leicht tiefer (1 bp = 0,01 Prozentpunkte), gestützt von der niedrigen deutschen Inflation (2,6 %). Der Markt preist laut LSEG zwei EZB-Erhöhungen um je 0,25 Prozentpunkte bis Juni 2027 ein, die erste wohl am 17.12. Entscheidend wird die Eurozone-Inflation am Dienstag.",
+            "USA: Kurze Laufzeiten steigen stärker als lange; die Kurve zwischen 2 und 10 Jahren liegt bei nur ca. 0,2 Prozentpunkten. Das spiegelt die erwartete Fed-Erhöhung am 9.12. Der starke Chicago-Index stützt diese Erwartung.",
+            "Peripherie: Der Italien-Aufschlag bleibt mit ca. 105 bp niedrig, Frankreich zahlt mit ca. 146 bp inzwischen deutlich mehr als Italien; S&P hat den Ausblick für Frankreich heute auf negativ gesenkt.",
+            "Japan: Ueda hält die Tür für eine BoJ-Erhöhung im Dezember offen; 10-jährige JGB um 2,7 %. Für Gilts lag kein verlässlicher Tageswert vor."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 89–96 $",
+            "c": "+0,6 bis +1,5 %",
+            "note": "Quellen weichen stark ab (vermutlich verschiedene Kontrakte, der Januar-Kontrakt läuft aus): Dow Jones 96,00 $ (+0,6 %, 13:28), AP 92,19 $ (+1,5 %, früh), investing.com 91,52 $, Investrade 89,02 $"
+          },
+          {
+            "n": "WTI",
+            "v": "ca. 83,4–84,5 $",
+            "c": "+0,4 bis +1,7 %",
+            "note": "Yahoo ca. 11:00 ET 84,21 $ (+1,4 %)"
+          },
+          {
+            "n": "Gold",
+            "v": "ca. 3.644–3.679 $",
+            "c": "−0,4 bis +0,3 %",
+            "note": "Dow Jones 3.643,63 $ (−0,3 %, 13:28), Yahoo 3.664,30 $ (−0,1 %), Investrade 3.678,50 $"
+          },
+          {
+            "n": "Silber",
+            "v": "ca. 43,2–43,7 $",
+            "c": "−0,2 bis −1,2 %",
+            "note": "Dow Jones / investing.com"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Erdgas (US)",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "ca. 1,087–1,091",
+            "c": "−0,3 bis −0,6 %",
+            "note": "13:28 Uhr 1,0906; später 1,0869–1,0886 (investing.com, Investrade)"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "159,56",
+            "c": "+0,0 %",
+            "note": "Investrade; AP früh 159,74"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "104,44",
+            "c": "+0,4 %",
+            "note": "Investrade, nahe 20-Monats-Hoch"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 58.900 $",
+            "c": "ca. −2 %",
+            "note": "Yahoo ca. 11:00 ET; Quellen uneinheitlich"
+          }
+        ],
+        "cfNews": [
+          "Öl bleibt nervös: OPEC+ ohne Förderziele für 2027, Sorge vor Angriffen auf Energieanlagen und Tanker bei Hormus. Trotzdem fällt Brent im November um rund 18 % vom Oktober-Hoch über 110 $.",
+          "Der Dollar steigt in Erwartung der Fed-Erhöhung, der Euro fällt unter 1,09 $ (Niveau wie zuletzt vor ca. 19 Monaten). Gold und Silber geben nach dem kräftigen Freitagssprung leicht nach."
+        ],
+        "tomorrow": [
+          "Dienstag 1.12.: 09:55/10:00 Einkaufsmanagerindizes Industrie Deutschland und Eurozone (final); 11:00 Eurozone-Inflation November (Schnellschätzung) – wichtig für die EZB am 17.12.; 16:00 USA ISM-Index Industrie; im Wochenverlauf US-Stellenangebote (JOLTS).",
+          "Nvidia: Jensen Huang wird ab Dienstag von Ausschüssen des Repräsentantenhauses befragt (nicht öffentlich), Donnerstag 3.12. folgt die Anhörung im Senats-Bankenausschuss.",
+          "Unternehmen Dienstag (nach US-Börsenschluss, ca. 22:00): CrowdStrike, Marvell, MongoDB; im Wochenverlauf Salesforce (Mi. 22:00) und Okta.",
+          "Weitere Woche: Mi 2.12. 14:15 ADP-Arbeitsmarkt; Do 3.12. 16:00 ISM Dienste, 22:05 DAX-Index-Überprüfung; Fr 4.12. 14:30 US-Arbeitsmarktbericht. Danach 9.12. Fed (20:00), 10.12. SNB und US-Inflation, 17.12. EZB (14:15)."
+        ],
+        "sources": [
+          {
+            "t": "dpa-AFX via ariva: Aktien Frankfurt – Erholung stockt zu Wochenbeginn (30.11.)",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-erholung-stockt-zu-wochenbeginn-etwas-12224907"
+          },
+          {
+            "t": "Dow Jones via finanzen.at: Märkte Europa – MTU fallen am Kapitalmarkttag (13:28)",
+            "u": "https://www.finanzen.at/nachrichten/aktien/maerkte-europa-boersen-nur-noch-leicht-im-plus-mtu-fallen-am-kapitalmarkttag-1036808526"
+          },
+          {
+            "t": "Dow Jones via finanzen.at: PP-Wahlsieg in Spanien kommt gut an",
+            "u": "https://www.finanzen.at/nachrichten/aktien/maerkte-europa-erholung-verliert-an-schwung-pp-wahlsieg-in-spanien-kommt-gut-an-1036808157"
+          },
+          {
+            "t": "RTTNews via finanzen.at: DAX Extends Gains On Monday",
+            "u": "https://www.finanzen.at/nachrichten/aktien/dax-extends-gains-on-monday-1036808582"
+          },
+          {
+            "t": "RTTNews via finanzen.at: Positive Trading In European Markets",
+            "u": "https://www.finanzen.at/nachrichten/aktien/positive-trading-in-european-markets-1036808481"
+          },
+          {
+            "t": "dpa-AFX via ariva: Aktien Europa – Rohstoff- und Techwerte gefragt",
+            "u": "https://www.ariva.de/news/aktien-europa-ueberwiegend-moderate-gewinne-rohstoff-und-12224563"
+          },
+          {
+            "t": "dpa-AFX via investing.com: Überblick Konjunktur 30.11.2026, 17 Uhr",
+            "u": "https://de.investing.com/news/economy-news/uberblick-konjunktur-vom-30112026--1700-uhr-3790668"
+          },
+          {
+            "t": "AP via KSAT: Asian markets advance (30.11.)",
+            "u": "https://www.ksat.com/business/2026/11/30/asian-markets-advance-following-last-weeks-recovery-on-wall-street/"
+          },
+          {
+            "t": "NERO: The Nikkei crossed 60,000",
+            "u": "https://nerosignal.substack.com/p/the-nikkei-crossed-60000-more-stocks"
+          },
+          {
+            "t": "RTTNews via finanzen.at: Asian Markets Surge Ahead",
+            "u": "https://www.finanzen.at/nachrichten/aktien/asian-markets-surge-ahead-1036808257"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today, 30.11.2026 (live)",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-090524515.html"
+          },
+          {
+            "t": "Zacks: Stock Market News for Nov 30, 2026",
+            "u": "https://www.zacks.com/stock/news/3036955/stock-market-news-for-nov-30-2026"
+          },
+          {
+            "t": "STL.news: Stock market today 10:30 AM ET",
+            "u": "https://www.stl.news/stock-market-today-november-30-2026-1030-am-et/"
+          },
+          {
+            "t": "Investrade: Mid-Morning Look, 30.11.2026",
+            "u": "https://investrade.com/mid-morning-look-november-30-2026/"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – zwei EZB-Erhöhungen bis Juni im Preis",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-zehnjaehrige-bei-327-prozent-zwei-ezb-zinserhoehungen-bis-juni"
+          },
+          {
+            "t": "aktiencheck: Italien-Anleihen – Abstand zum Bund rund 105 bp",
+            "u": "https://aktiencheck.de/artikel/italien-anleihen-btp-rendite-bei-433-prozent-abstand-zum-bund-nur-rund-105"
+          }
+        ]
+      },
+      "weeklyPicks": true,
+      "ideas": [],
+      "noIdeasNote": "Diese Woche schafft kein Pick die Hürde, zum dritten Mal in Folge. Gesammelt wurden 15 Kandidaten aus der Vorwoche: Zahlen von Dell, Analog Devices, Best Buy, Dick's, Abercrombie & Fitch und HPE; Hochstufungen bei Texas Instruments, Sanofi und Evercore; Insiderkäufe bei Coherent, Bunge, Pampa Energía und Borr Drilling; die Übernahme von Zscaler durch CrowdStrike; dazu Gold. Die meisten scheitern an den harten Ausschlüssen: Kurssprünge über 10 % an einem Tag im Rebound vom 23.11. (Dell, HPE, Texas Instruments, Dick's), offene Übernahmen (Zscaler/CrowdStrike), Chefwechsel (Best Buy) oder Herabstufungen direkt nach den Zahlen (Abercrombie). Bei Bunge, Pampa und Borr Drilling ließen sich Kurs, Schulden und Marktwert nicht aus einer Primärquelle prüfen; Borr ist zudem hoch verschuldet. Die verbleibenden Ideen (siehe unten) sind entweder Teil des Chip- und KI-Themas, in dem die Watchlist schon zu stark steckt, oder haben offene Ereignisse. Das Umfeld spricht ebenfalls für Geduld: Fed und EZB dürften im Dezember erhöhen, der Markt hat in einer Woche +5,6 % gemacht und Nvidia-Chef Huang muss diese Woche vor den Kongress. Lieber keine Idee als eine schwache.",
+      "notPicked": [
+        "Analog Devices (ADI): Stufe 2 und 3. Starke Zahlen am 24.11. (Umsatz Q4 4,37 Mrd. $, +42 %; bereinigter Gewinn je Aktie 4,06 $ statt erwartet 3,89 $; Free Cashflow im Geschäftsjahr 5,45 Mrd. $; Pressemitteilung via EarningsWhispers). Aber: Ausblick nur im Rahmen der Erwartungen, die operative Marge von 52 % liegt auf Zyklus-Hoch (normalisiert wäre die Aktie deutlich teurer), und aktueller Kurs, Marktwert und Kursreaktion ließen sich heute nicht aus einer Primärquelle bestätigen. Zudem hängt ADI am selben Chip-Zyklus wie TTMI, SANM und NVDA in der Watchlist.",
+        "Sanofi (SAN, Paris): Stufe 2, offene Ereignisse. Gute Q3-Zahlen und angehobene Jahresprognose (Geschäfts-Gewinn je Aktie +19,6 %), BNP Exane stuft auf Outperform (Ziel 102 €). Aber: Die neue Chefin Belén Garijo setzt laut Medien auf große Übernahmen (Schlagzeile '41-Milliarden-Wette', Details nicht verifiziert), Tolebrutinib hängt nach einem Ablehnungsschreiben der US-Behörde in der Schwebe, und Santander hat am 27.11. abgestuft. Aktueller Kurs nicht aus Primärquelle bestätigt.",
+        "Coherent (COHR): Stufe 2 und 5. Direktor Stephen Pagliuca kaufte vom 20. bis 24.11. für 49,9 Mio. $ Aktien (Form 4, laut Insider-Auswertung). Starkes Signal, aber die Kaufkurse reichen von 183,70 bis 221,52 $ in wenigen Tagen; ein Tagessprung über 10 % im Rebound vom 23.11. ist wahrscheinlich und nicht ausgeschlossen. Außerdem optische Komponenten für KI-Rechenzentren = derselbe AI-Capex-Treiber wie der bestehende Watchlist-Klumpen.",
+        "Dell Technologies (DELL): Stufe 2. Rekordumsatz und angehobene Prognose am 24.11., aber +20,5 % an einem Tag (23.11.) verletzt die 10-%-Regel; die Gewinnangaben der Quellen widersprechen sich (9,45 $ gegen Konsens 6,55 $, Basis unklar).",
+        "Gold (Edelmetall, z. B. über physisch besicherte ETCs): Stufe 3 und 4. Gold war kürzlich auf einem Einjahrestief; Gegenwind durch die erwarteten Zinserhöhungen von Fed und EZB und einen Dollar nahe 20-Monats-Hoch. Ohne klaren Trend und mit realistischem Schlecht-Szenario (ca. −20 %) liegt der Erwartungswert unter der Hürde von +15 %."
+      ],
+      "trackRecord": {
+        "summary": "3 von 8 Picks liegen vor dem S&P 500 (Trefferquote 38 %): CVS, FUN und RDDT. Durchschnitt seit Aufnahme ca. −11,1 %, relativ zum S&P 500 ca. −5,8 Prozentpunkte. Ehrlich: weiterhin schlecht. Die AI-Hardware-nahen Picks (TTMI, SANM, NVDA, EME) bleiben die großen Verlierer. Basis: Schlusskurse Freitag 27.11. (financialcontent für CVS und IT, Fox Business für RDDT und FUN), TTMI Montag 11:55 ET bzw. Freitagsschluss 63,16 $ (Yahoo), S&P 500 Schluss 27.11. 7.297,49. Für EME, SANM und NVDA fand sich heute kein verlässlicher aktueller Kurs; dort gelten die Werte vom 20.11. (seither haben alle drei mit dem Rebound deutlich zugelegt, die Zahlen sind also zu schlecht). Die S&P-Werte der Aufnahmetage sind aus der Bilanz vom 23.11. zurückgerechnet.",
+        "rows": [
+          {
+            "n": "TTMI (TTM Technologies), seit 02.11.",
+            "v": "−25,7 %",
+            "c": "−22,4 pp",
+            "note": "S&P 500 −3,3 %. Schluss 27.11. 63,16 $; heute 11:55 ET 66,80 $ (+5,8 %). Status: beobachten."
+          },
+          {
+            "n": "EME (EMCOR Group), seit 02.11.",
+            "v": "−12,5 %",
+            "c": "−4,1 pp",
+            "note": "Stand 20.11. (603,32 $), kein aktueller Kurs verifiziert; am 23.11. ca. 647 $. Status: beobachten."
+          },
+          {
+            "n": "RDDT (Reddit), seit 03.11.",
+            "v": "+0,4 %",
+            "c": "+3,9 pp",
+            "note": "S&P 500 −3,6 %. Schluss 27.11. ca. 93,88 $ (Fox Business, Angaben nicht ganz eindeutig). Status: beobachten."
+          },
+          {
+            "n": "IT (Gartner), seit 04.11.",
+            "v": "−8,1 %",
+            "c": "−3,0 pp",
+            "note": "S&P 500 −5,1 %. Schluss 27.11. 186,56 $. Status: beobachten."
+          },
+          {
+            "n": "CVS (CVS Health), seit 05.11.",
+            "v": "+3,4 %",
+            "c": "+4,1 pp",
+            "note": "S&P 500 −0,7 %. Schluss 27.11. 82,61 $. Status: intakt."
+          },
+          {
+            "n": "SANM (Sanmina), seit 10.11.",
+            "v": "−22,0 %",
+            "c": "−13,8 pp",
+            "note": "Stand 20.11. (139,76 $), kein aktueller Kurs verifiziert; am 23.11. ca. 152 $. Status: beobachten."
+          },
+          {
+            "n": "NVDA (NVIDIA), seit 11.11.",
+            "v": "−25,6 %",
+            "c": "−16,3 pp",
+            "note": "Stand 20.11. (ca. 125,53 $), kein aktueller Kurs verifiziert; am 23.11. +31,5 % auf ca. 165,90 $, heute ca. −1 %. Status: beobachten."
+          },
+          {
+            "n": "FUN (Six Flags), seit 12.11.",
+            "v": "+1,3 %",
+            "c": "+5,2 pp",
+            "note": "S&P 500 −3,9 %. Schluss 27.11. 11,30 $ (Fox Business). Status: beobachten."
+          }
+        ]
+      }
+    },
     {
       "date": "2026-11-27",
       "marketUpdate": {
@@ -4938,13 +5398,13 @@
       "name": "TTM Technologies",
       "added": "2026-11-02",
       "priceAdded": 85.0,
-      "lastPrice": 58.85,
-      "lastDate": "2026-11-20",
+      "lastPrice": 66.8,
+      "lastDate": "2026-11-30",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 135,
       "status": "beobachten",
-      "note": "Schluss 20.11. 58,85 $ (financialcontent), −31 % seit Aufnahme und damit unter der Insider-Marke von ca. 62–63 $; heute gegen 18 Uhr MEZ ca. 68,7 $ (+17 %). Neu: Am 20.11. kaufte Direktor Philip Franklin 5.000 Aktien zu 58,40 $ (Form 4); am 16.11. wurden die Sparten Commercial und Aerospace & Defense zusammengelegt. Keine Prognosesenkung. Firmenspezifisch nicht gebrochen, aber voll im AI-Hardware-Sog."
+      "note": "Kurs 30.11. 11:55 Uhr New York 66,80 $ (+5,8 %, Yahoo), Freitagsschluss 63,16 $; −21 bis −26 % seit Aufnahme, 52-Wochen-Spanne 52,66–223,83 $, Marktwert ca. 7,0 Mrd. $. Keine verifizierte Firmenmeldung seit 20.11.; Direktor-Kauf vom 20.11. (58,40 $) liegt jetzt im Plus. Hängt weiter am AI-Hardware-Sentiment."
     },
     {
       "ticker": "EME",
@@ -4957,46 +5417,46 @@
       "fvLow": 830,
       "fvHigh": 900,
       "status": "beobachten",
-      "note": "Schluss 20.11. 603,32 $ (financialcontent), −12 % seit Aufnahme; heute ca. 647 $ (+7 %). Neu: Übernahme von P1 Construction aus eigenen Mitteln (Umsatz ca. 600–650 Mio. $, Abschluss Q1 2027). Prognose 2026 unverändert (bereinigter Gewinn je Aktie 34,50–35,50 $). Kein firmenspezifischer Bruch; hängt am Rechenzentrums-Ausbau."
+      "note": "Kein verlässlicher aktueller Kurs gefunden (Stand 20.11.: 603,32 $; am 23.11. ca. 647 $). Keine neue Firmenmeldung gefunden. Prognose 2026 unverändert; hängt am Rechenzentrums-Ausbau."
     },
     {
       "ticker": "RDDT",
       "name": "Reddit",
       "added": "2026-11-03",
       "priceAdded": 93.55,
-      "lastPrice": 89.91,
-      "lastDate": "2026-11-20",
+      "lastPrice": 93.88,
+      "lastDate": "2026-11-27",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 140,
       "status": "beobachten",
-      "note": "Kurs 20.11. ca. 89,91 $ (15:59 Uhr New York, Fox Business), −4 % seit Aufnahme. Keine neue Firmenmeldung, aber laut Trefis (18.11.) kostet Googles KI-Suchmodus Besucher; die täglichen Nutzer könnten im 4. Quartal deutlich sinken. Status von intakt auf beobachten gesetzt."
+      "note": "Schluss 27.11. ca. 93,88 $ (Fox Business, +2,6 %; Angaben auf der Seite nicht ganz eindeutig), damit wieder knapp über Aufnahmekurs. Am 25.11. nur Steuer-Einbehalte bei Vorstands-Aktien zu 89,88 $, keine Verkäufe am Markt; COO Wong verkaufte am 19.11. ca. 1 Mio. Aktien. Sorge um Google-KI-Suche bleibt."
     },
     {
       "ticker": "IT",
       "name": "Gartner",
       "added": "2026-11-04",
       "priceAdded": 202.92,
-      "lastPrice": 174.49,
-      "lastDate": "2026-11-20",
+      "lastPrice": 186.56,
+      "lastDate": "2026-11-27",
       "currency": "USD",
       "fvLow": 245,
       "fvHigh": 275,
       "status": "beobachten",
-      "note": "Schluss 20.11. 174,49 $ (heygotrade), −14 % seit Aufnahme. Keine neuen Firmendaten; Analysten-Konsens laut Medien inzwischen 'Reduce'. Software und Beratung leiden weiter unter der KI-Disruptionssorge."
+      "note": "Schluss 27.11. 186,56 $ (financialcontent), −8 % seit Aufnahme, aber +7 % seit 20.11. Marktwert ca. 15,6 Mrd. $. Keine neuen Firmendaten; die KI-Disruptionssorge bei Software (heute Amodei-Kommentar) bleibt das Hauptrisiko."
     },
     {
       "ticker": "CVS",
       "name": "CVS Health",
       "added": "2026-11-05",
       "priceAdded": 79.9,
-      "lastPrice": 80.84,
-      "lastDate": "2026-11-20",
+      "lastPrice": 82.61,
+      "lastDate": "2026-11-27",
       "currency": "USD",
       "fvLow": 95,
       "fvHigh": 110,
       "status": "intakt",
-      "note": "Schluss 20.11. 80,84 $ (financialcontent), +1 % seit Aufnahme und damit klar besser als der Markt (S&P 500 −6 %). Keine neuen Firmendaten. These intakt."
+      "note": "Schluss 27.11. 82,61 $ (financialcontent), +3,4 % seit Aufnahme und vor dem S&P 500. Keine neuen Firmendaten. These intakt."
     },
     {
       "ticker": "SANM",
@@ -5009,7 +5469,7 @@
       "fvLow": 200,
       "fvHigh": 230,
       "status": "beobachten",
-      "note": "Schluss 20.11. 139,76 $ (financialcontent), −22 % seit Aufnahme; heute ca. 152 $ (+9 %). Keine Prognosesenkung (FY27-Gewinn je Aktie 15,50–17,50 $ bestätigt); am 21.11. eine Herabstufung durch Wall Street Zen. Fundamental unverändert, aber AI-Hardware-Klumpen."
+      "note": "Kein verlässlicher aktueller Kurs gefunden (Stand 20.11.: 139,76 $; am 23.11. ca. 152 $). Keine neue Firmenmeldung gefunden. Fundamental unverändert, aber AI-Hardware-Klumpen."
     },
     {
       "ticker": "NVDA",
@@ -5022,20 +5482,20 @@
       "fvLow": 240,
       "fvHigh": 270,
       "status": "beobachten",
-      "note": "Schluss 20.11. ca. 125,53 $ (aus Yahoo-Kurs errechnet), −26 % seit Aufnahme; heute ca. 165,90 $ (+32 %). Q3-Zahlen am 17.11. stark (Umsatz 115,8 Mrd. $, +103 %; Q4-Ausblick 130 Mrd. $), damit ist die Kill-Bedingung (schwächerer Ausblick) nicht eingetreten. Heute: Jensen Huang wieder CEO (8-K). Offen bleiben aber die SEC-Prüfung, die interne Untersuchung und staatliche Ermittlungen, also weiter ein offenes binäres Ereignis."
+      "note": "Kein verlässlicher aktueller Kurs gefunden (20.11. ca. 125,53 $, 23.11. ca. 165,90 $; heute laut STL.news ca. −1 %). Diese Woche Befragung von Jensen Huang im Repräsentantenhaus (ab 1.12.) und im Senats-Bankenausschuss (3.12.) zur Beziehung zu einer mutmaßlichen chinesischen Agentin; Untersuchungen inkl. Bilanzprüfung offen. Weiter offenes binäres Ereignis."
     },
     {
       "ticker": "FUN",
       "name": "Six Flags Entertainment",
       "added": "2026-11-12",
       "priceAdded": 11.15,
-      "lastPrice": 11.06,
-      "lastDate": "2026-11-20",
+      "lastPrice": 11.3,
+      "lastDate": "2026-11-27",
       "currency": "USD",
       "fvLow": 14,
       "fvHigh": 20,
       "status": "beobachten",
-      "note": "Schluss 20.11. 11,06 $ (financialcontent), −1 % seit Aufnahme. Neu (13.11., Cleveland.com): Six Flags erwägt den Verkauf weiterer, auch profitabler Parks, um ca. 5 Mrd. $ Schulden abzubauen; ein Berater spricht von 'Verkauf oder Insolvenz'. Hohe Verschuldung und Marktwert unter 2 Mrd. $ verletzen die neuen Regeln. Engmaschig beobachten."
+      "note": "Schluss 27.11. 11,30 $ (Fox Business), +1 % seit Aufnahme. Neu: Großaktionär H Partners (im Verwaltungsrat vertreten) kaufte am 24.11. laut Insider-Meldung rund 24 Mio. Aktien zu 10,96–11,94 $ (ca. 270 Mio. $). Starkes Vertrauenssignal, aber Schulden von ca. 5 Mrd. $, mögliche Parkverkäufe und ein Marktwert unter 2 Mrd. $ verletzen die neuen Regeln. Weiter beobachten."
     }
   ]
 }
