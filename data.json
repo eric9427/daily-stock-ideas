@@ -1,6 +1,425 @@
 {
-  "updated": "2026-11-30T18:20:00+01:00",
+  "updated": "2026-12-01T18:05:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-01",
+      "marketUpdate": {
+        "summary": "Freundlicher Dezemberstart: Europa ca. +0,8 % (DAX um 25.580), weil die Eurozone-Inflation mit 3,7 % stärker sank als erwartet. Wall Street fester dank Chip-Erholung (Nvidia ca. +3 %), aber Öl springt wegen neuer Angriffe bei Hormus und US-Renditen steigen Richtung 5 %.",
+        "highlights": [
+          "Inflation in der Eurozone fällt deutlicher als gedacht: 3,7 % im November (Oktober 4,0 %, erwartet 3,9 %). Die Kernrate (ohne Energie und Lebensmittel) sank laut Reuters/Eurostat-Berichten auf 2,4 % (Newsquawk nennt 2,1 %). Die EZB-Erhöhung am 17.12. gilt trotzdem als fast sicher (Marktpreis ca. 96–98 %), weitere Schritte 2027 werden aber unwahrscheinlicher.",
+          "Chip-Rally geht weiter, Nvidia ca. +3 %: Jensen Huang sagt heute nicht öffentlich unter Eid vor zwei Ausschüssen des Repräsentantenhauses aus (öffentliche Senatsanhörung am Donnerstag). Ein Semafor-Bericht über eine mögliche US-Staatsbeteiligung stützte. AMD und Broadcom je ca. +3–4 %, Micron bis +7 %, Cerebras +19 %; Krypto-Werte wie Coinbase +7–9 %. In Asien SoftBank +4,7 %, SK Hynix +1,9 %.",
+          "Windkraft gefragt: Eine positive BofA-Studie (bessere US-Aufträge) treibt Siemens Energy um ca. +3 bis +4 % auf rund 125 € und Nordex um ca. +5 %. Gerresheimer springt ca. +9 % nach dem früher als erwartet abgeschlossenen Verkauf einer Sparte an Apax. Lufthansa ca. −2 bis −2,5 % nach Abstufung durch JPMorgan auf „Underweight“ (Ziel 6,50 €)."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Öl steigt wieder: Berichte über Seeminen gegen Tanker und Angriffe in der Straße von Hormus sowie Huthi-Angriffe auf saudische Anlagen (Aramco) treiben Brent zeitweise um über 3 $ auf ca. 94 $, WTI um bis zu ca. 5 %. Teureres Öl heizt die Inflationssorgen wieder an.",
+            "markets": "Öl, Energiewerte (Saipem +3,8 %), Airlines, Inflationserwartungen, Anleihen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Eurozone-Inflation sinkt stärker als erwartet (3,7 %, Deutschland 2,7 %, Spanien 4,1 %, Italien 5,6 %). Das ändert wenig an der erwarteten EZB-Erhöhung im Dezember (auf dann 2,75 %), dämpft aber die Erwartung weiterer Schritte. Zugleich stieg der Industrie-Einkaufsmanagerindex der Eurozone auf den höchsten Stand seit viereinhalb Jahren.",
+            "markets": "Europa-Aktien, Banken, Euro-Anleihen, Euro"
+          },
+          {
+            "scope": "global",
+            "text": "US-Daten robust, Zinsen steigen: Der ISM-Index für die Industrie lag mit 55,4 leicht über den Erwartungen (ca. 55), offene Stellen (JOLTS) mit 7,7 Mio. über den Schätzungen. Das bestätigt die erwartete Fed-Erhöhung am 9.12. (ca. 94 % eingepreist); die 10-jährige US-Rendite steigt Richtung 5 %.",
+            "markets": "US-Anleihen, Dollar, Wachstumsaktien, Gold"
+          },
+          {
+            "scope": "global",
+            "text": "KI-Erholung mit Fragezeichen: Nach dem schlechtesten November seit 2008 kaufen Anleger Chipwerte zurück (Philadelphia-Halbleiterindex am Vortag +2,7 %). Die Huang-Befragung zu seiner Beziehung zu einer früheren Megaspeed-Managerin und möglichen China-Verbindungen bleibt ein Risiko für Nvidia und den Sektor.",
+            "markets": "Halbleiter weltweit, Nasdaq, Korea/Japan/Taiwan"
+          },
+          {
+            "scope": "punktuell",
+            "text": "BlackRock wird skeptisch für Euro-Staatsanleihen: Das BlackRock Investment Institute stuft sie auf „Untergewichten“ ab (Juni noch „Übergewichten“), wegen hoher Staatsausgaben und Inflation.",
+            "markets": "Bunds, Euro-Peripherie-Anleihen"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX 17:28 Uhr (finanzen.at). Prozentwerte für Stoxx 600, EuroStoxx 50, CAC 40, IBEX 35, FTSE 100 laut Zhitong/Longbridge um 17:33 Uhr MEZ (Schlussnähe, Punktestände dort nicht genannt). Punktestände für CAC, FTSE, IBEX, FTSE MIB, SMI, Stoxx 600 stammen aus dem frühen Handel (09:48 Uhr, Edge). MDAX: Mittag (dpa-AFX). Schlussstände waren bei Redaktionsschluss nicht vollständig bestätigt.",
+            "indices": [
+              {
+                "n": "DAX (17:28)",
+                "v": "25.583,60",
+                "c": "+0,83 %"
+              },
+              {
+                "n": "MDAX (Mittag)",
+                "v": "29.859",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "EuroStoxx 50 (Schlussnähe)",
+                "v": "n. v.",
+                "c": "+0,74 %"
+              },
+              {
+                "n": "CAC 40 (Schlussnähe)",
+                "v": "n. v.",
+                "c": "+0,80 %"
+              },
+              {
+                "n": "FTSE 100 (Schlussnähe)",
+                "v": "n. v.",
+                "c": "+0,93 %"
+              },
+              {
+                "n": "SMI (16:00)",
+                "v": "14.949,55",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "FTSE MIB (09:48)",
+                "v": "49.665,67",
+                "c": "+0,75 %"
+              },
+              {
+                "n": "IBEX 35 (Schlussnähe)",
+                "v": "n. v.",
+                "c": "+0,51 %"
+              },
+              {
+                "n": "Stoxx 600 (Schlussnähe)",
+                "v": "n. v.",
+                "c": "+0,79 %"
+              }
+            ],
+            "news": [
+              "Der DAX startete kräftig (Eröffnung 25.559), fiel am Nachmittag bis 25.438 zurück und zog nach den US-Daten wieder an. Vortagesschluss Montag 25.373,68. Branchen: Energie, Rohstoffe und Banken vorn; Autos, Tech und Handel hinten.",
+              "DAX-Gewinner: Siemens Energy (+3 bis +4 %), Bayer (ca. +2,6 bis +3,2 %, BofA sieht die Aktie unterschätzt), Commerzbank (+2,5 %), Merck, RWE (je ca. +2 %). Verlierer: SAP (ca. −2 %), Zalando (ca. −2 %), VW Vz. (ca. −1,4 %), Infineon (ca. −0,9 %).",
+              "Schweiz: ABB (+2,4 %), UBS (+1,6 %) und Richemont (+1,6 %) fester, Nestlé und Sika schwächer. In Italien führten Saipem (+3,8 %) und Telecom Italia (+3,1 %)."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände Nikkei und KOSPI laut Tradingkey; Shanghai, Hang Seng, ASX laut NordFX (Schlussnähe). CSI 300, Taiex-Schluss und Indien: kein verlässlicher Wert gefunden.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.355,85",
+                "c": "+0,47 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.657",
+                "c": "−0,47 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "Festland-Bluechips am Vormittag ca. −1 %"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.750",
+                "c": "−0,67 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.284,58",
+                "c": "+1,21 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "mittags über +2 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "8.998",
+                "c": "+0,78 %"
+              }
+            ],
+            "news": [
+              "Nikkei hält sich knapp über 60.000; SoftBank +4,7 %, Kioxia kaum verändert. Der KOSPI gab einen Anstieg von fast 3 % zum Teil wieder ab, steigt aber den vierten Tag in Folge (SK Hynix +1,9 %, Samsung +0,8 %; Goldman bleibt bei Kaufempfehlung).",
+              "China und Hongkong leicht im Minus trotz besserem privatem Industrie-Einkaufsmanagerindex (RatingDog 51,6, erwartet 51,4). Der Yen bleibt mit ca. 159,6–159,9 je Dollar nahe der 160er-Marke, an der Händler Eingriffe Tokios fürchten."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand ca. 11:30 Uhr New York = 17:30 Uhr MEZ (Yahoo Finance). Nasdaq 100: kein Kassa-Stand mit Uhrzeit gefunden. Vortagesschluss Montag 30.11. laut NordFX/24/7 Wall St.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:30 MEZ)",
+                "v": "7.399,96",
+                "c": "+0,75 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:30 MEZ)",
+                "v": "24.735,20",
+                "c": "+1,05 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Dow Jones (17:32 MEZ)",
+                "v": "51.003,02",
+                "c": "+0,35 %"
+              },
+              {
+                "n": "S&P 500 Schluss Mo. 30.11.",
+                "v": "7.344,73",
+                "c": "+0,65 %"
+              },
+              {
+                "n": "Nasdaq Composite Schluss Mo. 30.11.",
+                "v": "24.479,21",
+                "c": "+1,45 %"
+              },
+              {
+                "n": "Nasdaq 100 Schluss Mo. 30.11.",
+                "v": "n. v.",
+                "c": "+1,1 %"
+              },
+              {
+                "n": "Dow Jones Schluss Mo. 30.11.",
+                "v": "50.823,73",
+                "c": "+0,10 %"
+              }
+            ],
+            "news": [
+              "Der S&P 500 lässt den schwächsten November seit 2008 hinter sich; Chipwerte führen (SOXX ca. +2 %). Nvidia ca. +3 % trotz/wegen der Huang-Befragung, AMD und Broadcom +3 bis +4 %, Micron bis +7 %.",
+              "Bitcoin erholt sich auf ca. 60.500 $ (+3 %), Krypto-Aktien +7 bis +9 %. Der Abverkauf am Montag folgte auf eine Anthropic-Studie zu Post-Quanten-Kryptografie; Anthropic sieht keine unmittelbare Bedrohung.",
+              "Nachbörslich berichten Marvell, Okta und MongoDB."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Kein Tageswert gefunden. Bobl-Auktion (5J): Ø-Rendite 3,12 % (zuvor 3,14 %), schwache Nachfrage (Bid-to-Cover 1,39x, nur 3,37 Mrd. € zugeteilt)"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,29 %",
+              "c": "ca. +3 bp",
+              "note": "Trading Economics (ohne Uhrzeit), Vortag 3,26 %; Bund-Future ca. 40 Ticks tiefer"
+            },
+            {
+              "n": "US 2J",
+              "v": "ca. 4,77 %",
+              "c": "+3 bp",
+              "note": "Asien-Handel (PiQ); Montagsschluss 4,74 %"
+            },
+            {
+              "n": "US 10J",
+              "v": "ca. 4,97–5,05 %",
+              "c": "+3 bis +13 bp",
+              "note": "PiQ Asien 4,966 %; Yahoo-Kursleiste 11:30 ET ca. 5,05 % (Wert ungeprüft); Montagsschluss 4,93 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Montagsschluss 5,31 % (US-Treasury)"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Kein Tageswert gefunden; zuletzt ca. 105 bp (26./27.11.)"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Kein Tageswert gefunden; zuletzt ca. 2,71 % (27.11.)"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Auktion Gilt 2032: Ø-Rendite 4,944 % (zuvor 5,036 %), Bid-to-Cover 3,25x"
+            }
+          ],
+          "comment": [
+            "Europa: Trotz niedrigerer Inflation steigen die Bundrenditen leicht (1 bp = 0,01 Prozentpunkte), weil teureres Öl und starke Einkaufsmanagerindizes dagegenhalten. Die schwache Bobl-Auktion zeigt wenig Appetit auf deutsche Papiere; BlackRock rät inzwischen zum Untergewichten von Euro-Staatsanleihen.",
+            "EZB: Die Erhöhung um 0,25 Prozentpunkte am 17.12. gilt als fast sicher (ca. 96–98 %). Laut Newsquawk/Trading Economics könnten die Inflationsdaten aber weitere Schritte 2027 dämpfen; eingepreist ist noch ca. ein weiterer Schritt bis Mitte 2027.",
+            "USA: Robuste Daten (ISM 55,4, 7,7 Mio. offene Stellen) und die erwartete Fed-Erhöhung am 9.12. drücken die Renditen nach oben; die 10-jährige nähert sich der psychologischen Marke von 5 %. Die Zinskurve zwischen 2 und 10 Jahren bleibt mit ca. 0,2 Prozentpunkten flach.",
+            "Japan/UK: Keine verlässlichen Tageswerte. Die Gilt-Auktion wurde solide aufgenommen; in Japan bleibt eine BoJ-Erhöhung im Dezember wahrscheinlich, der schwache Yen erhöht den Druck."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 92–94 $",
+            "c": "ca. +2 %",
+            "note": "NordFX 92,36 $ (+2,1 %); Newsquawk Tageshoch 94,33 $ (Feb.-Kontrakt). finanzen.at zeigt 95,2 $ (−0,4 %), Sorte/Kontrakt unklar"
+          },
+          {
+            "n": "WTI",
+            "v": "ca. 84–86 $",
+            "c": "+2 bis +5 %",
+            "note": "NordFX 84,11 $ (+2,1 %); Yahoo-Kursleiste 86,35 $ (+4,8 %)"
+          },
+          {
+            "n": "Gold",
+            "v": "ca. 3.610–3.630 $",
+            "c": "−0,5 bis −1,2 %",
+            "note": "finanzen.at 3.610 $ (−0,5 %), Yahoo 3.623 $ (−1,2 %); Tagesspanne 3.587–3.678 $"
+          },
+          {
+            "n": "Silber",
+            "v": "ca. 43,5 $",
+            "c": "n. v.",
+            "note": "NordFX; Tagesspanne 42,59–44,50 $"
+          },
+          {
+            "n": "Kupfer (LME 3M)",
+            "v": "ca. 12.060–12.350 $/t",
+            "c": "n. v.",
+            "note": "Tagesspanne laut Newsquawk"
+          },
+          {
+            "n": "Erdgas (TTF Jan.)",
+            "v": "ca. 83–86 €/MWh",
+            "c": "leicht tiefer",
+            "note": "Newsquawk"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "ca. 1,086–1,092",
+            "c": "−0,2 bis +0,4 %",
+            "note": "finanzen.at 1,0863 (−0,2 %), NordFX 1,0890; FT/Factrail ca. 1,092 (+0,4 %); Tagesspanne 1,0878–1,0925"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 159,6–159,9",
+            "c": "n. v.",
+            "note": "nahe der 160er-Marke (mögliche Intervention)"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "104,41",
+            "c": "n. v.",
+            "note": "nahe 20-Monats-Hoch (Tageshoch 104,52)"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9206",
+            "c": "+0,5 %",
+            "note": "finanzen.ch, ohne Uhrzeit"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 60.500 $",
+            "c": "ca. +3 %",
+            "note": "Yahoo-Kursleiste"
+          }
+        ],
+        "cfNews": [
+          "Öl springt wegen Seeminen gegen Tanker bei Hormus und Angriffen auf saudische Anlagen; der Preis bleibt sehr schwankungsanfällig (Quellen nennen je nach Kontrakt stark abweichende Werte).",
+          "Gold gibt nach, weil steigende US-Renditen und der starke Dollar zinslose Anlagen unattraktiver machen. Der Euro hält sich um 1,09 $, der Yen bleibt nahe 160 je Dollar."
+        ],
+        "tomorrow": [
+          "Mittwoch 2.12.: 08:30 Schweiz Verbraucherpreise Nov.; 11:00 Eurozone Arbeitslosenquote Okt.; 14:15 USA ADP-Beschäftigung Nov. (Vorbote für den Arbeitsmarktbericht am Freitag 4.12.); 16:30 US-Ölbestände (EIA) – wegen Hormus besonders beachtet.",
+          "Notenbanken: 14:00 Ungarn Zinsentscheid, Polen Zinsentscheid; 12:30 EZB-Konferenz zu Finanzstabilität.",
+          "Unternehmen: 07:00 Aurubis Jahreszahlen; 07:30 Inditex 9-Monats-Zahlen; 22:00 Salesforce Q3; Snowflake Q3. Heute Abend nachbörslich: Marvell, Okta, MongoDB.",
+          "Sonstiges: 11:00 VDA-Jahrespressekonferenz; 14:00 EU-Gericht verhandelt über Staatshilfen an RWE für den Braunkohleausstieg; Nato-Außenministertreffen. Donnerstag: öffentliche Senatsanhörung von Jensen Huang.",
+          "Weiter vorn: Freitag 4.12. US-Arbeitsmarktbericht; 9.12. Fed-Entscheid; 17.12. EZB- und BoE-Entscheid."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.at: DAX klettert am Nachmittag (1.12.)",
+            "u": "https://www.finanzen.at/nachrichten/aktien/gute-stimmung-in-frankfurt-dax-klettert-am-nachmittag-1036813039"
+          },
+          {
+            "t": "finanzen.ch: DAX nachmittags freundlich",
+            "u": "https://www.finanzen.ch/nachrichten/aktien/optimismus-in-frankfurt-dax-nachmittags-freundlich-1036813025"
+          },
+          {
+            "t": "ARIVA/dpa-AFX: Dax steigt wieder etwas – Windkraft im Aufwind",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-steigt-wieder-etwas-12226105"
+          },
+          {
+            "t": "MarketScreener: Dax-Anleger tasten sich voran",
+            "u": "https://de.marketscreener.com/boerse-nachrichten/dax-anleger-tasten-sich-voran-inflation-im-blick-ce7851dfdb81f121"
+          },
+          {
+            "t": "Longbridge/Zhitong: Major European Stock Indices Close Higher",
+            "u": "https://longbridge.com/en/news/307379616"
+          },
+          {
+            "t": "Newsquawk European Market Wrap 1.12.2026 (via StockNow)",
+            "u": "https://stocknow.ai/en/breaking-news/gqsf5l0gnzkjtcmkcnjph6p5/newsquawk-european-market-wrap-1st-december-2026"
+          },
+          {
+            "t": "Edge: Europe Market Wrap 1 December",
+            "u": "https://edgeconsultancykw.com/europe-market-wrap-1-december-2026/"
+          },
+          {
+            "t": "Trading Economics: Bund-Rendite",
+            "u": "https://tradingeconomics.com/germany/government-bond-yield/news/515147"
+          },
+          {
+            "t": "Wisevoter: BlackRock Turns Underweight on Euro Bonds",
+            "u": "https://wisevoter.com/world/2026/12/01/blackrock-underweight-euro-government-bonds"
+          },
+          {
+            "t": "StockAnalysis: Euro zone inflation eases to 3.7%",
+            "u": "https://stockanalysis.com/news/eurozone-inflation-eases-november-2026/"
+          },
+          {
+            "t": "Factrail: Euro Inflation Falls to 3.7%",
+            "u": "https://factrail.ai/news/euro-inflation-november-2026-ecb-december-rate-test"
+          },
+          {
+            "t": "Trading & Investment News: Core falls to 2.4%",
+            "u": "https://www.tradingandinvestmentnews.co.uk/euro-zone-inflation-core-services-wages/"
+          },
+          {
+            "t": "NordFX Market Pulse 1.12.2026",
+            "u": "https://nordfx.com/market-news/market-pulse-december-01-2026"
+          },
+          {
+            "t": "Tradingkey: Japan, South Korea Stocks Close Higher",
+            "u": "https://www.tradingkey.com/analysis/stocks/more/262329038-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+          },
+          {
+            "t": "PiQ: Asian stocks mixed as Treasury yields rise",
+            "u": "https://piqmarkets.com/story/asian-stocks-mixed-as-treasury-yields-rise-and-dollar-holds-near-20-month-high"
+          },
+          {
+            "t": "SquawkNews: Asian Markets Close Mixed",
+            "u": "https://squawknews.com/news/999644-asian-markets-close-mixed-nikkei-gains-0-5-kospi-rises-1-2"
+          },
+          {
+            "t": "Yahoo Finance Live: Stock market today 1.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+          },
+          {
+            "t": "Seeking Alpha: U.S. stocks in the green ahead of Huang hearing",
+            "u": "https://seekingalpha.com/news/4677955-dow-jones-sp500-nasdaq-stock-market-news"
+          },
+          {
+            "t": "The Company Chronicle: Before the Bell 1.12.",
+            "u": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
+          },
+          {
+            "t": "Yahoo/24/7 Wall St.: S&P 500 Looks to Put Worst November Since 2008 Behind It",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-today-p-500-141549545.html"
+          },
+          {
+            "t": "ARIVA/dpa-AFX: Tagesvorschau Termine am 2. Dezember 2026",
+            "u": "https://www.ariva.de/news/tagesvorschau-termine-am-2-dezember-2026-12226697"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-11-30",
       "marketUpdate": {
