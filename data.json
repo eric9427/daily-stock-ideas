@@ -1,6 +1,413 @@
 {
-  "updated": "2026-12-01T18:05:00+01:00",
+  "updated": "2026-12-02T18:20:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-02",
+      "marketUpdate": {
+        "summary": "Europa fester (DAX ca. +0,8 % um 25.770), angeführt von Airbus und Daimler Truck, obwohl Öl wegen neuer Minentreffer bei Hormus Richtung 96 $ steigt. In den USA kippt die Chip-Erholung (Nvidia ca. −4 %), die 10-jährige US-Rendite liegt über 5 %; Warren Buffett ist mit 96 Jahren gestorben.",
+        "highlights": [
+          "Warren Buffett ist tot: Berkshire Hathaway meldete den Tod des 96-Jährigen (Bekanntgabe 1.12.). Die Aktie reagierte kaum: Klasse B vorbörslich ca. −1 %. Buffett war seit seinem Rückzug als CEO nur noch Ehrenvorsitzender; große Änderungen bei Berkshire werden kurzfristig nicht erwartet.",
+          "Chipwerte wieder unter Druck: Nvidia ca. −4 % (10:01 Uhr New York), der Halbleiter-ETF SMH −2,3 %. Nach Jensen Huangs nicht öffentlicher Befragung am Dienstag (China-Chips, Affäre mit einer Megaspeed-Managerin) muss heute Nvidia-Chefjurist Tim Teter vor drei Ausschüssen aussagen; Huangs öffentliche Senatsanhörung folgt am Donnerstag. Dazu Zahlen-Enttäuschungen: MongoDB ca. −16 %, Credo ca. −7 %, Marvell ca. −3 % (vorbörslich −7 %, Sorge um die Lumentum-Übernahme).",
+          "Airbus fliegt an die DAX-Spitze: ca. +5 % (über 201 €), weil ein Bericht der La Tribune gute November-Auslieferungen erwarten lässt. Daimler Truck ca. +4,5 bis +5 % (Citigroup nimmt die Aktie auf ihre Favoritenliste 2027). Verlierer: MTU ca. −2,7 % (JPMorgan stuft ab, Probleme mit PW1100G-Triebwerken), Munich Re ca. −1,5 bis −1,9 % und Hannover Rück ca. −1 bis −1,4 % (Goldman Sachs erwartet lange Preisschwäche in der Rückversicherung)."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Hormus-Krise verschärft sich: Laut Irans Revolutionsgarden sind seit Dienstag fünf Tanker auf Minen gelaufen; dazu Huthi-Angriffe auf Saudi-Arabien (Drohnentreffer an einer Gasanlage). Brent steigt auf ca. 95,5–96 $, der stärkste Zwei-Tages-Anstieg seit über zwei Monaten. Teureres Öl befeuert Inflations- und Zinsängste.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen, Staatsanleihen"
+          },
+          {
+            "scope": "global",
+            "text": "US-Zinsen steigen weiter: Die 2- und 10-jährigen Renditen legen um ca. 10 bp zu, die 10-jährige liegt über 5 %. Märkte preisen eine Fed-Erhöhung am 9.12. auf 4,00–4,25 % fest ein; die Chance auf einen großen Schritt (0,50 Prozentpunkte) stieg laut CME FedWatch auf ca. 10 %. Der Dollar notiert nahe einem 21-Monats-Hoch.",
+            "markets": "US-Anleihen, Dollar, Wachstums- und Tech-Aktien, Gold, Schwellenländer"
+          },
+          {
+            "scope": "punktuell",
+            "text": "US-Arbeitsmarkt kühlt langsam ab: ADP meldet nur 76.000 neue Privatjobs im November (erwartet ca. 75.000–80.000; Oktober revidiert auf 67.000). Das ändert wenig an der Zinserwartung; entscheidend wird der offizielle Arbeitsmarktbericht am Freitag.",
+            "markets": "US-Anleihen, Dollar, US-Aktien"
+          },
+          {
+            "scope": "global",
+            "text": "KI- und Chipsektor bleibt nervös: Die politische Aufarbeitung um Nvidia (China-Exporte, Huang-Affäre) und hohe Bewertungen bremsen die Erholung nach dem schwachen November. Rotation in Industrie, Energie, Finanzwerte und Gesundheit (Dow fester, Nasdaq schwächer).",
+            "markets": "Halbleiter, Nasdaq, Korea/Taiwan, Rotation in Value-Sektoren"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Analysten bewegen Einzelsektoren in Europa: Goldman Sachs sieht eine lange Phase schwacher Preise in der Rückversicherung (Munich Re „Verkaufen“), JPMorgan stuft MTU ab, Citigroup setzt auf Daimler Truck. Luftfahrt profitiert von Airbus-Hoffnungen.",
+            "markets": "Europa: Versicherer, Luftfahrt, Investitionsgüter"
+          },
+          {
+            "scope": "punktuell",
+            "text": "China/Hongkong schwach: Peking weist US-Warnungen vor Geschäften in Festland-China zurück; Tech- und Autowerte (BYD −6,2 %, Geely −4,7 %, Xiaomi −2,7 %) belasten den Hang Seng.",
+            "markets": "Hongkong, China-Tech, Autowerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX 15:00 Uhr (finanzen.at); finanzen.net-Kursleiste ca. 15:57 Uhr 25.792 (+0,9 %). MDAX und EuroStoxx 50 15:00 Uhr (finanzen.at). CAC 40, FTSE 100, FTSE MIB, IBEX 35: Trading Economics (Uhrzeit ohne Angabe, Länderzeilen). Schlussstände waren bei Redaktionsschluss nicht bestätigt. Dienstag-Schluss DAX 25.558,80 (+0,73 %).",
+            "indices": [
+              {
+                "n": "DAX (15:00)",
+                "v": "25.772,74",
+                "c": "+0,84 %"
+              },
+              {
+                "n": "MDAX (15:00)",
+                "v": "30.326",
+                "c": "+1,1 %"
+              },
+              {
+                "n": "EuroStoxx 50 (Nachmittag)",
+                "v": "ca. 6.205",
+                "c": "+1,0 bis +1,2 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.369",
+                "c": "+1,84 %"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.937",
+                "c": "+1,41 %"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "50.468",
+                "c": "+1,06 %"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "19.726",
+                "c": "+1,32 %"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "656,68",
+                "c": "+1,22 %"
+              }
+            ],
+            "news": [
+              "Der DAX startete verhalten (Eröffnung ca. 25.594), lag mittags bei ca. +0,3 % und zog am Nachmittag auf rund +0,8 bis +0,9 % an. CMC Markets: Es fehlen frische positive Impulse, Inflations- und Zinssorgen sind zurück.",
+              "Gewinner: Airbus (ca. +5 %), Daimler Truck (ca. +4,5 %), Siemens Energy (ca. +2 %), Zalando (ca. +2 %), BASF (+1,2 %), Allianz (+1,2 %). Verlierer: MTU (ca. −2,7 %), Volkswagen (ca. −2 %), Munich Re, Hannover Rück, Porsche, SAP (ca. −0,8 %). Im MDAX Fraport ca. −1,5 % (Jefferies), OHB zeitweise −11 % nach einem Leerverkäufer-Bericht von Grizzly Research.",
+              "Aurubis legt nach dem zweitbesten Jahresergebnis der Firmengeschichte ca. 1 % zu. Laut Trading Economics steuert der FTSE 100 auf einen Rekordschluss zu."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Nikkei und KOSPI: Schlussstände laut Longbridge; Hang Seng laut Trading Economics (Schluss); Shanghai, CSI 300 laut Trading Economics. ASX: AP-Zwischenstand. Taiex nur Prozentwert (AP, Zwischenstand). Indien: kein verlässlicher Schlussstand.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.632,73",
+                "c": "+0,46 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.667,76",
+                "c": "+0,40 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "4.076,09",
+                "c": "−0,15 %"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.663",
+                "c": "−0,60 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.348,86",
+                "c": "+1,22 %"
+              },
+              {
+                "n": "Taiex (Zwischenstand)",
+                "v": "n. v.",
+                "c": "+0,3 %"
+              },
+              {
+                "n": "ASX 200 (Zwischenstand)",
+                "v": "9.050,30",
+                "c": "+0,6 %"
+              }
+            ],
+            "news": [
+              "Japan und Korea profitierten anfangs von der US-Chiprally (Nikkei zeitweise +1,8 %, KOSPI +2,4 %, SK Hynix +5 %, Samsung +2,7 %), gaben aber einen Großteil der Gewinne wieder ab. Der Yen bleibt über 160 je Dollar, Interventionsgefahr.",
+              "Hongkong schwächer: BYD −6,2 %, Geely −4,7 %, Wharf Real Estate −4 %, Galaxy Entertainment −3,6 %, Xiaomi −2,7 %, Tencent −2 %. Peking wies US-Warnungen vor Geschäften in China zurück. Australien: BIP Q3 +0,3 %."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand 10:01 Uhr New York (16:01 MEZ) laut StockTitan über ETF-Kurse: SPY +0,1 %, QQQ (Nasdaq 100) −0,55 %, DIA (Dow) +0,95 %. Investrade ca. 10:27 Uhr ET: S&P 500 ca. 7.400 (−0,05 %), Nasdaq Composite ca. 24.640 (−0,65 %), Dow ca. 51.313 (+0,74 %). Ein Stand für ca. 18 Uhr MEZ war nicht verfügbar. Vortagesschluss Dienstag: S&P 500 7.404,20 (+0,8 %), Nasdaq Composite 24.800,05 (+1,3 %), Dow 50.935,33 (+0,2 %); Nasdaq-100-Schluss n. v.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 16:27 MEZ)",
+                "v": "ca. 7.400",
+                "c": "−0,05 %"
+              },
+              {
+                "n": "Nasdaq 100 (QQQ, 16:01 MEZ)",
+                "v": "n. v.",
+                "c": "ca. −0,55 %"
+              },
+              {
+                "n": "Nasdaq Composite (ca. 16:27 MEZ)",
+                "v": "ca. 24.640",
+                "c": "−0,65 %"
+              },
+              {
+                "n": "Dow Jones (ca. 16:27 MEZ)",
+                "v": "ca. 51.313",
+                "c": "+0,74 %"
+              },
+              {
+                "n": "S&P 500 (Schluss Di.)",
+                "v": "7.404,20",
+                "c": "+0,8 %"
+              },
+              {
+                "n": "Nasdaq Composite (Schluss Di.)",
+                "v": "24.800,05",
+                "c": "+1,3 %"
+              }
+            ],
+            "news": [
+              "Gemischter Handel: 9 von 11 S&P-Sektoren im Plus (Energie, Finanzen, Gesundheit, Basiskonsum), Technologie und Kommunikation schwach. Nvidia ca. −4 %, MongoDB ca. −16 % trotz angehobener Prognose, Macy’s ca. −12 %, Credo ca. −7 %.",
+              "Gewinner: argenx ca. +17 % (Phase-3-Studie erfolgreich), GitLab ca. +10 % (Rekord-Aufträge), Rocket Companies ca. +5 % (Aufnahme in den S&P 500 am 4.12.). Berkshire nach Buffetts Tod kaum bewegt (ca. −1 %). BlackRock stufte US-Aktien am Dienstag auf „Übergewichten“ hoch."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Kein Tageswert gefunden"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,31 %",
+              "c": "ca. +1,5 bp",
+              "note": "Trading Economics (ohne Uhrzeit); Vortag ca. 3,29 %"
+            },
+            {
+              "n": "US 2J",
+              "v": "ca. 4,86 %",
+              "c": "ca. +10 bp",
+              "note": "FinScans (KI-Zusammenfassung, 14:00 MEZ), Mehrwochenhoch"
+            },
+            {
+              "n": "US 10J",
+              "v": "ca. 5,06–5,08 %",
+              "c": "ca. +10 bp",
+              "note": "Investrade 16:27 MEZ 5,08 %, Trading Economics 5,07 %; Montagsschluss 4,93 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Kein Tageswert gefunden"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "ca. 100 bp",
+              "c": "n. v.",
+              "note": "Berechnet aus Trading Economics: BTP 10J 4,315 % minus Bund 3,3125 %; OAT 10J 4,593 %"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "ca. 2,72 %",
+              "c": "n. v.",
+              "note": "Trading Economics (Laufzeit nicht ausdrücklich genannt); zuletzt ca. 2,71 %"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "ca. 5,24 %",
+              "c": "n. v.",
+              "note": "Trading Economics (ohne Uhrzeit)"
+            }
+          ],
+          "comment": [
+            "USA: Die 10-jährige Rendite bleibt über der Marke von 5 % (1 bp = 0,01 Prozentpunkte). Treiber sind teureres Öl und robuste Daten der Vortage; die Kurve zwischen 2 und 10 Jahren bleibt mit ca. 0,2 Prozentpunkten flach.",
+            "Fed: Eine Erhöhung um 0,25 Prozentpunkte am 9.12. auf 4,00–4,25 % gilt als ausgemacht; laut FinScans sind danach noch ca. 0,50 Prozentpunkte weitere Erhöhungen binnen eines Jahres eingepreist. Die Wahrscheinlichkeit eines Doppelschritts stieg auf ca. 10 %.",
+            "Europa: Bundrenditen kaum verändert, Italien und Frankreich eher etwas fester (niedrigere Renditen). Der BTP-Bund-Spread liegt mit rund 1 Prozentpunkt niedrig. Die EZB-Erhöhung am 17.12. gilt weiter als nahezu sicher; Lagarde spricht am Donnerstag.",
+            "Japan/UK: Rendite der 10-jährigen JGB nahe 2,7 %, BoJ-Erhöhung im Dezember bleibt wahrscheinlich; Gilts über 5,2 %."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 95,5–96,2 $",
+            "c": "ca. +1 bis +1,5 %",
+            "note": "Trading Economics 95,71 $ (+0,97 %); PiQ 96,20 $ (+1,49 %, 16:23 MEZ)"
+          },
+          {
+            "n": "WTI",
+            "v": "ca. 87,5–88,0 $",
+            "c": "ca. +1,3 bis +1,8 %",
+            "note": "Trading Economics 87,51 $; PiQ 87,96 $ (+1,79 %, 16:23 MEZ)"
+          },
+          {
+            "n": "Gold",
+            "v": "ca. 3.645–3.685 $",
+            "c": "ca. +0,8 bis +1,6 %",
+            "note": "Trading Economics 3.645,73 $ (+1,06 %); Investrade 3.684,90 $ (Future, 16:27 MEZ)"
+          },
+          {
+            "n": "Silber",
+            "v": "ca. 44,25 $",
+            "c": "+2,5 %",
+            "note": "Trading Economics"
+          },
+          {
+            "n": "Kupfer (COMEX)",
+            "v": "ca. 5,56 $/lb",
+            "c": "+1,1 %",
+            "note": "Trading Economics"
+          },
+          {
+            "n": "Erdgas (TTF)",
+            "v": "ca. 86 €/MWh",
+            "c": "+2,7 %",
+            "note": "Trading Economics"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "ca. 1,085–1,087",
+            "c": "ca. 0 %",
+            "note": "Trading Economics 1,0854 (−0,04 %); Investrade 1,0861"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 160,9",
+            "c": "ca. +0,1 %",
+            "note": "über 160, Interventionsgefahr"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "nahe 21-Monats-Hoch"
+          },
+          {
+            "n": "USD/CNY",
+            "v": "6,663",
+            "c": "n. v.",
+            "note": "Trading Economics"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 59.700 $",
+            "c": "ca. −1 bis −2 %",
+            "note": "Analytics Insight 59.668 $ (−1,1 %), Yahoo-Kursleiste 59.766 $ (−2,3 %)"
+          }
+        ],
+        "cfNews": [
+          "Öl steigt den zweiten Tag deutlich, weil fünf Tanker bei Hormus auf Minen gelaufen sein sollen; Brent nähert sich 96 $, Analysten diskutieren die 100-$-Marke. Gold und Silber legen trotz höherer Renditen zu (Absicherung gegen Krisen).",
+          "Der Dollar bleibt stark (Zinserwartung Fed); der Yen hält sich knapp über 160 je Dollar. Bitcoin gibt nach den Vortagesgewinnen etwas ab."
+        ],
+        "tomorrow": [
+          "Donnerstag 3.12.: EZB-Präsidentin Lagarde spricht (laut Kalender ca. 10:00 MEZ, Uhrzeit unbestätigt).",
+          "USA: 14:30 Erstanträge auf Arbeitslosenhilfe; 16:00 ISM-Dienstleistungsindex Nov. (Prognose 54,6, zuvor 54,5) und Auftragseingang Industrie. Fed in der Schweigephase vor dem Zinsentscheid am 9.12.",
+          "Nvidia: Jensen Huang sagt öffentlich vor dem Bankenausschuss des US-Senats aus (16:00 MEZ / 10:00 Uhr ET laut Analytics Insight) – wichtig für Chipwerte weltweit.",
+          "Unternehmen: vorbörslich Kroger und Dollar General; nachbörslich Ulta Beauty, DocuSign, Veeva. Heute Abend (Mi.) nachbörslich noch Salesforce und Snowflake.",
+          "Ausblick Freitag 4.12.: 14:30 US-Arbeitsmarktbericht Nov. (Prognose ca. 87.000–92.000 Stellen, Arbeitslosenquote 4,1 %); 16:00 Uni-Michigan-Verbraucherstimmung. Öl/Hormus bleibt das Dauerthema."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.at: Aktien Frankfurt – Dax bleibt auf Erholungskurs",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-dax-bleibt-auf-erholungskurs-1036817026"
+          },
+          {
+            "t": "finanzen.net: LUS-DAX nachmittags im Plus",
+            "u": "https://www.finanzen.net/nachricht/aktien/handel-in-frankfurt-lus-dax-nachmittags-im-plus-16098234"
+          },
+          {
+            "t": "ariva/dpa-AFX: Aktien Frankfurt – Moderate Gewinne",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-moderate-gewinne-erholung-verliert-etwas-12227656"
+          },
+          {
+            "t": "ad-hoc-news: DAX zur Mittagszeit",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-legt-zur-mittagszeit-0-34-prozent-zu-oel-belastet/70579282"
+          },
+          {
+            "t": "MarketScreener/Reuters: Inflationssorgen bremsen Dax",
+            "u": "https://de.marketscreener.com/boerse-nachrichten/inflationssorgen-bremsen-dax-us-arbeitsmarkt-im-blick-ce7851dcdb8ff02d"
+          },
+          {
+            "t": "Trading Economics: Germany Stock Market",
+            "u": "https://tradingeconomics.com/germany/stock-market"
+          },
+          {
+            "t": "Trading Economics: Hong Kong Stock Market",
+            "u": "https://tradingeconomics.com/hong-kong/stock-market"
+          },
+          {
+            "t": "Longbridge: Japanese and South Korean Stock Markets Close Higher",
+            "u": "https://longbridge.com/en/news/307446804"
+          },
+          {
+            "t": "AP via WSLS: Asian stocks mostly rise",
+            "u": "https://www.wsls.com/business/2026/12/02/asian-stocks-mostly-rise-after-a-tech-led-rebound-on-wall-street/"
+          },
+          {
+            "t": "CNBC TV18 via TradingView",
+            "u": "https://www.tradingview.com/news/cnbctv:1e58253d4094b:0/"
+          },
+          {
+            "t": "Zacks/Yahoo: Stock Market News for Dec 2, 2026",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-2-101500264.html"
+          },
+          {
+            "t": "Investrade: Mid-Morning Look Dec 02, 2026",
+            "u": "https://investrade.com/mid-morning-look-december-02-2026/"
+          },
+          {
+            "t": "StockTitan: Stock Market Today Live Dec 2, 2026",
+            "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-2-2026"
+          },
+          {
+            "t": "AP via BNN Bloomberg: Nvidia, AI stocks keep market mixed",
+            "u": "https://www.bnnbloomberg.ca/markets/2026/12/02/us-futures-mixed-tech-sector-falls-ahead-of-appearance-by-nvidias-general-counsel-before-congress/"
+          },
+          {
+            "t": "Analytics Insight: Nvidia drops after Huang hearing",
+            "u": "https://www.analyticsinsight.net/stocks/us-stock-market-today-nasdaq-sp-500-futures-fall-as-nvidia-drops-after-huang-hearing"
+          },
+          {
+            "t": "PiQ: S&P 500 and Nasdaq open lower",
+            "u": "https://piqmarkets.com/story/s-p-500-and-nasdaq-open-lower-as-ai-rebound-fizzles"
+          },
+          {
+            "t": "PiQ: Iran says two more tankers struck Hormuz mines",
+            "u": "https://piqmarkets.com/story/iran-says-two-more-tankers-struck-hormuz-mines-brent-at-96-20"
+          },
+          {
+            "t": "FinScans: US Dollar rallies as Treasury yields climb",
+            "u": "https://finscans.com/news/2026/12/02/us-dollar-rallies-as-2-year-and-10-year-treasury-yields"
+          },
+          {
+            "t": "Finpip: Economic Calendar Nov 30–Dec 4, 2026",
+            "u": "https://finpip.com/news/economic-calendar-this-week-nov-30-dec-4-2026/"
+          },
+          {
+            "t": "Heygotrade: US Market Week Ahead",
+            "u": "https://heygotrade.com/en/news/weekly-economic-outlook-2026-11-30"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-01",
       "marketUpdate": {
