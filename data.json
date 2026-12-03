@@ -1,6 +1,363 @@
 {
-  "updated": "2026-12-02T18:20:00+01:00",
+  "updated": "2026-12-03T17:54:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-03",
+      "marketUpdate": {
+        "summary": "Europa tritt auf der Stelle (DAX ca. 25.816, −0,1 %), Banken fallen nach einem Bitcoin-Absturz infolge einer US-Warnung zur Verschlüsselungssicherheit. Nikkei steigt den sechsten Tag in Folge (+1,6 %); in den USA dreht Nvidia während Huangs Senatsanhörung ins Plus, die 10-jährige US-Rendite steigt auf ca. 5,09 %.",
+        "highlights": [
+          "Krypto-Crash und Cyber-Rally: Nach einer Warnung von US-Sicherheitsbehörden zu Schwächen heutiger Verschlüsselung (Aufruf zum Umstieg auf quantensichere Kryptografie) fällt Bitcoin zeitweise um bis zu 13 % auf rund 51.000–56.000 $. Strategy bricht laut Bericht um ca. 16 % ein (zusätzlich belastet durch den Ausschluss aus MSCI-Indizes), Coinbase ca. −7,5 %. Cybersecurity-Werte springen: Palo Alto ca. +16 %, F5 ca. +19 %, Fortinet ca. +14 %, CrowdStrike ca. +3 %.",
+          "Nvidia-Chef Huang vor dem Senat: Huang bestritt, wissentlich Chips an Käufer verkauft zu haben, die sie nach China umleiten; eine Umleitung schloss er nicht aus. Abgeordnete verwiesen auf Widersprüche zur Aussage des Chefjuristen Tim Teter vom Mittwoch. Die Aktie lag vorbörslich über 4 % im Minus, drehte während der Anhörung aber ins Plus (ca. +80 Mrd. $ Börsenwert laut Bericht, 11:44 Uhr New York).",
+          "Salesforce ca. −9 % nach schwachem Ausblick; in Tokio zieht der Nikkei (+1,61 % auf 61.609,90) dank Chipwerten an: Advantest ca. +8 %, SoftBank Group +9,4 %, Tokyo Electron ca. +6 %. Fast Retailing −7,3 % bremst."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Warnung zur Verschlüsselung: Eine gemeinsame Empfehlung von US-Sicherheitsbehörden zum Wechsel auf quantensichere Verfahren schürt die Sorge, dass heutige Kryptografie angreifbar wird. Folge: Ausverkauf bei Bitcoin und Kryptowerten, Gewinne bei Cybersecurity-Anbietern, Druck auf Banken und Börsenbetreiber.",
+            "markets": "Krypto, Cybersecurity, Banken, Deutsche Börse, Coinbase"
+          },
+          {
+            "scope": "global",
+            "text": "US-Zinsen bleiben über 5 %: Die 10-jährige Rendite steigt auf ca. 5,09 %. Erstanträge auf Arbeitslosenhilfe lagen unter den Erwartungen (laut Bericht 181.000, tiefster Stand seit 1969), der Dienstleistungs-Index (ISM) erneut besser als erwartet. Märkte preisen eine Fed-Erhöhung um 0,25 Prozentpunkte am 9.12. zu ca. 91 % ein.",
+            "markets": "US-Anleihen, Dollar, Wachstumswerte, Gold, Schwellenländer"
+          },
+          {
+            "scope": "global",
+            "text": "Nvidia und China-Exporte: Die Senatsanhörung von Jensen Huang (Ausfuhrkontrollen für KI-Chips) hält den KI-Sektor in Atem. Die Aktie erholte sich während der Aussage; die politische Aufarbeitung (u. a. Vorladung von Handelsminister Lutnick) läuft weiter.",
+            "markets": "Halbleiter, Nasdaq, Japan/Korea/Taiwan-Tech"
+          },
+          {
+            "scope": "punktuell",
+            "text": "EZB vor der dritten Zinserhöhung des Jahres am 17.12.: Inflation in der Eurozone im November 3,7 %. Die Bund-Zinskurve ist sehr flach (2J 3,11 %, 10J 3,28 %): Der Markt erwartet eine Erhöhung, danach kaum mehr.",
+            "markets": "Bunds, Euro, Banken, Immobilienwerte"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Öl gibt nach: Brent fällt um ca. 2,3 % auf ca. 93,5 $, weil Händler die Hormus-Risiken nach dem starken Anstieg der Vortage weniger stark gewichten; US-Rohöllager stiegen um 3,3 Mio. Barrel.",
+            "markets": "Öl, Energiewerte, Airlines"
+          },
+          {
+            "scope": "punktuell",
+            "text": "China: Pläne für schärfere Kartellaufsicht drücken Tech-Werte (Tencent, Alibaba, Meituan); Dienstleistungs-Umfrage für November dagegen besser.",
+            "markets": "Hongkong, China-Tech"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX: wallstreet-online ca. 17:06 Uhr (Schlussbericht „DAX ausgebremst“). SMI: finanzen.ch (Uhrzeit ohne Angabe). EuroStoxx 50, Stoxx 600, CAC 40, FTSE MIB, IBEX 35: Trading Economics (Nachmittag, ohne Uhrzeit). Bestätigte Schlussstände lagen bei Redaktionsschluss nicht vor. Mittwoch-Schluss DAX 25.801 (+1,0 %), FTSE 100 10.924,10 (Rekord).",
+            "indices": [
+              {
+                "n": "DAX (ca. 17 Uhr)",
+                "v": "25.816,26",
+                "c": "−0,09 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "ca. 6.205",
+                "c": "−0,06 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "ca. 8.350",
+                "c": "−0,11 %"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "Intraday-Hoch 10.974"
+              },
+              {
+                "n": "SMI",
+                "v": "15.138",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "ca. 50.383",
+                "c": "−0,09 %"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "ca. 19.634",
+                "c": "−0,07 %"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "ca. 656",
+                "c": "±0 %"
+              }
+            ],
+            "news": [
+              "Der DAX eröffnete fester (Hoch 25.940), fiel bis Mittag auf ca. 25.796 und pendelte danach seitwärts nahe 26.000. Robuste US-Daten stützen die Konjunktur, nähren aber Sorgen vor weiteren Zinserhöhungen.",
+              "Gewinner (mittags): Daimler Truck +3,6 % (Jefferies sieht starke Lkw-Bestellungen in Nordamerika), Vonovia +2,2 % (Immobilienwerte gefragt), Zalando +1,8 %, Rheinmetall +1,8 %, Siemens Energy +1,8 %. Verlierer: Commerzbank −3,7 %, Deutsche Bank −3,3 %, Deutsche Börse −3,1 % (Bitcoin-Absturz belastet Finanzwerte), VW Vz. −2,1 %, BMW −2,0 %.",
+              "UniCredit will ein Misstrauensvotum gegen den gesamten Commerzbank-Vorstand. Europaweit erreichte der Gesundheitssektor ein Rekordhoch (Novo Nordisk ca. +3,9 %, GSK +3,3 %); Industriewerte fester."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Nikkei und Hang Seng: Schlussstände (ad-hoc-news/Reuters, Longbridge). Shanghai und ASX: Trading Economics. KOSPI und CSI 300: kein Schlussstand gefunden; KOSPI laut n-tv vormittags ca. +2,9 %.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "61.609,90",
+                "c": "+1,61 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "ca. 3.659",
+                "c": "−0,23 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.536,62",
+                "c": "−0,56 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "vormittags ca. +2,9 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "ca. 9.118",
+                "c": "+0,57 %"
+              }
+            ],
+            "news": [
+              "Japan: sechster Gewinntag in Folge, getragen von KI- und Chipwerten (Advantest, SoftBank Group, Tokyo Electron, Resonac +12,6 %). Der Yen bleibt mit ca. 160,8 je Dollar schwach; Interventionsrisiko im Blick.",
+              "Hongkong: Tech schwach nach Plänen für schärfere Kartellaufsicht (Meituan −2,3 %, Tencent −0,9 %); Biotech stützt (Akeso +10,8 %). Korea und Taiwan mit kräftigen Chipgewinnen (SK Hynix ca. +4 %, Samsung ca. +2,6 %)."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand 11:41 Uhr New York (17:41 MEZ) laut Canadian Press/BNN; Nasdaq 100 zu diesem Zeitpunkt n. v., stattdessen Nasdaq Composite. Vortagesschluss (Mi): S&P 500 7.401,26 (−0,04 %), Nasdaq 100 27.367,56 (−0,57 %), Dow 51.257,32 (+0,63 %).",
+            "indices": [
+              {
+                "n": "S&P 500 (17:41 MEZ)",
+                "v": "7.388,14",
+                "c": "−0,18 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:41 MEZ)",
+                "v": "24.751,07",
+                "c": "+0,25 %"
+              },
+              {
+                "n": "Dow Jones (17:41 MEZ)",
+                "v": "51.030,61",
+                "c": "−0,44 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "S&P 500 (Schluss Mi)",
+                "v": "7.401,26",
+                "c": "−0,04 %"
+              },
+              {
+                "n": "Nasdaq 100 (Schluss Mi)",
+                "v": "27.367,56",
+                "c": "−0,57 %"
+              }
+            ],
+            "news": [
+              "Gemischter Handel: Tech erholt sich mit Nvidia, Finanzwerte verlieren ca. 2 % (Krypto-Absturz), Small Caps schwächer. Der Dow hatte zuvor in 7 Tagen ca. 6,5 % zugelegt.",
+              "Einzelwerte: Palo Alto, F5, Fortinet und Biogen (+15,6 %) stark; Salesforce, Strategy, Coinbase, Hormel (−14,8 %) und Dexcom (−13,9 %) schwach."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "3,11 %",
+              "c": "n. v.",
+              "note": "mittags"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,28 %",
+              "c": "−3 bp",
+              "note": "mittags"
+            },
+            {
+              "n": "Bund 30J",
+              "v": "3,68 %",
+              "c": "n. v."
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "US 10J",
+              "v": "5,09 %",
+              "c": "+2 bp",
+              "note": "Vortag 5,076 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,44 %",
+              "c": "+2 bp",
+              "note": "Vortag 5,425 %"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            }
+          ],
+          "comment": [
+            "Transatlantische Schere: US-Renditen steigen weiter (10J seit September zwischen 4,90 und 5,10 %), Bunds geben nach. Der Abstand US–Bund 10J weitet sich auf rund 180 bp; das stützt den Dollar (EUR/USD nahe 20-Monats-Tief).",
+            "Bund-Kurve sehr flach: nur 17 bp zwischen 2 und 10 Jahren, 3-Jährige rentieren unter 2-Jährigen. Der Markt erwartet eine EZB-Erhöhung am 17.12. (Einlagensatz dann 2,75 %), danach eher Pause.",
+            "Fed: Eine Erhöhung um 0,25 Prozentpunkte am 9.12. gilt als nahezu sicher (ca. 91 %). Der Arbeitsmarktbericht am Freitag entscheidet, ob Wetten auf einen großen Schritt zunehmen."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent ($/Barrel, ca. 17 Uhr)",
+            "v": "93,52",
+            "c": "−2,34 %"
+          },
+          {
+            "n": "WTI Jan. (17:41 MEZ)",
+            "v": "85,14",
+            "c": "−2,1 %"
+          },
+          {
+            "n": "Gold ($/Unze, ca. 17 Uhr)",
+            "v": "3.759",
+            "c": "+2,70 %"
+          },
+          {
+            "n": "Silber",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0831",
+            "c": "−0,07 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 160,9",
+            "c": "+0,06 %"
+          },
+          {
+            "n": "Bitcoin ($)",
+            "v": "ca. 53.000–56.000",
+            "c": "ca. −5 bis −9 %"
+          }
+        ],
+        "cfNews": [
+          "Gold steigt kräftig trotz hoher US-Renditen: Die Verschlüsselungs-Sorge und der Krypto-Ausverkauf treiben Anleger in den klassischen sicheren Hafen. Öl gibt nach dem Hormus-Anstieg der Vortage nach.",
+          "Der Dollar bleibt fest (Fed-Erhöhung eingepreist), der Euro notiert nahe dem Jahrestief; beim Yen um 161 steigt die Gefahr einer Intervention Japans."
+        ],
+        "tomorrow": [
+          "Fr 14:30 MEZ: US-Arbeitsmarktbericht November (neue Stellen, Arbeitslosenquote, Löhne). Wichtigste Zahl vor der Fed-Sitzung am 9.12.; ADP hatte nur +76.000 gezeigt.",
+          "Nachwirkung der Huang-Anhörung und mögliche weitere Vorladungen (Handelsminister Lutnick) – Nvidia und Chipwerte bleiben im Fokus.",
+          "Krypto und Cybersecurity: Ob sich der Bitcoin-Ausverkauf nach der Quanten-Warnung fortsetzt; Folgen für Banken und Börsenbetreiber.",
+          "Ausblick: Fed-Entscheid 9.12., EZB-Entscheid 17.12."
+        ],
+        "sources": [
+          {
+            "t": "wallstreet-online: Aktien Frankfurt Schluss – DAX ausgebremst",
+            "u": "https://www.wallstreet-online.de/nachricht/21788210-aktien-frankfurt-schluss-dax-ausgebremst-boerse-konjunkturoptimismus-zinspessimismus"
+          },
+          {
+            "t": "finanzen.ch: DAX schwächelt am Mittag",
+            "u": "https://www.finanzen.ch/nachrichten/aktien/schwacher-handel-dax-schwaechelt-am-mittag-1036820559"
+          },
+          {
+            "t": "Reuters via AOL: STOXX 600 edges higher",
+            "u": "https://www.aol.com/articles/european-shares-gain-industrials-tech-082811000.html"
+          },
+          {
+            "t": "ariva/dpa-AFX: Börsentag auf einen Blick",
+            "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-wenig-bewegung-12228673"
+          },
+          {
+            "t": "Trading Economics: Euro Area Stock Market",
+            "u": "https://tradingeconomics.com/euro-area/stock-market"
+          },
+          {
+            "t": "n-tv via lomazoma: Der Börsentag 3. Dezember",
+            "u": "https://lomazoma.com/der-boersentag-donnerstag-3-dezember-2026/"
+          },
+          {
+            "t": "ad-hoc-news: Nikkei 225 closes 1.61% higher",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/nikkei-225-closes-1-61-prozent-higher-as-tech-shares-lead-gains/70605016"
+          },
+          {
+            "t": "ad-hoc-news: Hang Seng closes 0.56% lower",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-56-prozent-lower-as-tech-stocks-weigh/70604980"
+          },
+          {
+            "t": "BNN Bloomberg/Canadian Press: US markets mixed",
+            "u": "https://www.bnnbloomberg.ca/markets/2026/12/03/sptsx-composite-down-in-late-morning-trading-us-stock-markets-mixed/"
+          },
+          {
+            "t": "24/7 Wall St.: S&P 500 Today",
+            "u": "https://247wallst.com/investing/2026/12/03/sp-500-today-what-investors-need-to-know-after-the-stock-market-opened/"
+          },
+          {
+            "t": "Yahoo/Zacks: Stock Market News for Dec 3",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-3-081400488.html"
+          },
+          {
+            "t": "CryptoBriefing: Nvidia adds $80B as Huang testifies",
+            "u": "https://cryptobriefing.com/nvidia-stock-adds-80b-huang-testimony/"
+          },
+          {
+            "t": "ROIC: US Treasury yields rise, 10-year tops 5.09%",
+            "u": "https://www.roic.ai/news/us-treasury-yields-rise-10-year-tops-509-12-03-2026"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen-Zinskurve 3.12.",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-zinskurve-von-287-bis-368-prozent-dreijaehrige-unter-der"
+          },
+          {
+            "t": "NordFX: Market Pulse 3.12.",
+            "u": "https://nordfx.com/market-news/market-pulse-december-03-2026"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-02",
       "marketUpdate": {
