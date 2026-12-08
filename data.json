@@ -1,6 +1,380 @@
 {
-  "updated": "2026-12-07T18:10:00+01:00",
+  "updated": "2026-12-08T18:20:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-08",
+      "marketUpdate": {
+        "summary": "Atempause vor dem Fed-Entscheid: Nach zwei Tech-Ausverkaufstagen erholen sich Asien (KOSPI +2 %, Nikkei wieder über 60.000) und Nvidia leicht, die Wall Street tritt am Mittag auf der Stelle. Der DAX schließt mit −0,16 % auf 25.759 knapp im Minus, belastet von Gewinnwarnungen bei Thyssenkrupp (ca. −11 %) und Dürr (über −16 %).",
+        "highlights": [
+          "Gewinnwarnungen in Deutschland: Thyssenkrupp fällt nach einem schwachen Ausblick für 2026/27 (Rückkehr in die Verlustzone) um fast 11 % und ist größter MDAX-Verlierer. Dürr bricht nach gesenkten Zielen für 2026 und 2030 um über 16 % auf ein 14-Jahres-Tief ein; Schott Pharma verliert über 13 % nach verhaltenen Zielen für 2027.",
+          "Asien dreht ins Plus: Der KOSPI macht ein Minus von ca. 2,3 % am Morgen wett und schließt +2,0 % auf 5.328,41; der Nikkei steigt um 0,65 % auf 60.012,33. SoftBank +7,5 %, SK Hynix +2,9 %, Kioxia −2,0 %. Chinas Exporte springen im November um 30,2 % zum Vorjahr; Japans BIP Q3 wurde auf −0,8 % (annualisiert) nach unten revidiert.",
+          "Nvidia stabilisiert sich: Nach −5,7 % am Montag (130,87 $) steigt die Aktie früh um ca. 1,5–2 %, weil der Konzern die verspäteten Quartalsunterlagen am Mittwoch fertigstellen will. Micron ca. +2 %, Tesla ca. −1,5 % nach −10,4 % am Montag. In Europa profitieren ASML (+1,5 %) und Infineon (ca. +1,6 % am Mittag)."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Fed-Sitzung begonnen (Entscheid Mi., 20:00 MEZ): Eine Erhöhung um 0,25 Prozentpunkte auf 4,00–4,25 % gilt als so gut wie sicher (Reuters-Umfrage: alle 93 Ökonomen). Anleger halten sich zurück, Umsätze dünn; entscheidend werden die neuen Zinsprognosen (Dot Plot) und die Pressekonferenz.",
+            "markets": "US-Anleihen, Dollar, Wachstumswerte, Gold"
+          },
+          {
+            "scope": "global",
+            "text": "KI-Zweifel bleiben, aber Erholungsversuch: Nach dem OpenAI-Bericht und Nvidias verspätetem Quartalsbericht kaufen Anleger Chipwerte vorsichtig zurück. Die Frage, ob sich die hohen KI-Investitionen rechnen, bremst aber jede Rally; am Mittwochabend kommt Broadcom.",
+            "markets": "Halbleiter, Nasdaq, Korea/Japan-Tech, ASML, Infineon"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Schwache deutsche Industrie: Die Produktion fiel im Oktober um 2,8 % zum Vormonat (Autos −12,3 %). Dazu Gewinnwarnungen bei Thyssenkrupp und Dürr – das drückt Industrie- und Nebenwerte.",
+            "markets": "MDAX, SDAX, Maschinenbau, Stahl, Autos"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Öl schwankt um 90 $: Die IEA erwartet ein Überangebot, Öl fiel vier Tage in Folge. Eine von Irans Marine gemeldete Minenexplosion an einem Tanker östlich von Hormus und neue US-Iran-Sanktionen trieben Brent zeitweise auf ca. 91 $, danach gab der Preis wieder nach.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "China: Starke Exporte (+30,2 % im November) und Zusagen der Führung für mehr Konjunkturhilfe stützen chinesische und Hongkonger Aktien.",
+            "markets": "China, Hongkong, Rohstoffe, Exportwerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX, MDAX, EuroStoxx 50: dpa-AFX-Schluss (17:47/17:54). Weitere Indizes: keine verlässlichen Schlussstände gefunden; laut dpa-AFX gaben FTSE 100 und SMI leicht nach, am Vormittag lagen CAC 40 und IBEX ca. +0,6 % im Plus (Yahoo/Reuters), der Stoxx 600 gab seine Gewinne im Verlauf ab (Newsquawk).",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.758,99",
+                "c": "−0,16 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.131,96",
+                "c": "−0,86 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "n. v.",
+                "c": "−0,23 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "leicht im Minus"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "leicht im Minus"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Der DAX schaffte im Hoch ca. 25.985 Punkte, scheiterte aber erneut an 26.000 und rutschte am Nachmittag leicht ins Minus. Lethargischer Handel vor der Fed; Rekordhoch Mitte November knapp über 27.000.",
+              "Gewinner zur Mittagszeit: Infineon (+1,6 %), Deutsche Bank, Continental, BASF; Chip-Nebenwerte (Elmos, Aixtron, Jenoptik, Süss, Siltronic) +0,8 bis +3,4 %. Verlierer: adidas (ca. −2,4 %), Rheinmetall (ca. −2 %), Beiersdorf, VW, Bayer.",
+              "Thyssenkrupp fast −11 %, Dürr über −16 %, Schott Pharma über −13 % nach schwachen Ausblicken. Prosus +2 % nach Hochstufung durch Goldman Sachs."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Nikkei und KOSPI: Schlussstände (TradingKey/AP). Hang Seng und Shanghai: AP-Stände am späten Handel, Schluss nicht bestätigt. CSI 300, Shenzhen-Schluss und Taiex-Schluss: n. v.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.012,33",
+                "c": "+0,65 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "ca. 3.640",
+                "c": "ca. +1,1 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "ca. 22.582",
+                "c": "ca. +1,0 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.328,41",
+                "c": "+2,00 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "ca. +0,2 bis +0,7 %"
+              },
+              {
+                "n": "S&P/ASX 200",
+                "v": "ca. 9.136",
+                "c": "−0,1 %"
+              }
+            ],
+            "news": [
+              "Nach drei Verlusttagen fängt sich Asien: Der KOSPI dreht von −2,3 % am Morgen auf +2 %, getragen von SK Hynix (+2,9 %) und Samsung (+0,8 %); der Nikkei holt die 60.000 zurück, SoftBank +7,5 %, Tokyo Electron fester.",
+              "China: Exporte im November +30,2 % zum Vorjahr, der Jahres-Handelsüberschuss nähert sich dem Rekord. Die Politbüro-Sitzung vom Montag versprach mehr Konjunkturhilfe. Australiens Notenbank hielt den Leitzins bei 4,85 %."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstände 11:41 Uhr New York = 17:41 MEZ (Canadian Press/BNN). Laut dpa-AFX traten Dow und Nasdaq 100 zum Frankfurter Schluss (ca. 17:45) auf der Stelle. Vortagesschluss Mo., 7.12.: S&P 500 7.222,54 (−1,02 %), Nasdaq Composite 23.826,04 (−1,49 %), Nasdaq 100 −1,64 %, Dow 50.420,61 (−0,67 %), VIX 23,26.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:41 MEZ)",
+                "v": "7.213,08",
+                "c": "−0,13 %"
+              },
+              {
+                "n": "Nasdaq 100 (ca. 17:45 MEZ)",
+                "v": "n. v.",
+                "c": "ca. ±0 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:41 MEZ)",
+                "v": "23.823,34",
+                "c": "−0,01 %"
+              },
+              {
+                "n": "Dow Jones (17:41 MEZ)",
+                "v": "50.391,14",
+                "c": "−0,06 %"
+              },
+              {
+                "n": "S&P 500 Schluss Mo.",
+                "v": "7.222,54",
+                "c": "−1,02 %"
+              },
+              {
+                "n": "Nasdaq Composite Schluss Mo.",
+                "v": "23.826,04",
+                "c": "−1,49 %"
+              }
+            ],
+            "news": [
+              "Freundlicher Start (S&P 500 +0,1 %, Nasdaq +0,2 %), danach seitwärts. Nvidia ca. +1,5 % (Unterlagen sollen Mittwoch kommen), Micron ca. +2 %, Broadcom leicht fester; Tesla ca. −1,5 %.",
+              "Vorbörslich gefragt: TKO Group ca. +22 %, Ralph Lauren ca. +6,4 %, Coherent ca. +4,4 %; schwächer Sempra ca. −4,4 %, Everest Group ca. −3 % (Eurasia Business News, vorbörslich).",
+              "Nach Börsenschluss: AutoZone, GameStop, Lululemon (Termine laut aktiencheck). Mittwoch: Fed-Entscheid, danach Adobe und Broadcom."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Schatz-Auktion (Dez. 2028): Durchschnittsrendite 3,03 % (zuvor 3,10 %), nur 3,05 von 4 Mrd. € zugeteilt"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,21 %",
+              "c": "ca. −1 bp",
+              "note": "Trading Economics via aktiencheck, Morgen; tiefster Stand seit 14 Wochen; Bund-Future +34 Ticks (Newsquawk)"
+            },
+            {
+              "n": "US 2J",
+              "v": "ca. 4,82 %",
+              "c": "ca. +3 bp",
+              "note": "Eurasia Business News (Uhrzeit unklar); Mo. 4,79 % (US-Treasury)"
+            },
+            {
+              "n": "US 10J",
+              "v": "ca. 5,00–5,02 %",
+              "c": "ca. ±0 bp",
+              "note": "AP 16:09 MEZ ca. 5,01 %; Mo. 5,01 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "ca. 5,38 %",
+              "c": "ca. +1 bp",
+              "note": "Eurasia Business News (Uhrzeit unklar); Mo. 5,37 %"
+            },
+            {
+              "n": "Spread OAT–Bund 10J",
+              "v": "ca. 126 bp",
+              "c": "n. v.",
+              "note": "Newsquawk; OAT 10J damit ca. 4,47 %"
+            },
+            {
+              "n": "Spread BTP–Bund 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "kein Wert für heute gefunden (Mo. 99,4 bp)"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "kein Wert für heute gefunden"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "leicht fallend",
+              "note": "Gilt-Future +21 Ticks; Auktion 2036er Gilt: Durchschnittsrendite 5,135 % (zuvor 5,418 %), 3,31-fach überzeichnet"
+            }
+          ],
+          "comment": [
+            "Ruhiger Tag vor der Fed: US-Renditen kaum verändert (10J ca. 5,0 %), die Kurve bleibt steil (2J ca. 4,82 %, 30J ca. 5,38 %). Abstand US–Bund 10J ca. 180 bp.",
+            "Fed (Mi., 20:00 MEZ, danach Pressekonferenz): +25 bp auf 4,00–4,25 % gilt als eingepreist. Wichtiger sind die neuen Prognosen: Signalisieren sie weitere Erhöhungen 2027, dürften kurze Renditen steigen. Druck kommt von Präsident Trump, der Zinssenkungen fordert; US-Inflation (Do.) erwartet ca. 3,7 %.",
+            "Europa: Bunds gefragt nach der schwachen Industrieproduktion; 10J auf 14-Wochen-Tief. Die Schatz-Auktion lief aber schwach (nur ca. 76 % zugeteilt). EZB (17.12.) wird eine Erhöhung um 25 bp auf 2,75 % zugetraut; Inflation Eurozone November 3,7 %.",
+            "Frankreich bleibt mit ca. 126 bp Aufschlag zum Bund teurer als Italien; in Paris droht beim Sozialhaushalt erneut Artikel 49.3."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent ($/Barrel)",
+            "v": "89,51",
+            "c": "−0,4 %"
+          },
+          {
+            "n": "WTI ($/Barrel)",
+            "v": "81,53",
+            "c": "−0,1 %"
+          },
+          {
+            "n": "Gold ($/Unze, Feb.-Future)",
+            "v": "3.798,0",
+            "c": "+0,35 %"
+          },
+          {
+            "n": "Silber ($/Unze)",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Erdgas (Januar, €/MWh)",
+            "v": "ca. 79",
+            "c": "ca. +5 %"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0872",
+            "c": "ca. ±0 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 160,4",
+            "c": "ca. ±0 %"
+          },
+          {
+            "n": "Bitcoin ($)",
+            "v": "ca. 47.000–47.500",
+            "c": "n. v."
+          }
+        ],
+        "cfNews": [
+          "Öl: Brent schwankte zwischen 89,14 und 90,94 $ (Minen-Meldung aus Hormus, neue US-Iran-Sanktionen) und lag um 17 Uhr bei 89,51 $ (−0,4 %, dts); WTI 81,53 $ um 17:41 MEZ. Gold-Future +13 $ auf 3.798 $ (17:41 MEZ). Erdgas +5 % auf ca. 79 €/MWh (dts).",
+          "Euro stabil um 1,087 $ (Spanne 1,0836–1,0877), Yen schwach bei ca. 160,4 je Dollar; Bitcoin nach einem Wochenminus von ca. 20 % bei ca. 47.000 $."
+        ],
+        "tomorrow": [
+          "02:30 China: Verbraucher- und Erzeugerpreise November",
+          "08:00 TUI Jahreszahlen; 08:00 Deutschland: Handelsbilanz Oktober",
+          "10:30 Bundestag u. a. mit GWB-Novelle (Fusionskontrolle) und Gesetz zum Spritpreis-Deckel; Bundeskabinett tagt",
+          "Nvidia: Frist für den verspäteten Quartalsbericht (10-Q)",
+          "15:45 Bank of Canada Zinsentscheid",
+          "20:00 Fed-Zinsentscheid mit neuen Projektionen (erwartet +25 bp auf 4,00–4,25 %), danach Pressekonferenz",
+          "22:05 Adobe Q4-Zahlen; 22:15 Broadcom Q4-Zahlen",
+          "Ausblick: Do. 10.12. 14:30 US-Inflation (CPI) November; 17.12. EZB; 18.12. Bank of Japan"
+        ],
+        "sources": [
+          {
+            "t": "dpa-AFX: Aktien Frankfurt Schluss (ad-hoc-news, 08.12.)",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/roundup-aktien-frankfurt-schluss-dax-schwaechelt-vor-zinsentscheidung-in-den-usa/70658061"
+          },
+          {
+            "t": "dts: Dax fällt auf 25.759 Punkte (ad-hoc-news)",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-faellt-auf-25-759-punkte-vor-fed-zinsentscheid/70658046"
+          },
+          {
+            "t": "dpa-AFX: Dax gibt Gewinne ab (ariva, Mittag)",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-gibt-gewinne-ab-weitere-erholung-12234179"
+          },
+          {
+            "t": "ad-hoc-news: DAX bei L&S am Dienstagmittag",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-gibt-bei-l-und-s-am-dienstagmittag-leicht-nach-ki-sorgen/70657177"
+          },
+          {
+            "t": "diebewertung: Frankfurter Börse am 8. Dezember 2026",
+            "u": "https://www.diebewertung.de/frankfurter-boerse-am-8-dezember-2026-anleger-zwischen-jahresendrally-zinsentscheidungen-und-konjunktursorgen/"
+          },
+          {
+            "t": "Newsquawk European Market Wrap 8.12. (stocknow)",
+            "u": "https://stocknow.ai/en/breaking-news/ztrxtyrsa8svff08cqdzr6of/newsquawk-european-market-wrap-8th-december-2026"
+          },
+          {
+            "t": "Yahoo/Reuters: European shares advance as oil declines",
+            "u": "https://uk.finance.yahoo.com/news/european-shares-advance-oil-prices-095817575.html"
+          },
+          {
+            "t": "TradingKey: Kospi +2 %, Nikkei über 60.000",
+            "u": "https://tradingkey.com/analysis/stocks/more/262339062-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+          },
+          {
+            "t": "AP: Asian stocks after Nvidia slide",
+            "u": "https://www.clickondetroit.com/business/2026/12/08/asian-stocks-are-mixed-after-nvidia-and-other-ai-stocks-drag-wall-st-lower/"
+          },
+          {
+            "t": "Edge: US Market Wrap 7 December",
+            "u": "https://edgeconsultancykw.com/us-market-wrap-7-december-2026/"
+          },
+          {
+            "t": "Canadian Press/BNN: US markets late morning",
+            "u": "https://bnnbloomberg.ca/markets/2026/12/08/canadian-and-us-stock-markets-down-in-late-morning-trading"
+          },
+          {
+            "t": "AP: Wall Street opens higher (Post-Gazette)",
+            "u": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-8-2026-ESMD77QWMYIIWTJ7MT7QYUKQP4/"
+          },
+          {
+            "t": "FinanceFeeds: Dow Jones 50.421 vor Fed",
+            "u": "https://financefeeds.com/dow-jones-50421-tuesday-three-straight-losses-as-fed-meeting-opens-bull-51257-bear-50183/"
+          },
+          {
+            "t": "Eurasia Business News: Stock Market Today 8.12.",
+            "u": "https://eurasiabusinessnews.com/2026/12/08/stock-market-today-december-8-2026-futures-rise-before-the-fed-meeting-after-two-tech-sell-offs/"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen-Rendite 3,21 %",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-rendite-321-prozent-inflation-37-prozent-bleibt-sparern-real-ein"
+          },
+          {
+            "t": "aktiencheck: Super-Mittwoch am 9. Dezember",
+            "u": "https://aktiencheck.de/artikel/super-mittwoch-am-9-dezember-fed-entscheid-um-2000-uhr-bundestag-ab-1030-uhr"
+          },
+          {
+            "t": "aktiencheck: Börsentermine der Woche",
+            "u": "https://aktiencheck.de/artikel/boersentermine-woche-7-bis-11-dezember-2026-fed-inflation-thyssenkrupp-tui"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-07",
       "marketUpdate": {
