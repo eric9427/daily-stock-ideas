@@ -1,6 +1,375 @@
 {
-  "updated": "2026-12-08T18:20:00+01:00",
+  "updated": "2026-12-09T17:54:30+01:00",
   "editions": [
+    {
+      "date": "2026-12-09",
+      "marketUpdate": {
+        "summary": "Erholung vor dem Fed-Entscheid (20:00 MEZ): Der DAX steigt um 0,84 % auf 25.975 und kratzt an 26.000, Italien und Frankreich legen über 1 % zu. Asien fällt dagegen wegen Chipwerten, die Wall Street tritt am Mittag auf der Stelle – Bitcoin springt zurück über 50.000 $.",
+        "highlights": [
+          "Übernahmen und Zahlen bewegen Europa: TUI steigt um rund 10 % (Gewinnrückgang kleiner als befürchtet, überraschend hohe Dividende), Ströer +7,5 % nach einem Übernahmeangebot zweier Finanzinvestoren zu 44,75 €. Melrose springt um 22 % (Bain-Konsortium prüft Übernahme), Nexans fällt um 20 % nach einem 4,4-Mrd.-$-Zukauf. ElringKlinger bricht nach dem sofortigen Abgang des Chefs um ca. 16 % ein.",
+          "Chips gespalten: In Asien rutschen Tokyo Electron (−8,3 %) und Kioxia (−6,3 %) ab, Nikkei −1,1 %. In den USA erholen sich Halbleiter dagegen (SOX ca. +2 %): Micron über +8 %, weil eine Rückkaufsperre aus den CHIPS-Act-Hilfen ausgelaufen ist; Nvidia ca. +1,5–2 % vor der Frist für den verspäteten Quartalsbericht heute 23:30 MEZ. ASML und BE Semi in Europa ca. −3 % (Warnung vor strengeren US-Exportregeln für China).",
+          "Krypto-Comeback: Bitcoin steigt um ca. 6,6 % auf rund 50.560 $ und liegt erstmals seit etwa einer Woche wieder über 50.000 $ – nach der schlechtesten Woche seit Juni 2022. Coinbase ca. +11 %, Strategy ca. +9 %, Mara ca. +13 %."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Fed-Entscheid heute 20:00 MEZ, Pressekonferenz mit Chef Kevin Warsh um 20:30: Eine Zinserhöhung um 0,25 Prozentpunkte auf 4,00–4,25 % ist zu ca. 95 % eingepreist (CME FedWatch). Spannend sind die neuen Zinsprognosen (Dot Plot) für 2027 – der Markt rechnet mit mindestens zwei weiteren Erhöhungen. Warsh will keine Vorab-Signale geben; das Weiße Haus drängt öffentlich auf Senkungen.",
+            "markets": "US-Anleihen, Dollar, Wachstumswerte, Gold, Krypto"
+          },
+          {
+            "scope": "global",
+            "text": "Weltweit straffen Notenbanken: Kanada und Neuseeland erhöhten ihre Leitzinsen um je 0,25 Punkte (auf 2,75 % bzw. 3,00 %, laut Newsquawk). Bundesbank-Chef Nagel hält eine weitere EZB-Erhöhung für möglich; für nächste Woche wird ein EZB-Schritt erwartet. Teurere Kredite bremsen Konjunktur, stützen aber Banken.",
+            "markets": "Anleihen, Banken, Währungen (CAD, NZD, EUR)"
+          },
+          {
+            "scope": "global",
+            "text": "KI-Zweifel ebben vorerst ab: Nvidia will den verspäteten Quartalsbericht fristgerecht einreichen, Konzernchef Huang sagt am Donnerstag vor dem Geheimdienstausschuss des US-Repräsentantenhauses aus. Heute Abend berichtet Broadcom – ein wichtiger Test, ob sich KI-Ausgaben auszahlen. Asien handelte noch die Sorgen vom Vortag (Chipwerte unter Druck).",
+            "markets": "Halbleiter, Nasdaq, Japan/Korea/Taiwan-Tech, ASML"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Schwacher deutscher Außenhandel: Die Exporte fielen im Oktober um 2,1 % zum Vormonat (erwartet −0,1 %), der Überschuss sank auf 11,9 Mrd. € (erwartet 16,4 Mrd.). Der DAX ignorierte das, getragen von Firmen-News und Übernahmefantasie.",
+            "markets": "Exportwerte, Autos, Maschinenbau, Euro"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Öl zwischen Krieg und Überangebot: Huthi-Angriffe in Saudi-Arabien und eine Minenexplosion an einem Tanker nahe Hormus stützen, ein Lageraufbau in den USA (API: +2,2 Mio. Barrel) und die Sorge vor einem Überangebot bremsen. Brent pendelt um 91 $.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Frankreich: Premier Lecornu drückt den Haushalt per Artikel 49.3 ohne Abstimmung durch, die Opposition reagiert mit Misstrauensanträgen. Das Defizit 2026 dürfte bei 5,4 % liegen – französische Anleihen geben nach (OAT-Rendite +3 bp).",
+            "markets": "OAT, französische Banken, Euro"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX und MDAX: dpa-AFX-Schlussbericht (DAX-Kurs 17:36 Uhr). EuroStoxx 50, CAC 40, FTSE 100, FTSE MIB, IBEX 35: späte Stände ohne Zeitangabe (finanzen.at-Ticker bzw. Trading Economics), daher „ca.“. SMI: kein verlässlicher Stand gefunden.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.975,26",
+                "c": "+0,84 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.622,29",
+                "c": "+1,63 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "ca. 6.213",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "ca. 8.398",
+                "c": "+1,05 %"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "ca. 11.002",
+                "c": "+0,46 %"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "ca. 50.523",
+                "c": "+1,52 %"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "ca. 19.540",
+                "c": "+0,72 %"
+              }
+            ],
+            "news": [
+              "Der DAX überspringt am Nachmittag kurz die 26.000 Punkte (Hoch ca. 26.045) und schließt mit +0,84 % knapp darunter. Gewinner: MTU (+4,3 %), Deutsche Bank (+2,5 %), Bayer, Continental, Airbus (je ca. +2,2–2,5 %), VW (+2 %, Analysten sehen den teuersten Teil des Umbaus als erledigt). Verlierer: Fresenius Medical Care (−1,3 %), Symrise, RWE.",
+              "Nebenwerte stark: TUI ca. +10 %, Renk ca. +5 % (Umsatzziel über 4 Mrd. € bis 2035), Ströer +7,5 % (Übernahmeangebot), Hornbach ca. +4 % (Prognose erhöht). ElringKlinger ca. −16 % nach CEO-Abgang.",
+              "Europa: Rüstung (+1,5 %), Banken und Medien vorn, Tech ca. −1 % (ASML, BE Semi je ca. −3 %). Melrose +22 %, Nexans −20 %."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Stände im späten Handel laut AP (NordFX bestätigt Größenordnung), Schluss nicht separat bestätigt. CSI 300: kein Wert gefunden; Taiex nur Veränderung.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "59.313,58",
+                "c": "−1,1 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.624,75",
+                "c": "−0,5 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.381,52",
+                "c": "−0,8 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.273,30",
+                "c": "−1,0 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "−1,4 %"
+              },
+              {
+                "n": "S&P/ASX 200",
+                "v": "9.115,30",
+                "c": "−0,2 %"
+              }
+            ],
+            "news": [
+              "Chipwerte drücken Asien trotz Tech-Erholung an der Wall Street am Vortag: Tokyo Electron −8,3 %, Kioxia −6,3 %, SK Hynix −3 %, Samsung −2,6 %. Der Nikkei fällt wieder unter 60.000.",
+              "China: Verbraucherpreise im November +0,6 % zum Vorjahr (Oktober +0,7 %), wie erwartet. Der Yen bleibt mit ca. 161 je Dollar schwach; die Bank of Japan tagt am 17./18. Dezember."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstände ca. 11:35–11:41 Uhr New York = 17:35–17:41 MEZ (Reuters/Yahoo Finance). Vortag (Di., 8.12.) Schluss: S&P 500 7.257,08 (+0,5 %), Nasdaq Composite 24.026,11 (+0,8 %), Dow 50.738,80 (+0,6 %); Nasdaq-100-Schluss: n. v.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:41 MEZ)",
+                "v": "7.255,06",
+                "c": "−0,03 %"
+              },
+              {
+                "n": "Nasdaq 100 (Mittag)",
+                "v": "26.805,10",
+                "c": "+0,43 %"
+              },
+              {
+                "n": "Nasdaq Composite (ca. 17:35 MEZ)",
+                "v": "24.074,31",
+                "c": "+0,20 %"
+              },
+              {
+                "n": "Dow Jones (17:35 MEZ)",
+                "v": "50.700,34",
+                "c": "−0,08 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.257,08",
+                "c": "+0,5 %"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "24.026,11",
+                "c": "+0,8 %"
+              }
+            ],
+            "news": [
+              "Nach festerem Start (S&P 500 zeitweise +0,35 %) schmilzt das Plus bis Mittag ab: Chips (Micron +8 %, Nvidia ca. +1,5–2 %, Synopsys +5,7 % nach starker Prognose) gegen schwache Megacaps (Microsoft −2,2 %, Tesla −2,1 %). Lululemon −2,6 % nach Ausstieg aus dem Schuhgeschäft und gesenkter Umsatzprognose.",
+              "Krypto-Werte gefragt (Coinbase +11 %, Strategy +9 %). Hausverkäufe im November −14,7 % zum Vorjahr, niedrigstes Niveau seit 2010. Nach US-Schluss: Broadcom und Adobe."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "3,05 %",
+              "c": "+1 bp",
+              "note": "Trading Economics, ohne Uhrzeit"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,18 %",
+              "c": "+1 bp",
+              "note": "Vortag 3,21 % war 14-Wochen-Tief; Bloomberg 16 Uhr: 3,19 %"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,79 %",
+              "c": "−3 bp",
+              "note": "Kiplinger 17:18 MEZ; Vortag ca. 4,82 %"
+            },
+            {
+              "n": "US 10J",
+              "v": "4,97 %",
+              "c": "−3 bp",
+              "note": "Yahoo Finance, Mittag"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "laut Kiplinger leicht gefallen; Vortag 5,36 %"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "ca. 100 bp",
+              "c": "+1 bp",
+              "note": "Radiocor zur Eröffnung; BTP 10J 4,17 %"
+            },
+            {
+              "n": "OAT 10J",
+              "v": "4,49 %",
+              "c": "+3 bp",
+              "note": "Trading Economics; Spread zum Bund ca. 131 bp"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,65 %",
+              "c": "+3 bp"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,13 %",
+              "c": "±0 bp"
+            }
+          ],
+          "comment": [
+            "US-Anleihen vor der Fed leicht gefragt: Die Renditen fallen um ca. 3 bp, die 10-jährige rutscht unter 5 %. Die Zinserhöhung heute ist eingepreist; Risiko für Anleihen ist ein Dot Plot mit mehr als zwei Erhöhungen 2027.",
+            "US-Kurve flach: 10J minus 2J nur ca. 18 bp – Anleger erwarten, dass hohe Leitzinsen das Wachstum bremsen. Citigroup meint, der Markt signalisiere schon jetzt zu hohe Zinsen und Senkungen 2027.",
+            "Europa: Bunds geben leicht nach (Rendite ca. +1 bp), die Bund-Kurve ist mit 2J 3,05 % und 10J 3,18 % sehr flach. Erwartet wird eine EZB-Erhöhung nächste Woche.",
+            "Frankreich unter Druck: OAT +3 bp wegen des per 49.3 durchgedrückten Haushalts und Misstrauensanträgen; der Abstand zum Bund liegt bei ca. 131 bp und damit deutlich über Italien (ca. 100 bp)."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent ($/Barrel)",
+            "v": "ca. 90,6–91,3",
+            "c": "n. v."
+          },
+          {
+            "n": "WTI ($/Barrel)",
+            "v": "83,17",
+            "c": "+1,1 %"
+          },
+          {
+            "n": "Gold ($/Unze)",
+            "v": "3.796",
+            "c": "+1,0 %"
+          },
+          {
+            "n": "Silber ($/Unze)",
+            "v": "ca. 45,4–46",
+            "c": "n. v."
+          },
+          {
+            "n": "Kupfer LME 3M ($/t)",
+            "v": "12.339",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0876",
+            "c": "+0,1 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "161,24",
+            "c": "+0,3 %"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "ca. 104,6",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin ($)",
+            "v": "50.563",
+            "c": "+6,6 %"
+          }
+        ],
+        "cfNews": [
+          "Öl und Gold um 16 Uhr MEZ (Bloomberg): WTI +1,1 %, Gold +1 % auf 3.796 $. Brent schwankte zwischen 90,1 und 91,3 $ (Newsquawk); heute 16:30 MEZ kamen die offiziellen US-Lagerdaten (EIA).",
+          "Der Euro bleibt mit ca. 1,088 $ nahe dem 20-Monats-Tief; der Yen schwächelt bei über 161 je Dollar. Bitcoin erholt sich kräftig, Ether +6 % auf ca. 1.520 $."
+        ],
+        "tomorrow": [
+          "Mi. 20:00 MEZ (heute Abend): Fed-Zinsentscheid mit Dot Plot, 20:30 Pressekonferenz Warsh – Reaktion morgen in Europa und Asien.",
+          "Mi. nach US-Schluss (ca. 22:00 MEZ): Zahlen von Broadcom und Adobe; Frist für Nvidias Quartalsbericht (10-Q) um 23:30 MEZ.",
+          "Do. 14:30 MEZ: US-Verbraucherpreise (CPI) für November – wichtigster Datenpunkt nach der Fed.",
+          "Do.: Nvidia-Chef Jensen Huang sagt vor dem Geheimdienstausschuss des US-Repräsentantenhauses aus (Uhrzeit n. v.).",
+          "Ausblick: EZB-Sitzung nächste Woche (Erhöhung erwartet), Bank of Japan am 17./18. Dezember; in Frankreich stehen Misstrauensvoten an (Termin n. v.)."
+        ],
+        "sources": [
+          {
+            "t": "dpa-AFX via finanzen.at: Aktien Frankfurt Schluss – Dax kratzt an 26.000",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-kratzt-vor-us-zinsentscheid-an-26-000-punkte-marke-1036835233"
+          },
+          {
+            "t": "dpa-AFX via ariva: Wieder Gewinne vor US-Zinsentscheid",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-wieder-gewinne-vor-us-zinsentscheid-und-12235873"
+          },
+          {
+            "t": "finanzen.net: Gewinne vor US-Zinsentscheid und Broadcom-Zahlen",
+            "u": "https://www.finanzen.net/nachricht/aktien/aktien-frankfurt-gewinne-vor-us-zinsentscheid-und-broadcom-zahlen-16109659"
+          },
+          {
+            "t": "MarketScreener: Anleger in Europa vor Fed-Zinsentscheid optimistisch",
+            "u": "https://de.marketscreener.com/boerse-nachrichten/anleger-in-europa-vor-fed-zinsentscheid-optimistisch-ce7850dbd88af726"
+          },
+          {
+            "t": "Newsquawk European Market Wrap 9.12.2026",
+            "u": "https://stocknow.ai/en/breaking-news/dhy65o0ex81akmetuloqchse/newsquawk-european-market-wrap-9th-december-2026"
+          },
+          {
+            "t": "AP: Asian stocks fall despite a rebound in technology shares",
+            "u": "https://www.wsls.com/business/2026/12/09/asian-stocks-fall-despite-a-rebound-in-technology-shares-on-wall-street/"
+          },
+          {
+            "t": "NordFX Market Pulse 9.12.2026",
+            "u": "https://nordfx.com/market-news/market-pulse-december-09-2026"
+          },
+          {
+            "t": "Bloomberg via swissinfo: Stocks Rise Before Fed Decision",
+            "u": "https://www.swissinfo.ch/eng/stocks-rise-before-fed-decision-as-nvidia-rebounds:-markets-wrap/92509541"
+          },
+          {
+            "t": "Reuters via MarketScreener: Wall Street ticks higher as chip gains offset megacap weakness",
+            "u": "https://www.marketscreener.com/news/wall-street-ticks-higher-as-chip-gains-offset-megacap-weakness-fed-decision-awaited-ce7850dbdb89f321"
+          },
+          {
+            "t": "Yahoo Finance Live 9.12.2026",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+          },
+          {
+            "t": "Yahoo/Zacks: Stock Market News for Dec 9, 2026",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-9-141100896.html"
+          },
+          {
+            "t": "Kiplinger: December Fed Meeting Live",
+            "u": "https://www.kiplinger.com/investing/live/december-fed-meeting-2026-updates-and-commentary"
+          },
+          {
+            "t": "Trading Economics: Germany 10Y Bond Yield",
+            "u": "https://tradingeconomics.com/germany/government-bond-yield"
+          },
+          {
+            "t": "Il Sole 24 Ore Radiocor: BTP-Spread",
+            "u": "https://en.ilsole24ore.com/radiocor/nRC_09.12.2026_09.05_17810178"
+          },
+          {
+            "t": "Economies.com: Gold, Oil and Bitcoin Today",
+            "u": "https://www.economies.com/investing/commodities/gold/gold-oil-and-bitcoin-today-9-december-2026-fed-decision-at-19-00-gmt-209"
+          },
+          {
+            "t": "HDFC Sky: Oil Prices Today Dec 9, 2026",
+            "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-9-2026-brent-declines-0-3percent-to-90-5-wti-at-82-as-us-inventory-build-weighs-on-sentiment"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-08",
       "marketUpdate": {
