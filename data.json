@@ -1,6 +1,402 @@
 {
-  "updated": "2026-12-09T17:54:30+01:00",
+  "updated": "2026-12-10T17:55:29+01:00",
   "editions": [
+    {
+      "date": "2026-12-10",
+      "marketUpdate": {
+        "summary": "Kater nach der Fed: Die Zinserhöhung plus Signal für zwei weitere Schritte 2027 und eine hartnäckige Kerninflation in den USA drücken den DAX um 1,43 % auf 25.605 – zurück unter 26.000. Wall Street fällt am Mittag deutlich (S&P 500 ca. −1,5 %, Dow über −2 %), Broadcom hält mit +8 % dagegen; Gold, Silber und Bitcoin geben nach.",
+        "highlights": [
+          "Broadcom stemmt sich gegen den Abwärtstrend: Umsatz und Gewinn über den Erwartungen, die Prognose für KI-Chip-Umsatz im Geschäftsjahr 2027 steigt von 115 auf 125 Mrd. $, dazu ein Aktienrückkauf über 20 Mrd. $. Aktie ca. +8,4 % (Reuters, 15:56 MEZ). Adobe dagegen ca. −2 % nach vorsichtigem Ausblick – das zieht Software in Europa mit: SAP ca. −3 %, Nemetschek ca. −4,4 %, GFT und ATOSS schwächer.",
+          "Nvidia unter Druck trotz eingereichtem Quartalsbericht: Der verspätete 10-Q warnt vor möglichen „erheblichen“ Strafen wegen Chip-Lieferungen nach Taiwan und nennt den möglichen Verlust von Chef Jensen Huang als Risiko; sein Gehalt wurde auf 1 $ pro Jahr gesenkt. Huang sagt heute um 20:00 MEZ hinter verschlossenen Türen vor dem Geheimdienstausschuss aus. Dazu stoppt Nscale den Bau eines Rechenzentrums in West Virginia – die Sorge um die KI-Finanzierung wächst.",
+          "Rüstung und Banken als Lichtblick im DAX: Rheinmetall ca. +3,4 %, MTU +1,8 %, Commerzbank +1,6 % (Stand 15:42). Verlierer: BMW, Daimler Truck, Brenntag, BASF (je ca. −2 %). In Paris springt TF1 um ca. 5 %, weil TF1, Bouygues und RTL exklusiv über die Übernahme von M6 verhandeln – RTL in Frankfurt ca. +2–3 %. Carl Zeiss Meditec zeitweise −7 % nach Abschreibung und Dividendenkürzung."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Fed erhöht wie erwartet einstimmig um 0,25 Punkte auf 4,00–4,25 %. Neu: Der Median der Zinsprognosen für Ende 2027 steigt auf 4,6 % (September: 4,1 %) – also mindestens zwei weitere Erhöhungen, 8 von 18 Mitgliedern sehen sogar drei. Chef Warsh: „Wir sind auf dem richtigen Weg“, keine Vorab-Signale. Die Wahrscheinlichkeit einer Erhöhung schon im Januar liegt laut CME FedWatch bei ca. 80 %. Höhere Zinsen machen Aktien relativ unattraktiver, besonders teure Wachstumswerte.",
+            "markets": "Aktien weltweit, US-Anleihen, Dollar, Gold, Krypto"
+          },
+          {
+            "scope": "global",
+            "text": "US-Inflation November: Gesamtpreise −0,1 % zum Vormonat (erstmals seit Juni gesunken, wegen Energie), +3,7 % zum Vorjahr – wie erwartet. Die Kernrate (ohne Energie und Lebensmittel) steigt aber auf 2,9 % (Vormonat 2,6 %), der höchste Wert seit Mai. Das bestätigt die Fed in ihrem Straffungskurs.",
+            "markets": "US-Anleihen, Dollar, Wachstumswerte"
+          },
+          {
+            "scope": "global",
+            "text": "KI-Stimmung gespalten: Broadcom liefert starke Zahlen, doch Nvidias Risikohinweise, Adobes vorsichtiger Ausblick und der Baustopp bei Nscale nähren Zweifel, ob sich die riesigen KI-Investitionen finanzieren und auszahlen. Software leidet am stärksten.",
+            "markets": "Halbleiter, Software (SAP, Nemetschek), Nasdaq"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Möglicher US-Shutdown: Der Senat konnte eine Übergangsfinanzierung nicht voranbringen; die Frist läuft Freitag ab. Ein Stillstand der Behörden könnte auch die Veröffentlichung von Konjunkturdaten verzögern.",
+            "markets": "US-Aktien, US-Anleihen, Dollar"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Schweizer Notenbank (SNB) belässt den Leitzins bei 0,00 %. Der Franken bleibt mit ca. 0,931 je Euro stark.",
+            "markets": "Franken, Schweizer Aktien"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Medienkonsolidierung in Frankreich: TF1 will M6 übernehmen, RTL zieht sich damit aus dem französischen TV zurück.",
+            "markets": "Europäische Medienwerte (TF1, RTL, Bouygues)"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX und MDAX: dpa-AFX-Schlussbericht 17:46 Uhr. EuroStoxx 50: Stand ca. 16:27 Uhr (finanzen.at). STOXX 600 lag am Nachmittag bei ca. −0,3 % (Newsquawk, 16:00 Uhr). Für CAC 40, FTSE 100, SMI, FTSE MIB und IBEX 35 wurden heute keine verlässlichen Stände gefunden.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.605,05",
+                "c": "−1,43 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.319,86",
+                "c": "−0,99 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "ca. 6.143",
+                "c": "−1,1 %",
+                "note": "ca. 16:27 Uhr"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Der DAX startet leicht schwächer (−0,2 %), weitet die Verluste mit den schwachen US-Börsen am Nachmittag aus und schließt mit −1,43 % klar unter 26.000. Grund: Zins- und KI-Sorgen. Händler sprechen von Gewinnmitnahmen an der 26.000er-Marke.",
+              "Software unter Druck wegen Adobe (SAP ca. −3 %, Nemetschek ca. −4 %), Autos schwach (BMW −2 %). Gewinner: Rheinmetall, MTU, Commerzbank, Munich Re (Gewinnrückgang 2027 kleiner als befürchtet).",
+              "Nebenwerte: Carl Zeiss Meditec zeitweise −7 % (182,7 Mio. € Abschreibung, Dividende auf 0,25 € gekürzt, schwaches China), Schott Pharma ca. +2,6 % (höhere Dividende), Douglas erholt sich nach Rekordtief (+3,8 % am Morgen)."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Keine Schlusskurse gefunden: Nikkei, Shanghai, Hang Seng laut Armenpress (Stand im Handel, ohne Uhrzeit); KOSPI-Schluss laut Edge-Überschrift +1,71 % (Stand am Vormittag 5.357,77); Taiex und ASX 200 Vormittag (Edge, ca. 03:30 MEZ). CSI 300 n. v.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "ca. 59.814",
+                "c": "+0,8 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "ca. 3.653",
+                "c": "+0,5 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "ca. 22.424",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "n. v.",
+                "c": "+1,7 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "ca. 38.969",
+                "c": "+0,9 %",
+                "note": "Vormittag"
+              },
+              {
+                "n": "S&P/ASX 200",
+                "v": "ca. 9.118",
+                "c": "+0,4 %",
+                "note": "Vormittag"
+              }
+            ],
+            "news": [
+              "Asien handelte vor dem US-Inflationsbericht freundlich: Broadcoms starker KI-Ausblick und Nvidias nachbörsliches Plus (ca. +3 %) hoben Chipwerte, besonders in Korea (KOSPI zeitweise +3 %, bester Schluss seit 3. Dezember).",
+              "Japan leicht fester trotz nach unten revidiertem BIP; der Yen bleibt mit ca. 161 je Dollar schwach. Hongkong tritt auf der Stelle."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand laut TokenPost um 11:20 Uhr New York (17:20 MEZ), nur Prozentwerte, keine Indexstände. Nasdaq 100 heute n. v. Vortagesschluss (Mi., 9.12.) laut Zacks/Yahoo, Nasdaq 100 laut AktienCheck.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:20 MEZ)",
+                "v": "n. v.",
+                "c": "−1,47 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:20 MEZ)",
+                "v": "n. v.",
+                "c": "−1,27 %"
+              },
+              {
+                "n": "Dow Jones (17:20 MEZ)",
+                "v": "n. v.",
+                "c": "über −2 %",
+                "note": "mehr als 1.000 Punkte im Minus"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.258,07",
+                "c": "±0,0 %"
+              },
+              {
+                "n": "Nasdaq 100 Vortag (Schluss)",
+                "v": "n. v.",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "50.735,17",
+                "c": "±0,0 %"
+              }
+            ],
+            "news": [
+              "Breiter Ausverkauf nach Fed und Inflationsdaten: An der NYSE fallen fast viermal so viele Aktien wie steigen, Gesundheit und Industrie (Caterpillar deutlich schwächer) belasten am meisten. Der Angstindex VIX steigt.",
+              "Chips gegen den Trend: Broadcom ca. +8 %, Micron +4,5 %, AMD +1,3 % (Stand ca. 16 Uhr MEZ); Nvidia, Adobe, Blue Owl (legt Verkauf asiatischer Rechenzentren auf Eis) im Minus. Birkenstock bricht nach schwachem US-Ausblick ein."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,17 %",
+              "c": "n. v.",
+              "note": "AktienCheck am Morgen; Bund-Future am Nachmittag +46 Ticks, d. h. Rendite eher gefallen"
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "US 10J",
+              "v": "4,94 %",
+              "c": "+1 bp",
+              "note": "Schwab 14:50 MEZ, vor CPI; danach laut CNBC gestiegen"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "OAT 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Auktion 2030er-Gilt: Durchschnittsrendite 4,852 % (zuvor 4,463 %), 3,2-fach überzeichnet"
+            }
+          ],
+          "comment": [
+            "US-Anleihen: Nach dem Fed-Entscheid fiel die 10-jährige Rendite am Mittwoch um 7 bp auf 4,93 %. Nach dem Inflationsbericht steigt sie wieder leicht – die höhere Kernrate stützt Erwartungen weiterer Erhöhungen (Januar zu ca. 80 % eingepreist).",
+            "Morgan Stanley erwartet nun Erhöhungen im Januar und April 2027, UBS im Januar und März.",
+            "Europa: Bunds sind als sicherer Hafen gefragt (Kurse steigen, Renditen leicht tiefer), die 10-jährige liegt bei ca. 3,17 %. Nächste Woche (17.12.) entscheidet die EZB, eine Erhöhung wird erwartet.",
+            "Datenlücke: Für 2- und 30-jährige Renditen sowie BTP, OAT und JGB wurden heute keine verlässlichen Tageswerte gefunden."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent ($/Barrel)",
+            "v": "ca. 89–91",
+            "c": "n. v.",
+            "note": "Spanne 88,95–90,87 (Newsquawk)"
+          },
+          {
+            "n": "WTI ($/Barrel)",
+            "v": "82,50",
+            "c": "+0,6 %"
+          },
+          {
+            "n": "Gold ($/Unze)",
+            "v": "ca. 3.781",
+            "c": "−1,5 %"
+          },
+          {
+            "n": "Silber ($/Unze)",
+            "v": "ca. 45,40",
+            "c": "−3,4 %"
+          },
+          {
+            "n": "Platin ($/Unze)",
+            "v": "1.346",
+            "c": "−3,7 %"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0864",
+            "c": "−0,3 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 161",
+            "c": "n. v."
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9310",
+            "c": "n. v."
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "104,98",
+            "c": "+0,3 %"
+          },
+          {
+            "n": "Bitcoin ($)",
+            "v": "unter 48.000",
+            "c": "n. v.",
+            "note": "Vortag 50.563 $"
+          }
+        ],
+        "cfNews": [
+          "Edelmetalle fallen nach der Fed: Gold rutscht vom Dreiwochenhoch (3.854 $ am Mittwoch) auf ca. 3.780 $ (Stand ca. 13:50 MEZ), Silber und Platin verlieren 3–4 %. Grund: höhere Zinsen und festerer Dollar. Öl schwankt um 90 $ (Brent) zwischen hohen US-Lagern und Risiken am Golf.",
+          "Der Dollar zieht an (Index nahe 105), der Euro fällt auf ca. 1,086 $. Bitcoin gibt die Erholung vom Vortag wieder ab und fällt unter 48.000 $."
+        ],
+        "tomorrow": [
+          "Fr. 08:00 MEZ: Britisches BIP für Oktober (Uhrzeit üblich, nicht bestätigt).",
+          "Fr.: Frist für die US-Haushaltsfinanzierung – ohne Einigung droht ein Shutdown (Teilstillstand der Behörden).",
+          "Fr.: Monatsbericht der Internationalen Energieagentur (IEA) zum Ölmarkt; Reden von EZB-Direktor Cipollone sowie den Fed-Mitgliedern Goolsbee, Cook und Waller (Uhrzeiten n. v.).",
+          "Fr.: Fitch prüft die Ratings der Euro-Rettungsfonds EFSF und ESM, Moody's das von Finnland; Italien versteigert Anleihen.",
+          "Heute 20:00 MEZ: Nvidia-Chef Huang vor dem Geheimdienstausschuss (nicht öffentlich). Nächste Woche: EZB am 17.12., Bank of Japan am 17./18.12."
+        ],
+        "sources": [
+          {
+            "t": "dpa-AFX/ad-hoc-news: Aktien Frankfurt Schluss (10.12.)",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer/70663539"
+          },
+          {
+            "t": "finanzen.at: DAX am Nachmittag",
+            "u": "https://www.finanzen.at/nachrichten/aktien/boerse-frankfurt-in-rot-dax-liegt-am-nachmittag-im-minus-1036836616"
+          },
+          {
+            "t": "dpa-AFX/ARIVA: Dax weitet Verluste aus",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-weitet-verluste-aus-mit-schwach-12237396"
+          },
+          {
+            "t": "dpa-AFX/ARIVA: Dax schwächelt nach gutem Vortag",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-schwaechelt-nach-gutem-vortag-12237125"
+          },
+          {
+            "t": "Reuters/MarketScreener: Dax-Anleger machen Kasse",
+            "u": "https://de.marketscreener.com/boerse-nachrichten/dax-anleger-machen-nach-fed-entscheid-kasse-ce7850dbde8df32c"
+          },
+          {
+            "t": "AktienCheck: SDAX-Analyse am Morgen",
+            "u": "https://aktiencheck.de/artikel/sdax-analyse-am-morgen-gewinner-verlierer-2026-12-10"
+          },
+          {
+            "t": "AktienCheck: Wallstreet Briefing Dollar, Öl, Gold",
+            "u": "https://aktiencheck.de/artikel/wallstreet-briefing-us-dollar-oel-gold-10-dezember-2026"
+          },
+          {
+            "t": "Newsquawk European Market Wrap 10.12.",
+            "u": "https://stocknow.ai/en/breaking-news/sh6sb8bgoyrpc6fmf670rphu/newsquawk-european-market-wrap-10th-december-2026"
+          },
+          {
+            "t": "Reuters/Business Recorder: European shares slip",
+            "u": "https://www.brecorder.com/news/40452981/european-shares-slip-as-fed-signals-more-hikes-tech-weighs"
+          },
+          {
+            "t": "Chase: Fed raises rates 25 bp",
+            "u": "https://www.chase.com/personal/investments/learning-and-insights/article/december-2026-federal-reserve-raises-rates-25-basis-points"
+          },
+          {
+            "t": "Reuters/Business Recorder: S&P 500, Dow fall",
+            "u": "https://www.brecorder.com/news/40453014/sampp-500-dow-fall-as-rate-hike-bets-build-broadcom-led-chip-gains-cap-losses"
+          },
+          {
+            "t": "Oninvest: US stocks fell after CPI, Nvidia, Broadcom",
+            "u": "https://en.oninvest.com/article/u-s-stocks-fell-following-inflation-data-and-earnings-reports-from-nvidia-and-broadcom"
+          },
+          {
+            "t": "Zacks/Yahoo: Stock Market News Dec 10",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-10-132300641.html"
+          },
+          {
+            "t": "TokenPost: Dow drops more than 2%",
+            "u": "https://www.tokenpost.com/news/investing/72286"
+          },
+          {
+            "t": "TL;DR Daily News: US stocks slip",
+            "u": "https://tldrdailynews.com/news/business/markets/us-stocks-slip-as-sticky-inflation-and-nvidia-hearing-weigh-on-markets-hwepbvd2dg"
+          },
+          {
+            "t": "Schwab: Market update open",
+            "u": "https://www.schwab.com/learn/story/stock-market-update-open"
+          },
+          {
+            "t": "Profile News: Gold and oil prices Dec 10",
+            "u": "https://www.profilenews.com/en/gold-and-oil-prices-today-december-10-2026/"
+          },
+          {
+            "t": "The Edge: Asia Market Wrap 10 December",
+            "u": "https://edgeconsultancykw.com/asia-market-wrap-10-december-2026/"
+          },
+          {
+            "t": "Armenpress: Asian Stocks up",
+            "u": "https://armenpress.am/en/article/1268007"
+          },
+          {
+            "t": "Saxo: Asia Market Quick Take 10.12.",
+            "u": "https://www.home.saxo/en-sg/content/articles/macro/asia-market-quick-take-10-december-2026-10122026"
+          },
+          {
+            "t": "Newsquawk Weekly Economic Release 7.–11.12.",
+            "u": "https://www.newsquawk.com/headlines/newsquawk-weekly-economic-release-7th-11th-december-2026"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-09",
       "marketUpdate": {
