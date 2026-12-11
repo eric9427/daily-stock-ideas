@@ -1,6 +1,410 @@
 {
-  "updated": "2026-12-10T17:55:29+01:00",
+  "updated": "2026-12-11T17:54:41+01:00",
   "editions": [
+    {
+      "date": "2026-12-11",
+      "marketUpdate": {
+        "summary": "Zweiter schwarzer Tag in Europa: Zins- und KI-Finanzierungssorgen drücken den DAX zeitweise unter 25.000 (am Nachmittag ca. −1,6 % bei 25.185, Woche ca. −3 %), Asien bricht ein (Taiwan −5 %, Korea −4 bis −5 %). Lichtblick: Ölpreis fällt um 6–7 % nach Machtwechsel in Israel, und die Wall Street erholt sich am Mittag (S&P 500 ca. +1 %).",
+        "highlights": [
+          "Machtwechsel in Israel drückt den Ölpreis: Netanjahu wurde per Parlamentsabstimmung abgelöst, Gadi Eisenkot führt eine fragile Minderheitsregierung. Zusätzlich stimmte das US-Repräsentantenhaus mit 213:208 für eine Resolution, die den US-Militäreinsatz gegen Iran ohne Zustimmung des Kongresses beenden soll. Brent fällt ca. 6 % auf rund 85 $, WTI ca. 7 % auf rund 76 $ – tiefster Stand seit August. Ölaktien leiden: BP ca. −4,8 %, Shell −4,3 %, TotalEnergies −3,8 % (14:42 MEZ), ExxonMobil ca. −5 %.",
+          "KI-Finanzierungsangst erreicht Asien: Nach dem Baustopp beim Rechenzentrumsbetreiber Nscale (Projekt mit Bezug zu Anthropic) und Nvidias Risikohinweisen fallen Chipwerte breit. SK Hynix über −7 %, Samsung ca. −5 %, in Seoul greift eine Handelsbremse für Computer-Verkäufe (5 Minuten). Taiwan −5 %. Nvidia fällt zeitweise auf den tiefsten Stand seit Mai 2025 – fast halbiert seit dem Rekord am 6. Oktober. Texas verschiebt laut Bloomberg 18 Rechenzentrumsprojekte.",
+          "Wall Street erholt sich nach dem Absturz vom Donnerstag (S&P 500 −2,9 %, Dow −1.586 Punkte, Nasdaq 100 −3,25 %): Meta ca. +5,4 %, Broadcom ca. +5,7 % nach starken KI-Zahlen, Amazon +2 %. Alphabet (−2,9 %) und Palantir (−2,2 %) bleiben schwach. Costco übertrifft die Erwartungen (vergleichbare Umsätze ohne Benzin +7,7 %), Aktie leicht im Minus. In Frankfurt verliert Deutsche Börse ca. −2,5 bis −3 % nach Herabstufung durch Kepler Cheuvreux; VW, BMW, Mercedes gewinnen leicht."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Zinsangst: Die Fed hat am Mittwoch erhöht und signalisiert zwei weitere Schritte 2027; die US-Inflation liegt bei 3,7 %. Auch die EZB dürfte am Donnerstag (17.12.) erhöhen – erwartet wird +0,25 Punkte auf 2,75 % Einlagenzins (DZ Bank; Signale von Lane und Nagel). Höhere Zinsen machen Aktien, besonders teure Technologiewerte, weniger attraktiv.",
+            "markets": "Aktien weltweit, Technologie, Anleihen, Dollar"
+          },
+          {
+            "scope": "global",
+            "text": "Zweifel an der Finanzierung des KI-Booms: Kleinere Rechenzentrumsbetreiber könnten scheitern, und die Rekord-Anleiheausgaben der großen Cloudkonzerne gelten als Risiko (Commerzbank). Auslöser waren der Nscale-Baustopp und Nvidias Warnungen. Der Nasdaq 100 liegt rund 17 % unter seinem Oktober-Rekord.",
+            "markets": "Halbleiter (Korea, Taiwan, Infineon, ASML), Energie-Ausrüster (Siemens Energy), Nasdaq"
+          },
+          {
+            "scope": "global",
+            "text": "Nahost-Entspannungshoffnung: Netanjahus Ablösung und die Kriegsvollmachten-Abstimmung im US-Repräsentantenhaus senken die Risikoprämie im Ölpreis. Die Märkte preisen die Möglichkeit von Frieden ein, nicht den Frieden selbst. Die IEA senkt zudem ihren erwarteten Ölüberschuss 2027 auf 2,5 Mio. Barrel/Tag (zuvor 3,8). Billigeres Öl dämpft die Inflation – gut für Verbraucher, schlecht für Ölkonzerne.",
+            "markets": "Öl, Ölkonzerne, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "US-Haushalt: Die Finanzierung der Bundesbehörden läuft heute (Freitag) um Mitternacht aus. Das Repräsentantenhaus hat einen Übergangshaushalt beschlossen, der Senat will heute abstimmen; ein Ergebnis lag bei Redaktionsschluss nicht vor. Ein Shutdown würde Konjunkturdaten verzögern.",
+            "markets": "US-Aktien, US-Anleihen, Dollar"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Sichere Häfen gefragt: Anleger fliehen aus Aktien in Staatsanleihen. Die Rendite der 10-jährigen Bundesanleihe fällt auf ca. 3,12 %, die US-Rendite auf ca. 4,87 %.",
+            "markets": "Bundesanleihen, US-Staatsanleihen"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Kein Schlusskurs bei Redaktionsschluss. DAX: Stand 16:42 Uhr (marketscreener/dpa-AFX); MDAX: 14:21 Uhr (dpa-AFX); EuroStoxx 50, CAC 40, FTSE 100, FTSE MIB: Stand 14:42 Uhr (MLQ). STOXX 600 14:42 Uhr: 639,71 (−1,25 %). SMI und IBEX 35: kein verlässlicher Stand gefunden (IBEX zur Eröffnung ca. −1,6 %).",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.184,86",
+                "c": "−1,64 %",
+                "note": "16:42 Uhr; Tagestief am Vormittag ca. 24.900"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.135",
+                "c": "−0,61 %",
+                "note": "14:21 Uhr"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.017,15",
+                "c": "−1,70 %",
+                "note": "14:42 Uhr"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.159,01",
+                "c": "−1,23 %",
+                "note": "14:42 Uhr"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.753,13",
+                "c": "−1,14 %",
+                "note": "14:42 Uhr"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "48.944,93",
+                "c": "−1,69 %",
+                "note": "14:42 Uhr"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "Eröffnung ca. −1,6 %"
+              }
+            ],
+            "news": [
+              "Der DAX fällt am Vormittag bis ca. −2,7 % und erstmals seit der Herbst-Erholung unter 25.000 sowie kurz unter die 200-Tage-Linie (Durchschnitt der letzten 200 Tage, wichtige Trendmarke, ca. 25.030). Mit der Erholung in den USA dämmt er die Verluste ein. Wochenminus ca. 3 %.",
+              "Verlierer: Ölwerte, Deutsche Bank (ca. −3,9 %), Siemens (−3,6 %), Siemens Energy (ca. −3 %), Infineon (ca. −2,5 %), SAP (−2,3 %), Deutsche Börse (Herabstufung). Gewinner: Autowerte (VW bis +1,3 %), Nestlé (+0,6 %).",
+              "Nebenwerte: Chipzulieferer Süss Microtec, Jenoptik und Siltronic bis −2,4 % (12 Uhr), Verluste später kleiner."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Stände laut AP (Stand ca. 05:40 MEZ, kurz vor bzw. nach Handelsende in Tokio und Seoul); KOSPI-Schluss laut Edge-Überschrift −5,36 %. CSI 300 laut SCMP am Morgen ca. −1,3 % (kein Stand).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "58.020,32",
+                "c": "−3,0 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.615,40",
+                "c": "−1,0 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "ca. −1,3 %",
+                "note": "am Morgen"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.162,98",
+                "c": "−1,2 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.120,72",
+                "c": "−4,3 %",
+                "note": "Schluss laut Edge −5,36 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "−5,1 %"
+              },
+              {
+                "n": "S&P/ASX 200",
+                "v": "8.884,60",
+                "c": "−2,3 %"
+              }
+            ],
+            "news": [
+              "Asien folgt dem Wall-Street-Absturz vom Donnerstag. Chipländer trifft es am härtesten: SK Hynix über −7 %, Samsung ca. −5 %; in Seoul wird der Computerhandel für 5 Minuten gebremst (Sidecar). Taiwan verliert über 5 %.",
+              "Japan fällt um rund 3 %, Australien so stark wie seit drei Wochen nicht. China und Hongkong verlieren vergleichsweise moderat (ca. −1 %). Der Yen bleibt schwach bei ca. 161,6 je Dollar."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand ca. 11:30 Uhr New York (17:30 MEZ) laut Yahoo Finance; Nasdaq 100 laut The Edge um 10:56 Uhr New York (16:56 MEZ). Vortagesschluss (Do., 10.12.) laut Celsmar/TipRanks.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:30 MEZ)",
+                "v": "7.122,24",
+                "c": "+1,07 %"
+              },
+              {
+                "n": "Nasdaq 100 (16:56 MEZ)",
+                "v": "26.292,58",
+                "c": "+1,20 %"
+              },
+              {
+                "n": "Nasdaq Composite (17:30 MEZ)",
+                "v": "23.708,65",
+                "c": "+1,60 %"
+              },
+              {
+                "n": "Dow Jones (17:30 MEZ)",
+                "v": "49.486,07",
+                "c": "+0,69 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.046,57",
+                "c": "−2,91 %"
+              },
+              {
+                "n": "Nasdaq 100 Vortag (Schluss)",
+                "v": "25.980,12",
+                "c": "−3,25 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "49.148,59",
+                "c": "−3,13 %"
+              }
+            ],
+            "news": [
+              "Nach dem schwersten Tag seit Langem (S&P 500 fast 10 % unter Rekord, Angstbarometer VIX +26 % auf 26,2) erholen sich die US-Börsen. Fallender Ölpreis und sinkende Anleiherenditen helfen; der VIX fällt auf ca. 23,8.",
+              "Technologie führt die Erholung (Meta, Broadcom, Amazon), Energiewerte bremsen (ExxonMobil ca. −5 %). Nvidia bleibt nahe dem Jahrestief."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,12 %",
+              "c": "n. v.",
+              "note": "Freitagmittag (dpa-AFX); Vorwoche 3,24 %, also ca. −12 bp in der Woche"
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "US 10J",
+              "v": "4,867 %",
+              "c": "−6 bp",
+              "note": "Yahoo Finance, ca. 17:30 MEZ"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            }
+          ],
+          "comment": [
+            "Flucht in Sicherheit: Wegen der Aktienschwäche kaufen Anleger Staatsanleihen; deren Kurse steigen, die Renditen fallen. Die 10-jährige Bundrendite sinkt in der Woche um rund 12 bp auf ca. 3,12 %.",
+            "Der Ölpreisrutsch dämpft die Inflationssorgen etwas und drückt die US-Rendite um ca. 6 bp auf unter 4,9 %. An der Erwartung weiterer Fed-Erhöhungen 2027 ändert das bislang nichts.",
+            "EZB nächste Woche (17.12.): Eine Erhöhung um 0,25 Punkte auf 2,75 % Einlagenzins gilt als sehr wahrscheinlich. Unternehmensanleihen: z. B. Telekom 2034 bei 3,6 %, EnBW 2031 bei 3,62 %.",
+            "Datenlücke: Für 2- und 30-jährige Renditen sowie BTP, JGB und Gilt wurden heute keine verlässlichen Tageswerte gefunden."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent ($/Barrel)",
+            "v": "84,87",
+            "c": "−5,9 %",
+            "note": "13:25 MEZ (FinanceFeeds); Woche ca. −7 %"
+          },
+          {
+            "n": "WTI ($/Barrel)",
+            "v": "76,28",
+            "c": "−6,9 %",
+            "note": "16:28 MEZ (Yahoo)"
+          },
+          {
+            "n": "Gold ($/Unze)",
+            "v": "ca. 3.705–3.740",
+            "c": "uneinheitlich",
+            "note": "dpa-AFX 16:45: 3.705 $ (+21 $); Yahoo ca. 17:30: 3.737 $ (−0,2 %), Terminkontrakt"
+          },
+          {
+            "n": "Silber ($/Unze)",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "laut Schlagzeile Erholung, da Dollar nachgibt"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0786",
+            "c": "+0,3 %",
+            "note": "16:45 Uhr; Donnerstag-Tief 1,0754 (tiefster Stand seit März 2025); EZB-Referenzkurs 1,0820"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 161,6",
+            "c": "±0,0 %"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9297",
+            "c": "−0,3 %",
+            "note": "EZB-Referenzkurs (Vortag 0,9324)"
+          },
+          {
+            "n": "EUR/GBP",
+            "v": "0,83505",
+            "c": "+0,1 %",
+            "note": "EZB-Referenzkurs"
+          },
+          {
+            "n": "Bitcoin ($)",
+            "v": "ca. 46.700",
+            "c": "−1,7 %",
+            "note": "Yahoo ca. 17:30 MEZ"
+          }
+        ],
+        "cfNews": [
+          "Öl im freien Fall: Brent und WTI verlieren 6–7 % am Tag und rund 7 % in der Woche – tiefster Stand seit August. Gründe: Regierungswechsel in Israel, Iran-Abstimmung im US-Kongress, kleinerer erwarteter Überschuss laut IEA, schwache China-Importe (−14 % seit Jahresbeginn).",
+          "Der Euro erholt sich kaum vom 21-Monats-Tief (1,0754 $ am Donnerstag); seit Anfang November hat der Dollar ca. 4 % gewonnen. Gold pendelt um 3.700–3.740 $, Bitcoin fällt weiter unter 47.000 $."
+        ],
+        "tomorrow": [
+          "Montag, 14.12.: 00:50 MEZ Japan Tankan-Bericht Q4 (Stimmung großer Unternehmen, wichtig für die BoJ-Sitzung am 18.12.).",
+          "Mo. 07:00 Ceconomy Jahreszahlen (PK 10:00); 08:00 Rio Tinto Investorentag; 10:30 ifo-Konjunkturprognose; 13:00 TUI Sommerprogramm 2027.",
+          "Mo. 22:00–22:05 MEZ: Oracle Quartalszahlen – wichtiger Test für die KI-Rechenzentrums-Finanzierung (Oracle ist hoch verschuldet für KI-Ausbau).",
+          "Mo.: G20-Gipfel in den USA (bis 15.12.); Sitzung im Weißen Haus zu Fed-Gouverneurin Cook; EU-Außenminister. Am Wochenende: Ergebnis der Shutdown-Abstimmung im US-Senat beachten.",
+          "Weitere Woche: Di. ZEW (11:05) und US-Erzeugerpreise; Mi. Einkaufsmanagerindizes und US-Einzelhandel; Do. ifo (10:00), BoE (13:00), EZB-Zinsentscheid (14:15), Micron (22:00), Nike; Fr. BoJ-Entscheid, großer Verfallstag an der Eurex."
+        ],
+        "sources": [
+          {
+            "t": "marketscreener/dpa-AFX: Aktien Frankfurt (DAX 16:42)",
+            "u": "https://de.marketscreener.com/boerse-nachrichten/aktien-frankfurt-schluss-zins-und-ki-sorgen-belasten-den-dax-schwer-ce7850d8db88f627"
+          },
+          {
+            "t": "Ariva/dpa-AFX: Dax dämmt Verluste ein (14:21)",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-daemmt-verluste-ein-12238679"
+          },
+          {
+            "t": "Ariva/dpa-AFX: Dax-Talfahrt beschleunigt sich (12:07)",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-dax-talfahrt-beschleunigt-sich-mit-12238517"
+          },
+          {
+            "t": "ms-aktuell: DAX fällt unter 25.000 Punkte",
+            "u": "https://ms-aktuell.de/welt/dax-25000-punkte-11-12-2026/"
+          },
+          {
+            "t": "finanzen.net: Zinsangst drückt DAX unter 25.000",
+            "u": "https://finanzen.net/nachricht/aktien/dax-aktuell-zinsangst-drueckt-dax-unter-25-000-punkte-die-erholung-geraet-ins-wanken-16113414"
+          },
+          {
+            "t": "MLQ: European stocks deepen losses by midday",
+            "u": "https://mlq.ai/news/european-stocks-deepen-losses-by-midday-as-dax-falls-26-and-oil-slides/"
+          },
+          {
+            "t": "KuCoin/BlockBeats: European stocks decline (Eröffnung)",
+            "u": "https://www.kucoin.com/news/flash/european-stocks-drop-amid-u-s-market-sell-off-on-dec-11"
+          },
+          {
+            "t": "AP via WSLS: Asian shares sink",
+            "u": "https://www.wsls.com/business/2026/12/11/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/"
+          },
+          {
+            "t": "Edge: Asia Market Wrap 11 December",
+            "u": "https://edgeconsultancykw.com/asia-market-wrap-11-december-2026/"
+          },
+          {
+            "t": "Celsmar: Nikkei sinks 3.22 %",
+            "u": "https://celsmar.com/en/news/2026/12/nikkei-sinks-3-22-and-hang-seng-falls-1-57-as-asian-markets-slide"
+          },
+          {
+            "t": "FXBrokerTrust: Kospi halts trading",
+            "u": "https://www.fxbrokertrust.com/insights/asian-stocks-hit-by-wall-street-selloff-as-kospi-halts-trading"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 11.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+          },
+          {
+            "t": "Around Prague: Stock Market Today",
+            "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-and-s-p-500-flat-nasdaq-edges-up-after-thursday-s-rout"
+          },
+          {
+            "t": "Edge: US Market Wrap 11 December",
+            "u": "https://edgeconsultancykw.com/us-market-wrap-11-december-2026/"
+          },
+          {
+            "t": "TipRanks: Stock Market Today Dec. 11",
+            "u": "https://www.tipranks.com/news/stock-market-today-dec-11-ai-concerns-and-rising-rates-rattle-investors"
+          },
+          {
+            "t": "FinanceFeeds: Oil – Netanyahu ousted",
+            "u": "https://financefeeds.com/oil-prices-today-netanyahu-ousted-iran-war-vote/"
+          },
+          {
+            "t": "Quartz: Oil prices fall on Iran de-escalation",
+            "u": "https://qz.com/oil-prices-fall-iran-de-escalation-brent-surplus-121126"
+          },
+          {
+            "t": "Yahoo Finance: Oil prices tank",
+            "u": "https://finance.yahoo.com/markets/article/oil-prices-tank-5-to-lowest-level-since-august-153606999.html"
+          },
+          {
+            "t": "finanzen.net/dpa-AFX: Aktienmarktschwäche stützt Anleihen",
+            "u": "https://www.finanzen.net/nachricht/anleihen/deutsche-boerse-news-aktienmarktschwaeche-stuetzt-anleihen-16113994"
+          },
+          {
+            "t": "Ariva/dpa-AFX: Devisen – Eurokurs",
+            "u": "https://www.ariva.de/news/devisen-eurokurs-erholt-sich-kaum-von-kraeftigen-12238874"
+          },
+          {
+            "t": "finanzen.net/dpa-AFX: EZB-Referenzkurs 1,0820",
+            "u": "https://www.finanzen.net/nachricht/devisen/devisen-eurokurs-gefallen-ezb-referenzkurs-1-0820-us-dollar-00-16114261"
+          },
+          {
+            "t": "AD HOC/dpa: Tagesvorschau 14.12.2026",
+            "u": "https://www.ad-hoc-news.de/boerse/news/corporate-news/tagesvorschau-termine-am-14-dezember-2026/70666226"
+          },
+          {
+            "t": "finanzen.net/Dow Jones: Wochenvorschau 51. KW",
+            "u": "https://www.finanzen.net/nachricht/aktien/wochenvorschau-14-bis-20-dezember-51-kw-16113937"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-10",
       "marketUpdate": {
