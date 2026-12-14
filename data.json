@@ -1,6 +1,493 @@
 {
-  "updated": "2026-12-11T17:54:41+01:00",
+  "updated": "2026-12-14T17:55:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-14",
+      "marketUpdate": {
+        "summary": "Ruhiger Start in die Zinswoche: DAX +0,2 % auf 25.358, Asien erholt sich (Nikkei +1,9 % nach bester Japan-Stimmung seit 1991), Wall Street am Nachmittag leicht fester (S&P 500 ca. +0,6 %). Puma bricht nach erneuter Gewinnwarnung um 14,5 % ein, Bayer springt nach dem Studienflop eines Rivalen um 4,8 %; Öl erholt sich wegen neuer Iran-Drohungen.",
+        "highlights": [
+          "Studienflop bei Bristol Myers Squibb hilft Bayer: Der gemeinsam mit J&J entwickelte Blutverdünner Milvexian verfehlte in der großen Schlaganfall-Studie (Phase 3, LIBREXIA Stroke) sein Hauptziel. BMS fällt zur Eröffnung um ca. 9 % auf 54,41 $. Bayer ist mit +4,8 % größter DAX-Gewinner, weil das eigene Konkurrenzmittel Asundexian damit weniger Wettbewerb hätte. Weitere Pharma-Deals: AstraZeneca steht laut Bloomberg kurz vor der Übernahme von Rhythm Pharmaceuticals (über 10,5 Mrd. $, ca. 130 $ je Aktie).",
+          "Puma fällt um 14,5 % und erstmals seit März unter 20 €: zweite Gewinnwarnung binnen kurzer Zeit. Ein Lizenzpartner in USA/Kanada (United Legwear) zahlt nicht, der operative Verlust 2026 wird höher als die bisher genannten 80–130 Mio. € (Abschreibung ca. 30 Mio. €). Autowerte dagegen gesucht, weil Barclays seine negative Sicht auf die Branche aufgibt: VW +3,1 %, BMW +2,7 % (Hochstufung auf „Overweight“), Mercedes +1,8 %. MTU −4,2 % nach FT-Bericht, MTU könnte das Triebwerksgeschäft von Melrose kaufen; Hapag-Lloyd −5 % nach verbessertem Angebot für Zim; Gerresheimer +5,6 % nach Hochstufung durch Berenberg.",
+          "Oracle vor den Zahlen heute Abend (ca. 22:05 MEZ) mit ca. +5 % auf rund 102 $ – die Aktie hat 2026 aber rund die Hälfte verloren, und der Anleihemarkt bewertet Oracles Schulden laut Yahoo Finance fast wie Ramsch. Die Zahlen gelten als Test für die schuldenfinanzierten KI-Rechenzentren. Boeing fällt zur Eröffnung um 4,7 %: Laut Berichten hat das GE9X-Triebwerk eine Prüfung nicht bestanden, die 777X kommt damit wohl erst 2027 in den Dienst. Marvell +4,6 % nach Hochstufung durch BofA (Ziel 200 $).",
+          "Frühradar: Secunet Security Networks (SDAX, Verschlüsselung für Behörden und Bundeswehr) – außergewöhnliche Kursbewegung, aber kein früher Einstieg mehr. Heute laut dpa-AFX am Nachmittag ca. +12 %, schon vorher von 199,40 € (2.12.) auf 257,50 € (11.12.) gestiegen, also rund +29 % in neun Tagen (zusammen mit heute grob +45 %); seit Jahresbeginn bis Freitag +37 %. Auslöser: das Thema Post-Quanten-Verschlüsselung (Aufruf der NSA Anfang Dezember, schneller umzustellen) und der schon am 23.9.2026 von Reuters gemeldete Bundeswehr-Rahmenvertrag über bis zu 1,7 Mrd. € (in den gelesenen Quellen keine Bestätigung durch Secunet). Marktwert ca. 1,6 Mrd. € (Stand 9.12.). Größte Risiken: Kurs schon über dem durchschnittlichen Analystenziel (ca. 244 €), operativer Gewinn (EBIT, Gewinn vor Zinsen und Steuern) nach neun Monaten −7,8 %, rund 95 % des Umsatzes von öffentlichen Kunden, nur ca. 24 % der Aktien frei handelbar (dünner Handel). Kein Pick: Marktwert unter 2 Mrd. $ und Tagessprünge über 10 %. Hochspekulativ."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Notenbank-Woche: Die EZB entscheidet am Donnerstag und dürfte den Einlagenzins um 0,25 Punkte auf 2,75 % anheben (Lagardes letzte Pressekonferenz). Am selben Tag entscheidet die Bank of England (weitere Erhöhung möglich), am Freitag die Bank of Japan (erwartet: Erhöhung auf 1,5 %). Die Fed hat letzte Woche bereits auf 4,00–4,25 % erhöht und signalisiert zwei weitere Schritte 2027. Steigende Zinsen machen Anleihen attraktiver und drücken teure Aktien.",
+            "markets": "Anleihen weltweit, Banken, Technologie, Euro, Pfund, Yen"
+          },
+          {
+            "scope": "global",
+            "text": "Iran und Nahost: Trump deutete am Sonntag eine neue US-Offensive gegen Iran an („finish it all up“) und droht mit einem Veto gegen das Verteidigungsgesetz, falls es militärische Schritte begrenzt. Die Huthi meldeten am Samstag fünf Angriffe auf saudische Ziele, darunter den Hafen Dschidda und eine Pumpstation der Ost-West-Pipeline. Folge: Öl erholt sich um ca. 1 % vom Vier-Monats-Tief. Dämpfend wirkt, dass die Förderung am Golf fast wieder auf Vorkriegsniveau liegt.",
+            "markets": "Öl, Ölkonzerne, Airlines, Inflationserwartungen, Gold"
+          },
+          {
+            "scope": "global",
+            "text": "KI-Stimmung stabilisiert sich nach dem Ausverkauf der Vorwoche: Chip- und Softwarewerte erholen sich (AMD +3,5 %, Marvell, Broadcom), Asien folgt. Offene Fragen bleiben: Oracles Zahlen heute Abend, die Untersuchung zu Nvidia-Chips nach China (Anhörung von US-Handelsminister Lutnick am Donnerstag) und laut XTB das Ende der Haltefrist für ca. 303 Mio. Anthropic-Aktien am 15.12. Laut Goldman liegt der S&P 500 ca. 10 % unter dem Rekord vom 6.10.",
+            "markets": "Nasdaq, Halbleiter (Korea, Taiwan, USA), Rechenzentrums-Zulieferer"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Japan: Die Tankan-Umfrage (Stimmung der großen Industriefirmen) steigt auf 27 Punkte, höchster Wert seit 1991. Das stützt die erwartete Zinserhöhung der BoJ am Freitag; japanische Staatsanleihen geben nach. Der Yen bleibt mit ca. 161,6 je Dollar schwach, Tokio warnt vor „übermäßigen“ Bewegungen (Interventionsrisiko).",
+            "markets": "Nikkei, Yen, japanische Anleihen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "G20-Gipfel in Miami und Trump–Xi-Abendessen am Dienstag in Mar-a-Lago: Hoffnung auf Entspannung im Handel. Gleichzeitig berichtet die Times von EU-Zöllen bis 45 % auf chinesische Autos. In den USA hat Trump laut Saxo einen Übergangshaushalt bis 19. März unterzeichnet, ein Shutdown ist vorerst vom Tisch.",
+            "markets": "China-Aktien, Autowerte, Exporteure, US-Anleihen"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX, MDAX: Xetra-Schluss laut Dow Jones (finanzen.ch). SMI: 17:31 Uhr. EuroStoxx 50: Ticker-Stand am späten Nachmittag (finanzen.ch). CAC 40 und FTSE 100 nur Tendenz vom Vormittag (Euronews/XTB). Weitere: SDAX 17.502 (+0,8 %), TecDAX 3.915 (+0,2 %).",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.358",
+                "c": "+0,2 %",
+                "note": "Xetra-Schluss; Tageshoch 25.452"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.226",
+                "c": "−0,3 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "ca. 6.089",
+                "c": "+0,2 %",
+                "note": "später Nachmittag"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "+0,1 %",
+                "note": "Vormittag"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "0,0 %",
+                "note": "Vormittag, kaum verändert"
+              },
+              {
+                "n": "SMI",
+                "v": "14.834,26",
+                "c": "−0,2 %",
+                "note": "17:31 Uhr"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Nach dem schwachen Freitag (DAX −1,1 %, zeitweise unter 25.000) stabilisiert sich der Markt vor den Notenbank-Entscheiden. Autos, Bayer und Banken (Commerzbank, Société Générale über +1 %) stützen; Puma, MTU, E.ON und Hannover Rück (beide nach UBS-Abstufung auf „Neutral“) bremsen.",
+              "Nebenwerte: Secunet (+12 %) setzt die Rally fort, Vossloh +5,4 % nach Großauftrag aus Frankreich für emissionsarme Betonschwellen. BP verkauft sein Nordsee-Geschäft für bis zu 3,34 Mrd. € an Serica. In Belgien ist Premier De Wever zurückgetreten."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Stände laut AP (Handelsende Tokio/Seoul bzw. später Handel); Taiex laut NordFX. CSI 300: kein Stand gefunden.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "58.683,56",
+                "c": "+1,9 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.632,13",
+                "c": "+0,1 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.329,54",
+                "c": "+0,5 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.131,24",
+                "c": "+1,3 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "37.051",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "S&P/ASX 200",
+                "v": "8.865,70",
+                "c": "−0,1 %"
+              }
+            ],
+            "news": [
+              "Technologiewerte führen die Erholung nach dem Einbruch vom Freitag (Nikkei −3,8 %, KOSPI über −4 %) an. Dazu hilft der starke Tankan in Japan.",
+              "China bleibt ruhig vor den Konjunkturdaten am Dienstag und dem Trump–Xi-Treffen; Australien leicht im Minus."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstände: S&P 500 und Nasdaq Composite ca. 10:11 Uhr New York (16:11 MEZ, aroundprague/Finviz-Daten); Nasdaq 100 und Dow ca. 17:11 MEZ (Kurszeile wallstreet-online, „US Tech 100“/„Dow 30“, indikativ). Vortagesschluss (Fr., 11.12.) laut dpa-AFX (ariva).",
+            "indices": [
+              {
+                "n": "S&P 500 (16:11 MEZ)",
+                "v": "7.110,70",
+                "c": "+0,63 %"
+              },
+              {
+                "n": "Nasdaq 100 (17:11 MEZ)",
+                "v": "26.496,85",
+                "c": "+0,71 %"
+              },
+              {
+                "n": "Nasdaq Composite (16:11 MEZ)",
+                "v": "23.830,94",
+                "c": "+1,03 %"
+              },
+              {
+                "n": "Dow Jones (17:11 MEZ)",
+                "v": "49.024,47",
+                "c": "−0,01 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.066,17",
+                "c": "+0,28 %"
+              },
+              {
+                "n": "Nasdaq 100 Vortag (Schluss)",
+                "v": "26.312,85",
+                "c": "+1,28 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "48.993,88",
+                "c": "−0,31 %"
+              }
+            ],
+            "news": [
+              "Technologie führt erneut (Oracle, AMD, Tesla +4,7 %, Alphabet, Amazon), Gesundheit und Industrie bremsen (BMS, Boeing). Angstbarometer VIX fällt auf ca. 22,5.",
+              "Weitere Bewegungen: Chipotle ca. −7 % (Sorgen um Schulden und Bewertung), Netflix −3 %. Expro +3,5 % vorbörslich: Kauft für 3,5 Mrd. $ eine Sparte von Baker Hughes. Vanda −9 % vorbörslich nach FDA-Absage."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "ca. 3,11 %",
+              "c": "n. v.",
+              "note": "Montagvormittag (dpa-AFX); Freitag 3,111 %, also kaum verändert. Bund-Future 124,77 (+0,15 %)"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,77 %",
+              "c": "n. v.",
+              "note": "Benzinga, Vormittag New York"
+            },
+            {
+              "n": "US 10J",
+              "v": "ca. 4,89 %",
+              "c": "+1 bp",
+              "note": "Yahoo Finance, ca. 16:15 MEZ; zur Eröffnung 4,874 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,28 %",
+              "c": "−1 bp",
+              "note": "Stand Freitag (Trading Economics); heute n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "ca. 102 bp",
+              "c": "n. v.",
+              "note": "eigene Rechnung aus Freitagswerten (BTP 4,15 %, Bund 3,12 %)"
+            },
+            {
+              "n": "OAT 10J",
+              "v": "4,41 %",
+              "c": "n. v.",
+              "note": "14.12. (FXStreet via aktiencheck)"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,52 %",
+              "c": "n. v.",
+              "note": "14.12.; JGB-Futures fallen nach Tankan"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,02 %",
+              "c": "n. v.",
+              "note": "14.12."
+            }
+          ],
+          "comment": [
+            "Ruhiger Anleihemarkt vor den Notenbanken: Die Bundrendite bleibt nach dem Rückgang der Vorwoche (Flucht in sichere Häfen) bei ca. 3,1 %, der Abstand zu US-Anleihen liegt bei ca. 178 Basispunkten (1 bp = 0,01 Prozentpunkte).",
+            "EZB: Erhöhung um 0,25 Punkte auf 2,75 % gilt als nahezu sicher; die Inflation im Euroraum lag im November bei 3,7 % (Kern 2,4 %). Entscheidend ist der Ausblick für 2027.",
+            "USA: Laut CME FedWatch rechnen Händler zu 82,7 % mit einer weiteren Fed-Erhöhung nach der Januar-Sitzung. Die Zinskurve (Unterschied 2- zu 10-jährigen Renditen) ist mit ca. 12 bp nur leicht positiv. Die Erzeugerpreise am Dienstag sind der nächste Test.",
+            "Japan: Der starke Tankan festigt die Erwartung einer BoJ-Erhöhung auf 1,5 % am Freitag; zehnjährige Rendite ca. 2,5 %. Großbritannien: Gilt mit 5,0 % weiter höchste Rendite der großen Länder; BoE am Donnerstag."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent (13:12 MEZ)",
+            "v": "85,75 $",
+            "c": "+1,2 %"
+          },
+          {
+            "n": "WTI (16:11 MEZ)",
+            "v": "78,07 $",
+            "c": "+1,1 %"
+          },
+          {
+            "n": "Gold (17:11 MEZ)",
+            "v": "3.674,91 $",
+            "c": "−1,5 %"
+          },
+          {
+            "n": "Silber",
+            "v": "ca. 43 $",
+            "c": "ca. −2 %"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "ca. −2 %"
+          },
+          {
+            "n": "Erdgas TTF (Europa)",
+            "v": "ca. 73 €/MWh",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD (17:11 MEZ)",
+            "v": "1,0749",
+            "c": "−0,4 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "161,59",
+            "c": "+0,1 %"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9308",
+            "c": "n. v."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "105,72",
+            "c": "+0,2 %"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 46.830 $",
+            "c": "−2,1 %"
+          }
+        ],
+        "cfNews": [
+          "Öl erholt sich vom tiefsten Stand seit August (Brent Freitag 84,77 $) wegen der Huthi-Angriffe und Trumps Iran-Drohung; die IEA hat ihren erwarteten Ölüberschuss 2027 auf 2,5 Mio. Barrel/Tag gesenkt. Gold und Silber fallen, weil weltweit Zinserhöhungen anstehen und der Dollar zum siebten Mal in Folge eine Woche fester schloss.",
+          "Der Euro gibt auf ca. 1,075 $ nach; Bitcoin fällt unter 47.000 $ und liegt rund 27 % unter dem Vormonat."
+        ],
+        "tomorrow": [
+          "Heute Abend ca. 22:05 MEZ: Oracle-Zahlen (Q2; Konsens Gewinn je Aktie 1,89 $, Umsatz 21,32 Mrd. $) – Reaktion morgen in Europa und Asien.",
+          "03:00 MEZ: China – Industrieproduktion (Deka erwartet ca. +5 % zum Vorjahr) und Einzelhandelsumsatz November.",
+          "Vormittag: Großbritannien – Arbeitsmarktdaten (Uhrzeit n. v.).",
+          "11:00 MEZ: ZEW-Konjunkturerwartungen Dezember (Konsens 31,4 laut Deka, Vormonat 35,6) und Industrieproduktion Euroraum.",
+          "14:30 MEZ: USA – Erzeugerpreise (PPI) November und Empire-State-Index (Industrie New York).",
+          "Ganztägig: G20-Gipfel in Miami endet; abends Trump–Xi-Abendessen in Mar-a-Lago. Laut XTB endet die Haltefrist (Lock-up) für ca. 303 Mio. Anthropic-Aktien.",
+          "Rest der Woche: Mi. Einkaufsmanagerindizes und US-Einzelhandel; Do. 13:00 BoE, 14:15 EZB, ifo, Micron, Nike, Accenture; Fr. BoJ und großer Verfallstag."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.ch / Dow Jones: Xetra-Schluss 14.12.",
+            "u": "https://finanzen.ch/nachrichten/aktien/xetra-schluss-gut-behauptet-autoaktien-und-bayer-gesucht-1036841056"
+          },
+          {
+            "t": "ariva / dpa-AFX: Aktien Frankfurt – Gewinne vor wichtigen Zinsentscheidungen",
+            "u": "https://www.ariva.de/news/aktien-frankfurt-gewinne-vor-wichtigen-zinsentscheidungen-12240644"
+          },
+          {
+            "t": "ariva / dpa-AFX: Börsentag auf einen Blick 14.12.",
+            "u": "https://www.ariva.de/news/korrektur-dpa-afx-boersentag-auf-einen-blick-leicht-im-minus-12240440"
+          },
+          {
+            "t": "aktiencheck: DAX aktuell",
+            "u": "https://aktiencheck.de/artikel/dax-aktuell"
+          },
+          {
+            "t": "wallstreet-online: Aktien Frankfurt Schluss",
+            "u": "https://www.wallstreet-online.de/nachricht/21837654-aktien-frankfurt-schluss-dax-fehlt-dynamik-autobauer-gesucht"
+          },
+          {
+            "t": "Euronews: European stocks edge higher as oil rebounds",
+            "u": "https://www.euronews.com/2026/12/14/european-stocks-edge-higher-as-oil-rebounds-from-four-month-lows"
+          },
+          {
+            "t": "XTB: Market wrap – Puma shares fall 12%",
+            "u": "https://www.xtb.com/cy/market-analysis/news-and-research/market-overview-european-indices-attempt-to-rebound-puma-shares-fall-12"
+          },
+          {
+            "t": "AP via KSAT: Asian shares mostly gain",
+            "u": "https://www.ksat.com/business/2026/12/14/asian-shares-mostly-gain-after-wall-street-halts-a-global-sell-off/"
+          },
+          {
+            "t": "Saxo: Asia Market Quick Take 14.12.",
+            "u": "https://www.home.saxo/en-mena/content/articles/macro/asia-market-quick-take--14-december-2026-14122026"
+          },
+          {
+            "t": "NordFX: Market Pulse 14.12.",
+            "u": "https://nordfx.com/market-news/market-pulse-december-14-2026"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 14.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+          },
+          {
+            "t": "Benzinga: Futures rise as Trump hints at renewed offensive against Iran",
+            "u": "https://www.benzinga.com/markets/equities/26/12/64108475/stock-market-today-dow-jones-sp-500-futures-rise-as-trump-hints-at-renewed-us-offensive-against-iran-rytm-xpro-vnda-in-focus"
+          },
+          {
+            "t": "aroundprague: Dow edges up, Nasdaq gains 1% as Oracle rallies",
+            "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-edges-up-91-points-nasdaq-gains-1-as-oracle-rallies"
+          },
+          {
+            "t": "Finexus: S&P 500 opens higher despite Boeing and BMS setbacks",
+            "u": "https://api.finexus.net/api/news/earnings/136975/html"
+          },
+          {
+            "t": "Business Upturn: US indices edge higher at Monday open",
+            "u": "https://businessupturn.com/usa/money/us-markets/us-indices-edge-higher-at-monday-open-as-nasdaq-leads-gains/"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – Rendite bei 3,11 %",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-bund-future-bei-12458-rendite-bei-311-was-preist-der-terminmarkt"
+          },
+          {
+            "t": "Trading Economics: US-Rendite 10J",
+            "u": "https://de.tradingeconomics.com/united-states/government-bond-yield"
+          },
+          {
+            "t": "IC Markets: Europe Fundamental Forecast 14.12.",
+            "u": "https://www.ic.com/blog/europe-fundamental-forecast-14-december-2026-ic/"
+          },
+          {
+            "t": "aktiencheck: Wochenausblick KW 51",
+            "u": "https://aktiencheck.de/artikel/wochenausblick-kw-51-ezb-boe-boj-zew-ifo-oracle-und-micron-welche-termine"
+          },
+          {
+            "t": "Deutsche Börse: Unruhe statt Besinnlichkeit (Ausblick)",
+            "u": "https://live.deutsche-boerse.com/nachrichten/unruhe-statt-besinnlichkeit"
+          },
+          {
+            "t": "aktiencheck: Secunet-Aktie Woche KW 50",
+            "u": "https://aktiencheck.de/artikel/secunet-aktie-woche-kw-50-2026"
+          },
+          {
+            "t": "aktiencheck: Secunet – Cybersecurity-Rally",
+            "u": "https://aktiencheck.de/artikel/secunet-aktie-cybersecurity-rally-kursluecke-2026-12-04"
+          },
+          {
+            "t": "Börsen-Zeitung: Milliardenauftrag katapultiert Secunet nach oben",
+            "u": "https://www.boersen-zeitung.de/kapitalmaerkte/milliardenauftrag-katapultiert-secunet-nach-oben"
+          },
+          {
+            "t": "MarketScreener: Secunet",
+            "u": "https://de.marketscreener.com/kurs/aktie/SECUNET-SECURITY-NETWORKS-436638/"
+          }
+        ]
+      },
+      "weeklyPicks": true,
+      "ideas": [],
+      "noIdeasNote": "Diese Woche schafft kein Pick die Hürde, zum fünften Mal in Folge. Gesammelt wurden 14 Kandidaten aus der Vorwoche (7.–11.12.) und heute: Insiderkäufe (MercadoLibre, Noble, Avantor, Cleveland-Cliffs, Universal Technical Institute, Atlassian), Kursreaktionen auf Nachrichten (Bayer, BMW/VW nach Barclays-Hochstufung, Gerresheimer), KI-Werte nach der Erholung (Oracle, Broadcom, Marvell), Gold und der Frühradar-Wert Secunet. Die meisten scheitern früh: Marktwert unter 2 Mrd. $ (Universal Technical Institute, Secunet), Schulden und negativer Free Cashflow (Cleveland-Cliffs), offene Ereignisse (Oracle-Zahlen heute; Bayer, dessen Sprung am Studienflop eines Rivalen hängt und das mit den Glyphosat-Klagen ein großes offenes Rechtsrisiko trägt), Tagessprünge über 10 % (Secunet) oder zentrale Zahlen nicht aus Primärquelle prüfbar (Avantor). Broadcom und Marvell würden das KI-Hardware-Klumpenrisiko der Watchlist noch vergrößern. Die fünf Kandidaten, die am weitesten kamen, stehen unten. Das Umfeld spricht ebenfalls für Geduld: Vier große Notenbanken erhöhen diese Woche die Zinsen, und die KI-Vertrauenskrise ist nicht ausgestanden. Frühradar-Werte der Vorwoche gab es keine. Lieber keine Idee als eine schwache.",
+      "notPicked": [
+        "MercadoLibre (MELI, Onlinehandel und Zahlungsdienst, Lateinamerika): Stufe 3, Momentum unter 10 Punkten. Interessant: Direktor Richard Sanders kaufte am 8.12. für 5,0 Mio. $ (ca. 1.437 $ je Aktie), laut 24/7 Wall St. der größte Insiderkauf seit 2017. Aber: Kurs 2026 ca. −30 % (1.420 $ am 10.12.), operative Marge im Q3 von 9,8 % auf 6,3 % gefallen, in 30 Tagen senkten 15 Analysten ihre Gewinnschätzung 2027 und nur 3 erhöhten sie. Dazu Kreditrisiko in Brasilien (Kreditbuch fast 18 Mrd. $, 7 % 15–90 Tage überfällig). Zahlen nur aus Sekundärquelle.",
+        "Noble Corp (NE, Offshore-Bohrschiffe): Stufe 5, Makro-Treiber Öl. Großaktionär APMH (Maersk-Familie) kaufte am 7./8.12. 900.000 Aktien für ca. 35,9 Mio. $ zu ca. 39–41 $. Aber die Aktie ist 2026 schon ca. +61 % gelaufen, und der Ölpreis ist gerade auf ein Vier-Monats-Tief gefallen; ein Frieden im Iran-Konflikt würde die These direkt treffen. Schulden und Free Cashflow (freier Mittelzufluss nach Investitionen) heute nicht aus Primärquelle geprüft.",
+        "Oracle (ORCL, Software und Cloud-Rechenzentren): Stufe 2, offenes binäres Ereignis. Zahlen heute Abend; die KI-Rechenzentren werden mit hohen Schulden finanziert, der Anleihemarkt bewertet sie laut Yahoo Finance fast wie Ramsch. Aktie 2026 ca. −50 %, heute +5 % vor den Zahlen. Würde zudem das AI-Klumpenrisiko der Watchlist vergrößern.",
+        "Gold (Edelmetall, z. B. über ein ETC): Stufe 3, Trend und Katalysator schwach. Gold fällt heute um ca. 1,5 % auf ca. 3.675 $. Fed, EZB, BoE und BoJ erhöhen gleichzeitig die Zinsen, der Dollar schloss sieben Wochen in Folge fester – beides spricht kurzfristig gegen Gold. Absicherung gegen den Nahost-Konflikt ist teilweise schon eingepreist.",
+        "Atlassian (TEAM, Software für Teamarbeit): Stufe 3. CEO Mike Cannon-Brookes kauft täglich 13.400 Aktien (7.–11.12. ca. 9,2 Mio. $), aber über einen im August festgelegten Plan (10b5-1) – also kein neues Signal. Kurs fiel in 20 Handelstagen ca. 20 %; die Sorge, dass KI Software-Abos ersetzt, ist ungelöst."
+      ],
+      "trackRecord": {
+        "summary": "2 von 8 Picks liegen vor dem S&P 500 (Trefferquote 25 %, Vorwoche 38 %): RDDT und CVS. Durchschnitt seit Aufnahme ca. −11,8 %, relativ zum S&P 500 ca. −5,6 Prozentpunkte (Vorwoche −6,6 % bzw. −3,3 pp). Ehrlich: Die Bilanz hat sich verschlechtert. Die AI-Hardware-Picks (TTMI, NVDA, SANM) erklären weiter den Großteil des Minus, dazu kommen diese Woche deutliche Rückgänge bei Gartner und Six Flags. Basis: Schlusskurse Fr. 11.12. (TTMI, SANM: massive.com; RDDT: Kalshi; EME: Robinhood; NVDA: heygotrade) mit S&P 500 Schluss 7.066,17; für CVS, IT und FUN Robinhood-Kurse vom 14.12. (ohne Uhrzeit, wahrscheinlich Handelsverlauf) mit S&P 500 ca. 7.110,70 (16:11 MEZ). S&P-Stände der Aufnahmetage wie in der Vorwoche.",
+        "rows": [
+          {
+            "n": "TTMI (TTM Technologies), seit 02.11.",
+            "v": "−27,9 %",
+            "c": "−21,6 pp",
+            "note": "S&P 500 −6,3 %. Schluss 11.12. 61,28 $ (+2,6 %). Status: beobachten."
+          },
+          {
+            "n": "EME (EMCOR Group), seit 02.11.",
+            "v": "−7,2 %",
+            "c": "−1,0 pp",
+            "note": "S&P 500 −6,3 %. 639,48 $ am 11.12. (Robinhood). Status: beobachten."
+          },
+          {
+            "n": "RDDT (Reddit), seit 03.11.",
+            "v": "+1,3 %",
+            "c": "+8,0 pp",
+            "note": "S&P 500 −6,7 %. Schluss 11.12. 94,79 $. Status: beobachten."
+          },
+          {
+            "n": "IT (Gartner), seit 04.11.",
+            "v": "−12,9 %",
+            "c": "−5,4 pp",
+            "note": "S&P 500 −7,5 %. Ca. 176,76 $ am 14.12. (Robinhood). Status: beobachten."
+          },
+          {
+            "n": "CVS (CVS Health), seit 05.11.",
+            "v": "−0,1 %",
+            "c": "+3,3 pp",
+            "note": "S&P 500 −3,3 %. Ca. 79,86 $ am 14.12. (Robinhood). Status: intakt."
+          },
+          {
+            "n": "SANM (Sanmina), seit 10.11.",
+            "v": "−11,2 %",
+            "c": "−5,1 pp",
+            "note": "S&P 500 −6,1 %. Schluss 11.12. 159,02 $ (+1,5 %). Status: beobachten."
+          },
+          {
+            "n": "NVDA (NVIDIA), seit 11.11.",
+            "v": "−24,4 %",
+            "c": "−17,2 pp",
+            "note": "S&P 500 −7,2 %. Schluss 11.12. 127,53 $ (+1,6 %). Status: gebrochen."
+          },
+          {
+            "n": "FUN (Six Flags), seit 12.11.",
+            "v": "−12,4 %",
+            "c": "−6,0 pp",
+            "note": "S&P 500 −6,4 %. Ca. 9,77 $ am 14.12. (Robinhood, nicht bestätigt). Status: beobachten."
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-11",
       "marketUpdate": {
@@ -9006,104 +9493,104 @@
       "name": "TTM Technologies",
       "added": "2026-11-02",
       "priceAdded": 85.0,
-      "lastPrice": 64.44,
-      "lastDate": "2026-12-04",
+      "lastPrice": 61.28,
+      "lastDate": "2026-12-11",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 135,
       "status": "beobachten",
-      "note": "Schluss 4.12. 64,44 $ (Robinhood; GuruFocus 65,43 $), −11 % am Freitag im Chip-Ausverkauf, −24 % seit Aufnahme. Keine Firmenmeldung als Ursache gefunden; 21 neue HF-Komponenten vorgestellt. COO verkaufte am 25.11. 2.379 Aktien zu 58,01 $. Hängt voll am AI-Hardware-Sentiment."
+      "note": "Schluss 11.12. 61,28 $ (+2,6 %, massive.com), −28 % seit Aufnahme und knapp unter dem Stand vom 4.12. (64,44 $). Keine neue Firmenmeldung in der Woche. Hängt weiter voll am AI-Hardware-Sentiment, das sich heute leicht erholt."
     },
     {
       "ticker": "EME",
       "name": "EMCOR Group",
       "added": "2026-11-02",
       "priceAdded": 689.32,
-      "lastPrice": 656.0,
-      "lastDate": "2026-12-04",
+      "lastPrice": 639.48,
+      "lastDate": "2026-12-11",
       "currency": "USD",
       "fvLow": 830,
       "fvHigh": 900,
       "status": "beobachten",
-      "note": "Ca. 656,00 $ (Robinhood, vermutlich Freitagsschluss), −5 % seit Aufnahme, deutlich erholt vom Tief (603 $ am 20.11.). Auftritt auf der UBS-Konferenz am 3.12., keine neue Prognose. Auftragsbestand Q3 +47 % auf 18,6 Mrd. $. Risiko bleibt der Rechenzentrums-Ausbau."
+      "note": "639,48 $ am 11.12. (Robinhood), −7 % seit Aufnahme (Vorwoche −5 %). Keine Firmenmeldung vom 7.–14.12.; Zacks hebt das starke Rechenzentrums-Geschäft hervor (Umsatz mechanische Installationen dort +130 %). Risiko bleibt der KI-Rechenzentrums-Ausbau, der gerade an Finanzierungssorgen leidet."
     },
     {
       "ticker": "RDDT",
       "name": "Reddit",
       "added": "2026-11-03",
       "priceAdded": 93.55,
-      "lastPrice": 95.56,
-      "lastDate": "2026-12-04",
+      "lastPrice": 94.79,
+      "lastDate": "2026-12-11",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 140,
       "status": "beobachten",
-      "note": "Schluss 4.12. 95,56 $ (Robinhood), +2 % seit Aufnahme und vor dem S&P 500. Keine wesentliche Firmenmeldung seit 30.11. Sorge um Google-KI-Suche (Traffic −13 %) bleibt."
+      "note": "Schluss 11.12. 94,79 $ (+1,4 %, Kalshi), +1 % seit Aufnahme und rund 8 Prozentpunkte vor dem S&P 500. Keine wesentliche Firmenmeldung in der Woche. Sorge um Google-KI-Suche bleibt."
     },
     {
       "ticker": "IT",
       "name": "Gartner",
       "added": "2026-11-04",
       "priceAdded": 202.92,
-      "lastPrice": 189.74,
-      "lastDate": "2026-12-04",
+      "lastPrice": 176.76,
+      "lastDate": "2026-12-14",
       "currency": "USD",
       "fvLow": 245,
       "fvHigh": 275,
       "status": "beobachten",
-      "note": "Schluss 4.12. 189,74 $ (Robinhood), −6,5 % seit Aufnahme. EVP Yvonne Genovese verkaufte am 2.12. 769 Aktien zu 185,89 $ (klein). Keine neuen Firmendaten; KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
+      "note": "Ca. 176,76 $ am 14.12. (Robinhood, ohne Uhrzeit), −13 % seit Aufnahme, gut 7 % unter dem Stand vom 4.12. BMO senkt das Kursziel auf 202 $ (von 212 $, Market Perform), Morgan Stanley hatte es um den 10.12. auf 197 $ angehoben. KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
     },
     {
       "ticker": "CVS",
       "name": "CVS Health",
       "added": "2026-11-05",
       "priceAdded": 79.9,
-      "lastPrice": 85.72,
-      "lastDate": "2026-12-04",
+      "lastPrice": 79.86,
+      "lastDate": "2026-12-14",
       "currency": "USD",
       "fvLow": 95,
       "fvHigh": 110,
       "status": "intakt",
-      "note": "Ca. 85,72 $ (Robinhood, vermutlich Freitagsschluss), +7 % seit Aufnahme und klar vor dem S&P 500. Neue Rezept-Übernahme-Vereinbarung mit Bashas' (Arizona). Aufspaltung in Apotheke und Versicherung weiter geplant. These intakt."
+      "note": "Ca. 79,86 $ am 14.12. (Robinhood, ohne Uhrzeit), etwa auf Aufnahmekurs, aber ca. 7 % unter dem Stand vom 4.12.; eine Firmenmeldung als Ursache wurde nicht gefunden (Rotation innerhalb des Gesundheitssektors möglich). Relativ zum S&P 500 weiter +3 pp. Aufspaltung in Apotheke und Versicherung weiter geplant, Prognose 2026 zuletzt angehoben. These intakt, Kurs nächste Woche prüfen."
     },
     {
       "ticker": "SANM",
       "name": "Sanmina",
       "added": "2026-11-10",
       "priceAdded": 179.1,
-      "lastPrice": 153.94,
-      "lastDate": "2026-12-04",
+      "lastPrice": 159.02,
+      "lastDate": "2026-12-11",
       "currency": "USD",
       "fvLow": 200,
       "fvHigh": 230,
       "status": "beobachten",
-      "note": "153,94 $ am 4.12. (−7,1 %, GuruFocus), −14 % seit Aufnahme, aber über dem Tief von 139,76 $. UBS-Konferenz Anfang Dezember: ZT-Geschäft als KI-Wachstumstreiber. Netto-Insiderverkäufe 42,7 Mio. $ in 12 Monaten. AI-Hardware-Klumpen."
+      "note": "Schluss 11.12. 159,02 $ (+1,5 %, massive.com), −11 % seit Aufnahme, leicht erholt gegenüber dem 4.12. (153,94 $). Einzige Meldung: 8-K zum Bonusplan 2027 (11.12.). AI-Hardware-Klumpen."
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "added": "2026-11-11",
       "priceAdded": 168.8,
-      "lastPrice": 133.63,
-      "lastDate": "2026-12-04",
+      "lastPrice": 127.53,
+      "lastDate": "2026-12-11",
       "currency": "USD",
       "fvLow": 240,
       "fvHigh": 270,
       "status": "gebrochen",
-      "note": "Schluss 4.12. 133,63 $ (−7,8 %), heute ca. 130 $ (−6 %). Status auf „gebrochen“: Nvidia hat am 3./4.12. selbst „wesentliche Schwächen“ der internen Kontrollen eingeräumt (u. a. nicht offengelegte Beziehungen der Führung, fehlender „Tone at the Top“), frühere Kontrollaussagen und das PwC-Testat dazu gelten nicht mehr, der Quartalsbericht ist erstmals seit 2006 verspätet (Abgabe bis 9.12. geplant). Untersuchungen laufen weiter (Justizminister: bisher kein Beweis für eine Straftat), geschlossene Anhörung im Repräsentantenhaus am 10.12., neue US-Exportregeln für Südostasien. Das offene Governance-Risiko ist eingetreten statt ausgeräumt; Kursziele gesenkt (Citi 190 $, UBS 170 $, Baird 154 $)."
+      "note": "Schluss 11.12. 127,53 $ (+1,6 %), am 10.12. mit 125,57 $ nur 4 Cent über dem Jahrestief-Schluss (125,53 $, 20.11.); heute ca. unverändert. Der verspätete Quartalsbericht warnt vor möglichen erheblichen Strafen wegen Chip-Lieferungen, Huangs Gehalt auf 1 $ gesenkt. Die Untersuchung zu Chips nach China läuft weiter, US-Handelsminister Lutnick sagt am 17.12. vor dem Senat aus. Status bleibt „gebrochen“."
     },
     {
       "ticker": "FUN",
       "name": "Six Flags Entertainment",
       "added": "2026-11-12",
       "priceAdded": 11.15,
-      "lastPrice": 12.02,
-      "lastDate": "2026-12-04",
+      "lastPrice": 9.77,
+      "lastDate": "2026-12-14",
       "currency": "USD",
       "fvLow": 14,
       "fvHigh": 20,
       "status": "beobachten",
-      "note": "Ca. 12,02 $ (Robinhood, vermutlich Freitagsschluss), +8 % seit Aufnahme. Weitere Insiderkäufe: Direktor Rehan Jaffer (H Partners) kaufte vom 1. bis 3.12. 345.000 Aktien zu 11,78–12,05 $ (ca. 4,1 Mio. $). Truist: Kaufen, Ziel auf 18 $ gesenkt. Schulden und Marktwert unter 2 Mrd. $ verletzen die neuen Regeln; weiter beobachten."
+      "note": "Ca. 9,77 $ am 14.12. laut Robinhood (ohne Uhrzeit, nicht aus zweiter Quelle bestätigt), −12 % seit Aufnahme und fast −19 % gegenüber dem 4.12.; eine Firmenmeldung als Ursache wurde nicht gefunden. Anwaltskanzleien werben seit Anfang Dezember Kläger an wegen des tödlichen Achterbahnunfalls vom Oktober (Aktie damals −14 %); daraus kann ein Klagerisiko entstehen. Schulden und Marktwert unter 2 Mrd. $ verletzen die neuen Regeln. Bei Bestätigung des Kursrutsches ohne neue Insiderkäufe Status „gebrochen“ prüfen."
     }
   ]
 }
