@@ -1,6 +1,492 @@
 {
-  "updated": "2026-12-15T18:04:01+01:00",
+  "updated": "2026-12-16T18:03:23+01:00",
   "editions": [
+    {
+      "date": "2026-12-16",
+      "marketUpdate": {
+        "summary": "DAX schließt 1,3 % tiefer bei 24.823 und fällt unter seine 200-Tage-Linie: Schwache Konjunkturumfragen und die morgige EZB-Entscheidung drücken die Stimmung. In den USA erholen sich Chipwerte, der S&P 500 lag gegen 16:30 MEZ 0,5 % im Plus; der Euro fällt unter 1,07 $, Brent steigt auf rund 85,50 $.",
+        "highlights": [
+          "Chipwerte drehen nach oben: Laut Pekings Außenministerium sagte Trump beim Essen mit Xi, die USA seien bereit, mehr Chips nach China zu liefern. Das Weiße Haus hat das bisher nicht bestätigt, konkrete Produkte oder Lizenzen nennt Peking nicht. Dazu starke Zahlen von Jabil (+13,6 %; Umsatz +51 %, Gewinnziel für das Geschäftsjahr von 17,55 auf 22,25 $ je Aktie angehoben). AMD +6,5 %, Micron +5,5 %, Nvidia +2,3 % (Stände zwischen 15:42 und 16:32 MEZ). Infineon lag im DAX vorn (+3,6 % um 15:42 Uhr).",
+          "Stellantis bricht um 7 bis 9 % ein (je nach Stand): Mindestens vier Zulieferer sollen fällige Zahlungen laut Bloomberg erst 2027 bekommen, in einem Fall über 50 Mio. €. Die Meldung beruht auf ungenannten Quellen. Dazu kommen geplante Produktionsstopps in neun nordamerikanischen Werken im ersten Quartal. Die Sorge dahinter: Der Autobauer muss sein Geld zusammenhalten.",
+          "STMicroelectronics steigt in Mailand um rund 9 % (15:50 Uhr): Der Chiphersteller weitet die Zusammenarbeit mit Amazons Cloud-Sparte AWS auf einen Milliardenauftrag aus. AWS erhält im Gegenzug das Recht, über sieben Jahre bis zu 13,6 Mio. Aktien zu je 40,80 $ zu kaufen. Das bindet den Kunden, kann bestehende Aktionäre aber verwässern.",
+          "Frühradar: Singulus Technologies (Update, kein früher Einstieg mehr). Auslöser heute: Die Deutsche Bank bekräftigt ihre Kaufidee mit Kursziel 82 €; ursprünglicher Auslöser war der SpaceX-Auftrag über mehr als 60 Mio. € vom 10.11.2026. Kurs am Vormittag rund +12 % auf gut 42 €, später wurden bis zu +15 % gemeldet. Schon gelaufen: In der Vorwoche stand die Aktie bei über 52 €, dem 39-Fachen des Jahresanfangs; seit dem Auslöser n. v. Marktwert ca. 375 Mio. € (eigene Rechnung: 8,9 Mio. Aktien). Größte Risiken: SpaceX ist zugleich Großkunde und Kreditgeber, das Eigenkapital ist laut Berichten negativ, eine Wandelanleihe kann bis zu 1,8 Mio. neue Aktien bringen. Großaktionär Roland Lacher hat von 16,75 auf 6,91 % reduziert. Kein Pick: Marktwert unter 2 Mrd. $. Hochspekulativ."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Konjunktur: Die Einkaufsmanagerindizes (Firmenumfrage, über 50 = Wachstum) enttäuschen im Dezember fast überall. Euroraum 51,3 (erwartet 52,0), Deutschland 53,1 (erwartet rund 55,3, zuvor 55,9), Frankreich nur 46,0, Großbritannien 50,5, USA 51,3 nach 53,7. Das drückt Aktien und stützt kurz laufende Anleihen in Europa.",
+            "markets": "DAX, Banken, Autos, Staatsanleihen"
+          },
+          {
+            "scope": "global",
+            "text": "USA: Die Einzelhandelsumsätze stagnierten im November wie erwartet. Die Kerngruppe, die in die Berechnung der Wirtschaftsleistung eingeht, stieg aber um 0,7 % (erwartet 0,4 %). Die Verbraucher halten also durch, während die Industrieproduktion um 0,1 % sank. Goldman Sachs erwartet die nächste Fed-Erhöhung nun schon im Januar statt im März.",
+            "markets": "US-Anleihen, Dollar, Gold, Konsumwerte"
+          },
+          {
+            "scope": "global",
+            "text": "Nahost: Irans Militär droht US-Schiffen, falls die Seeblockade bleibt. Gemeldet wurden zudem ein Drohnenangriff auf zwei Tanker nahe Basra und ein Tankerbrand östlich von Hormus. Auch die US-Rohölvorräte sanken um 2,1 Mio. Barrel, der erste Rückgang seit sechs Wochen. Öl steigt um fast 3 %.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "USA–China: Pekings Aussage zu Chiplieferungen hilft der Branche, ein Abkommen gibt es aber nicht. Nvidia erklärte im Quartalsbericht vom 9. Dezember, derzeit keine neuen China-Lizenzen anzustreben. Die Handelspause läuft am 10. Januar aus.",
+            "markets": "Halbleiter, Chipausrüster, China-Aktien"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Großbritannien: Die Inflation bleibt im November bei 3,6 % (erwartet 3,7 %), die Kernrate bei 2,8 %. Das mindert den Druck auf die Bank of England, morgen zu erhöhen. Das Pfund fällt auf rund 1,274 $.",
+            "markets": "Pfund, britische Staatsanleihen, FTSE 100"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX und SMI: Schlussstände. MDAX: Stand kurz nach Xetra-Schluss. Die übrigen Werte sind Zwischenstände, Schlusskurse lagen bei Redaktionsschluss nicht vor.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "24.823",
+                "c": "−1,3 %",
+                "note": "Schluss; Vortag 25.142"
+              },
+              {
+                "n": "MDAX",
+                "v": "29.778,89",
+                "c": "−1,0 %",
+                "note": "17:41 Uhr"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "5.943",
+                "c": "−1,1 %",
+                "note": "Nachmittag, ohne Uhrzeit"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "−1,0 %",
+                "note": "ca. 15:50 Uhr; Vortag 8.124,02"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.498,86",
+                "c": "−1,0 %",
+                "note": "ohne Uhrzeit"
+              },
+              {
+                "n": "SMI",
+                "v": "14.644",
+                "c": "−0,7 %",
+                "note": "Schlussbericht"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "48.278",
+                "c": "−0,8 %",
+                "note": "Nachmittag, ohne Uhrzeit"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "−0,9 %",
+                "note": "später Vormittag; Vortag 18.878,30"
+              }
+            ],
+            "news": [
+              "Rüstung und Autos führen die Verluste an: TKMS −5,8 % (Citi stuft von „Kaufen“ auf „Neutral“ ab), Rheinmetall −3,9 %, BMW −3,8 %, VW −3,5 % (jeweils 15:42 Uhr). Vom DAX-Jahresplus bleibt nur gut 1 %.",
+              "Luxus leidet unter den schwachen China-Daten vom Dienstag, Richemont gibt rund 3 % ab. Europas Banken fallen den fünften Tag in Folge. Versicherer halten sich nach höheren RBC-Kurszielen besser.",
+              "Nachtrag zu Gerresheimer: Insider nennen laut dpa-AFX rund 45 € je Aktie als Preisvorstellung möglicher Käufer. Die Aktie notierte mittags 3,1 % höher bei 38,70 €. Ein Angebot gibt es weiterhin nicht."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände laut JLC News; Taiex Stand 07:40 MEZ. CSI 300 nicht verfügbar.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "58.033,11",
+                "c": "−0,3 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.622,14",
+                "c": "−0,2 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "Schluss Dienstag: 3.991,33"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "21.956,81",
+                "c": "−0,8 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.039,69",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "36.873",
+                "c": "+2,1 %",
+                "note": "07:40 MEZ"
+              }
+            ],
+            "news": [
+              "Korea und Taiwan erholen sich mit den Chipwerten vom Ausverkauf am Dienstag. Hongkong und Tokio geben nach.",
+              "In Japan bremst das Warten auf die Bank of Japan am Freitag. Der Nikkei lag im Tagesverlauf zeitweise unter 57.000 Punkten."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Ein Stand von 18 Uhr war nicht verfügbar. Letzte gefundene Zwischenstände: ca. 16:32 MEZ (Nasdaq 100: 15:42 MEZ, nur Veränderung). Vortag = Schluss vom Dienstag, 15.12.; für den Nasdaq 100 lag er nicht vor, daher der breitere Nasdaq Composite.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 16:32 MEZ)",
+                "v": "6.925,78",
+                "c": "+0,5 %"
+              },
+              {
+                "n": "Nasdaq 100 (15:42 MEZ)",
+                "v": "n. v.",
+                "c": "+1,4 %"
+              },
+              {
+                "n": "Nasdaq Composite (ca. 16:32 MEZ)",
+                "v": "23.338,14",
+                "c": "+1,0 %"
+              },
+              {
+                "n": "Dow Jones (ca. 16:32 MEZ)",
+                "v": "47.647,36",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "6.893,46",
+                "c": "−1,30 %"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "23.106,43",
+                "c": "−0,87 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "47.713,51",
+                "c": "−1,62 %"
+              }
+            ],
+            "news": [
+              "Die Erholung ist schmal: Um 15:42 MEZ stiegen im S&P 500 nur 146 Werte, 355 fielen. Fast das ganze Plus kommt von Chip- und Speicherherstellern.",
+              "Am Dienstag verlor der Dow den fünften Tag in Folge. Der VIX, das Maß für erwartete Schwankungen, liegt mit 25 Punkten erhöht.",
+              "Verlierer sind Accenture (−4,8 %, Zahlen morgen) und Pfizer (−2,9 % nach schwachem Ausblick auf 2027)."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "2,97 %",
+              "c": "−5 bp",
+              "note": "ca. 14:10 Uhr; Bezugszeitpunkt der Veränderung in der Quelle nicht genannt"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,10 %",
+              "c": "0 bp",
+              "note": "dpa-AFX 17:32 Uhr; mittags 3,09 %. Bund-Future 124,82 (+0,03 %)"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,65–4,70 %",
+              "c": "n. v.",
+              "note": "Quellen widersprechen sich; Vortag 4,68 %"
+            },
+            {
+              "n": "US 10J",
+              "v": "4,87 %",
+              "c": "+4 bp",
+              "note": "Nachmittag; Vortag 4,83 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,29 %",
+              "c": "ca. +5 bp",
+              "note": "ohne Uhrzeit; Veränderung selbst berechnet (Vortag 5,24 %)"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "102 bp",
+              "c": "0 bp",
+              "note": "ca. 15:50 Uhr; BTP-Rendite 4,12 %"
+            },
+            {
+              "n": "OAT 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Abstand zum Bund am 15.12.: ca. 130 bp"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,57 %",
+              "c": "−1 bp",
+              "note": "Trading Economics, ohne Uhrzeit"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Zweijährige auf dem tiefsten Stand seit 9. September"
+            }
+          ],
+          "comment": [
+            "Deutschland: Die zweijährige Rendite fällt erstmals im Dezember unter 3 %, die zehnjährige bleibt bei 3,10 %. Der Abstand wächst auf 13 bp. Anleger rechnen nach den schwachen Umfragen mit weniger Zinsschritten nach morgen.",
+            "EZB morgen: Eine Erhöhung des Einlagenzinses von 2,50 auf 2,75 % gilt als fest eingepreist. Wichtiger werden die neuen Projektionen und die Frage, ob Lagarde ein Ende der Erhöhungen andeutet.",
+            "Bank of England: LSEG-Daten zeigten nach den Inflationszahlen 77 % Wahrscheinlichkeit für eine Erhöhung auf 4,25 % (vorher 84 %). Newsquawk sieht am Nachmittag kaum mehr als einen Münzwurf.",
+            "USA: Die zehnjährige Rendite steigt zum ersten Mal seit sechs Handelstagen, weil der Konsum robust bleibt und Öl teurer wird. Schweden lässt den Leitzins bei 2,00 %. Auktionen: heute keine Ergebnisse gefunden."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "85,53 $",
+            "c": "+2,8 %",
+            "note": "ca. 17:00 Uhr"
+          },
+          {
+            "n": "WTI",
+            "v": "78,05 $",
+            "c": "+2,6 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Gold",
+            "v": "ca. 3.644 $",
+            "c": "−2,5 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Silber",
+            "v": "41,64 $",
+            "c": "−2,6 %"
+          },
+          {
+            "n": "Kupfer",
+            "v": "5,23 $/lb",
+            "c": "−0,2 %"
+          },
+          {
+            "n": "Erdgas (USA)",
+            "v": "3,90 $",
+            "c": "+1,2 %"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0677",
+            "c": "−0,8 %",
+            "note": "Nachmittag, ohne Uhrzeit"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "162,16",
+            "c": "+0,2 %"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,25",
+            "c": "+0,8 %",
+            "note": "Tageshoch 106,41"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "43.111 $",
+            "c": "−4,2 %",
+            "note": "ca. 16:32 MEZ, 24 Stunden"
+          }
+        ],
+        "cfNews": [
+          "Der Dollar gewinnt gegenüber allen großen Währungen, der Euro fällt auf den tiefsten Stand seit März 2025. Japans Regierung warnt vor einem schwächeren Yen und bremst den Dollar vorerst bei rund 162.",
+          "Starker Dollar und höhere US-Renditen drücken Gold um rund 2,5 %. Öl erholt sich vom Viermonatstief."
+        ],
+        "tomorrow": [
+          "10:00 MEZ: ifo-Geschäftsklima Dezember (Prognose 90,5, zuvor 90,6). Ebenfalls 10:00: Zinsentscheid in Norwegen.",
+          "11:00 MEZ: Euroraum – Verbraucherpreise November, endgültig (Prognose +3,7 % zum Vorjahr, zuvor +4,0 %; Kernrate +2,4 %).",
+          "13:00 MEZ: Bank of England – Zinsentscheid (Prognose 4,25 %, zuvor 4,00 %).",
+          "14:15 MEZ: EZB – Zinsentscheid und neue Projektionen (Prognose Einlagenzins 2,75 %, zuvor 2,50 %); 14:45 Pressekonferenz.",
+          "14:30 MEZ: USA – Erstanträge auf Arbeitslosenhilfe (Prognose 195.000, zuvor 193.000), Philadelphia-Fed-Index (10,0 nach 6,3), Baubeginne.",
+          "Im Tagesverlauf: US-Handelsminister Lutnick vor dem Senat, Thema dürften auch Chip-Exporte nach China sein.",
+          "Unternehmen: Accenture (Uhrzeit je nach Quelle unklar) und General Mills (13:00); nach US-Börsenschluss Micron (22:00, Markt erwartet rund 62 Mrd. $ Umsatz) und Nike (22:15).",
+          "Freitag: Bank of Japan und großer Verfallstag an den Terminbörsen."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.at / dpa-AFX: Aktien Frankfurt Schluss",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-schluss-dax-rutscht-weiter-ab-1036844518"
+          },
+          {
+            "t": "ad-hoc-news: Dax fällt auf 24.823 Punkte",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-faellt-nach-schwachen-konjunkturdaten-auf-24-823-punkte/70679159"
+          },
+          {
+            "t": "finanzen.at: DAX-Werte am Nachmittag",
+            "u": "https://www.finanzen.at/nachrichten/aktien/verluste-in-frankfurt-dax-zeigt-sich-nachmittags-schwacher-1036844134"
+          },
+          {
+            "t": "finanzen.at: MDAX-Werte am Nachmittag",
+            "u": "https://www.finanzen.at/nachrichten/aktien/boerse-frankfurt-in-rot-mdax-verbucht-am-mittwochnachmittag-verluste-1036844123"
+          },
+          {
+            "t": "finanzen.at / dpa-AFX: Dax pendelt um 25.000",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-dax-pendelt-um-25-000-punkte-hoffnung-auf-us-erholung-1036843996"
+          },
+          {
+            "t": "finanzen.at / Dow Jones: Aktien Schweiz",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-schweiz-leichter-konjunktursorgen-belasten-smi-1036844499"
+          },
+          {
+            "t": "Investing.com Italia: Mailand, Spread, STMicro",
+            "u": "https://it.investing.com/news/stock-market-news/borse-oggi--wall-street--chip-e-ia-spingono-il-nasdaq-dow-in-calo-3691761"
+          },
+          {
+            "t": "FIRSTonline: Europa am Vormittag",
+            "u": "https://www.firstonline.info/borsa-oggi-16-dicembre-domina-il-rosso-in-attesa-della-stretta-monetaria-di-bce-e-boe-pesano-lusso-e-difesa-a-milano-brilla-stm/"
+          },
+          {
+            "t": "Soldionline: STMicro/AWS, Wall Street",
+            "u": "https://www.soldionline.it/notizie/azioni-italia/borsa-italiana-commento-giornata-16-dicembre-2026"
+          },
+          {
+            "t": "JLC News: Schlussstände Asien, Vortag Europa",
+            "u": "https://www.jlcnews.it/post/mercati-globali-le-ultime-chiusure-disponibili-del-16-dicembre-2026"
+          },
+          {
+            "t": "Reuters / KFGO: European shares at three-week low",
+            "u": "https://kfgo.com/2026/12/16/european-shares-at-three-week-low-as-business-activity-data-rate-outlook-weigh/"
+          },
+          {
+            "t": "Reuters / MarketScreener: FTSE 100, BoE",
+            "u": "https://www.marketscreener.com/news/ftse-100-falls-as-hsbc-slides-softer-inflation-trims-rate-hike-bets-ce7850dfd18ef72c"
+          },
+          {
+            "t": "Newsquawk: European Market Wrap 16.12.",
+            "u": "https://www.newsquawk.com/headlines/newsquawk-european-market-wrap---16th-december-2026"
+          },
+          {
+            "t": "Investing.com: Stellantis, Zulieferer",
+            "u": "https://www.investing.com/news/stock-market-news/stellantis-shares-fall-as-suppliers-face-payment-delays-5090369"
+          },
+          {
+            "t": "ariva / dpa-AFX: Gerresheimer",
+            "u": "https://www.ariva.de/news/aktie-im-fokus-gerresheimer-legen-zu-kurs-bleibt-aber-12243269"
+          },
+          {
+            "t": "ariva / dpa-AFX: Singulus",
+            "u": "https://www.ariva.de/news/aktie-im-fokus-singulus-wieder-stark-deutsche-bank-12242991"
+          },
+          {
+            "t": "aktiencheck: Singulus, Deutsche Bank",
+            "u": "https://aktiencheck.de/artikel/singulus-aktie-deutsche-bank-befeuert-die-spacex-fantasie"
+          },
+          {
+            "t": "aktiencheck: Singulus, Aktienzahl und Risiken",
+            "u": "https://aktiencheck.de/artikel/singulus-aktie-prognose-19-im-spacex-rausch-deutsche-bank-sieht-82-euro-wie-viel"
+          },
+          {
+            "t": "aktiencheck: S&P 500 am Nachmittag",
+            "u": "https://aktiencheck.de/artikel/sp-500-analyse-nachmittag-2026-12-16-jabil-accenture"
+          },
+          {
+            "t": "aktiencheck: Jabil",
+            "u": "https://aktiencheck.de/artikel/jabil-aktienanalyse-umsatz-plus-51-prozent-ki-prognose-2026-12-16"
+          },
+          {
+            "t": "Around Prague: US-Zwischenstände",
+            "u": "https://aroundprague.cz/en/news/us/stock-market-today-nasdaq-rises-1-and-s-p-500-gains-0-5-as-dow-slips-66-points"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 16.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+          },
+          {
+            "t": "Why It Moved: Dow am Dienstag",
+            "u": "https://whyitmoved.substack.com/p/dow-drops-786-points-and-erases-its"
+          },
+          {
+            "t": "Company Chronicle: China, Chips, Nvidia",
+            "u": "https://thecompanychronicle.com/story/china-says-trump-will-export-more-chips-nvidia-10-q-december-16-2026"
+          },
+          {
+            "t": "Benzinga: Trump–Xi, Chips",
+            "u": "https://www.benzinga.com/markets/tech/26/12/64197712/trump-xi-agree-to-chip-cooperation-at-g20-as-us-signals-more-semiconductor-exports-to-china-says-chinese-state-media"
+          },
+          {
+            "t": "MLQ: US-Einkaufsmanagerindizes",
+            "u": "https://mlq.ai/news/us-flash-pmi-falls-to-513-as-services-and-factories-miss-forecasts/"
+          },
+          {
+            "t": "NordFX: Market Pulse 16.12.",
+            "u": "https://nordfx.com/market-news/market-pulse-december-16-2026"
+          },
+          {
+            "t": "Peter Lewis: Asien, US-Renditen Vortag",
+            "u": "https://peterlewismoneytalk.substack.com/p/peters-asian-business-and-finance-ec8"
+          },
+          {
+            "t": "ariva / dpa-AFX: Deutsche Anleihen",
+            "u": "https://www.ariva.de/news/deutsche-anleihen-leichte-kursgewinne-12243826"
+          },
+          {
+            "t": "aktiencheck: Zweijährige Bundrendite",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-zweijaehrige-rendite-unter-3-prozent-schatz-ezb-erhoehung"
+          },
+          {
+            "t": "aktiencheck: Bund, Einkaufsmanagerindizes",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-einkaufsmanagerindex-dezember-2026-rendite-3-09-prozent-ezb"
+          },
+          {
+            "t": "KuCoin / BlockBeats: US-Renditen",
+            "u": "https://www.kucoin.com/news/flash/us-retail-sales-data-show-consumer-resilience-treasury-yields-mixed"
+          },
+          {
+            "t": "Investing.com: US-Renditen, Gold, Dollar-Index",
+            "u": "https://in.investing.com/news/forex-news/euro-yields-steady-before-ecb-hike-as-ai-rout-counters-us-inflation-sting-5760120"
+          },
+          {
+            "t": "Trading Economics: Brent, Rohstoffe, Devisen",
+            "u": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          },
+          {
+            "t": "Trading Economics: Japan 10J",
+            "u": "https://tradingeconomics.com/japan/government-bond-yield"
+          },
+          {
+            "t": "finanzen.net / Dow Jones: Tagesvorschau 17.12.",
+            "u": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-donnerstag-17-dezember-vorlaeufige-fassung-16120705"
+          },
+          {
+            "t": "ariva / dpa-AFX: Termine 17.12.",
+            "u": "https://www.ariva.de/news/tagesvorschau-termine-am-17-dezember-2026-12243829"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-15",
       "marketUpdate": {
