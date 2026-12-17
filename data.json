@@ -1,6 +1,497 @@
 {
-  "updated": "2026-12-16T18:03:23+01:00",
+  "updated": "2026-12-17T18:00:51+01:00",
   "editions": [
+    {
+      "date": "2026-12-17",
+      "marketUpdate": {
+        "summary": "DAX schließt 1,4 % höher bei 25.176 und steht wieder über der 200-Tage-Linie: Die Chip-Rally aus den USA zählt mehr als die dritte EZB-Zinserhöhung des Jahres auf 2,75 %. Der S&P 500 lag gegen 16:30 MEZ 2,2 % im Plus; Tankerangriffe am Golf treiben Brent auf rund 89 $, die Anleiherenditen steigen.",
+        "highlights": [
+          "Chipwerte legen den zweiten Tag in Folge kräftig zu: Nvidia rund +8 %, AMD +6 %, der Branchenindex SOX +5,6 % (Stände im frühen US-Handel). Auslöser bleibt die Hoffnung auf mehr Chip-Exporte nach China. US-Finanzminister Bessent schloss allerdings den Verkauf von KI-Chips aus, die stärker sind als Nvidias H200. Nvidia steht laut Reuters trotzdem noch rund 50 % unter dem Oktober-Rekord. In Europa stiegen Infineon und Siemens Energy um je rund 5,5 % (14:45 Uhr). Der Härtetest folgt heute Abend: Micron legt nach US-Börsenschluss Zahlen vor, erwartet werden rund 62 Mrd. $ Umsatz.",
+          "Moderna springt um 16 bis 19 %, Merck & Co. um rund 8 % (früher US-Handel): Der gemeinsame Krebsimpfstoff überzeugt in einer Phase-2-Studie bei Blasenkrebs. Es sind aber nur Zwischenergebnisse. Die UBS warnt laut einem Marktbericht, dass der Kurssprung wieder abflauen könnte.",
+          "Deutsche Börse fällt gegen den Trend um rund 2,5 % (14:45 Uhr) auf den tiefsten Stand seit fast zwei Monaten: Ein New Yorker Gericht ordnet an, dass die Tochter Clearstream mindestens 1,98 Mrd. $ plus Zinsen auf ein US-Treuhandkonto überträgt. Es geht um Vermögen der iranischen Zentralbank. Clearstream will Berufung einlegen.",
+          "Frühradar: Wolfspeed (USA, Chips aus Siliziumkarbid). Auslöser am 17.12.2026: Micron schließt eine Partnerschaft über 600 Mio. $, das sind rund 90 % des letzten Jahresumsatzes von 665 Mio. $ (eigene Rechnung). Davon sind 200 Mio. $ Aktienkauf zu 23,25 $ je Aktie, 275 Mio. $ Mietvorauszahlung und 125 Mio. $ für gemeinsame Entwicklung über fünf Jahre. Mit dem Geld und eigener Kasse will Wolfspeed am 21.12. besicherte Anleihen für rund 724 Mio. $ ablösen, das spart etwa 100 Mio. $ Zinsen im Jahr. Schon gelaufen: +35 % seit dem Auslöser auf 29,32 $ (17:40 MEZ), seit Jahresbeginn n. v. Marktwert rund 1,57 Mrd. $. Größte Risiken: Das Unternehmen macht hohe Verluste (Bruttomarge zuletzt rund −30 %), durchlief 2025 ein Insolvenzverfahren, und der Deal schafft rund 16 % neue Aktien (eigene Rechnung, inklusive Optionsscheinen). Der Abschluss ist erst für morgen geplant, der Kurs liegt schon weit über Microns Einstiegspreis. Kein Pick: Marktwert unter 2 Mrd. $, Verluste, Tagessprung über 10 %. Hochspekulativ."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "EZB: Der Einlagenzins steigt wie erwartet von 2,50 auf 2,75 %. Neu ist die deutlich höhere Inflationsprognose für 2027: 3,1 statt 2,5 %. Lagarde legt sich auf keinen Zinspfad fest und nennt den Energieschock hartnäckiger als gedacht. Renditen und Euro steigen, Bankaktien in Italien legen zu.",
+            "markets": "Bundesanleihen, Euro, Banken, Immobilien"
+          },
+          {
+            "scope": "global",
+            "text": "Nahost: Irans Revolutionsgarden melden Explosionen auf vier Tankern an der Straße von Hormus, dazu kommen Angriffe nahe Basra und saudische Luftschläge im Jemen. Öl steigt um gut 3 %, europäisches Gas um rund 4 %. Das schürt neue Inflationssorgen.",
+            "markets": "Öl, Gas, Energiewerte, Airlines, Anleihen"
+          },
+          {
+            "scope": "global",
+            "text": "USA: Nur 181.000 Erstanträge auf Arbeitslosenhilfe (erwartet 195.000), laut Yahoo Finance der niedrigste Wert seit über 57 Jahren. Schwach sind dagegen der Philadelphia-Fed-Index (2,3 statt 12) und die Baubeginne (1,19 statt 1,26 Mio.). Für Januar preist der Markt eine Fed-Erhöhung zu rund 80 % ein. Fed-Vertreterin Hammack hält 2027 einige weitere Schritte für nötig.",
+            "markets": "US-Anleihen, Dollar, Hausbauer, Wachstumswerte"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Großbritannien: Die Bank of England lässt den Leitzins überraschend bei 4,00 %, mit 5 zu 4 Stimmen. Erwartet war mehrheitlich eine Erhöhung auf 4,25 %. Das Pfund gab nach, kurz laufende Anleihen stiegen. Eine Erhöhung im Februar bleibt möglich.",
+            "markets": "Pfund, britische Staatsanleihen, FTSE 100"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Deutschland: Der Bund will sich 2027 rund 596 Mrd. € am Kapitalmarkt leihen, ein Rekord nach 525 Mrd. € in diesem Jahr. Davon ersetzen rund 361 Mrd. € auslaufende Schulden. Mehr Angebot drückt tendenziell die Anleihekurse und erhöht die Renditen.",
+            "markets": "Lange Bundesanleihen, Euroraum-Staatsanleihen"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX, MDAX und SMI: Schlussstände. Bei den übrigen Indizes lagen nur die prozentualen Veränderungen zum Schluss vor; frühere Punktestände stehen in den Notizen.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.176",
+                "c": "+1,4 %",
+                "note": "Schluss; Vortag 24.823"
+              },
+              {
+                "n": "MDAX",
+                "v": "29.932",
+                "c": "+0,5 %",
+                "note": "Schluss"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "n. v.",
+                "c": "+1,7 %",
+                "note": "Schluss"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "+0,8 %",
+                "note": "Schluss; 16:25 Uhr: 8.065,76"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "+0,8 %",
+                "note": "kurz vor Schluss, eine andere Quelle nennt +0,95 %"
+              },
+              {
+                "n": "SMI",
+                "v": "14.668",
+                "c": "+0,2 %",
+                "note": "Schluss"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "+2,0 %",
+                "note": "Schluss; 15:40 Uhr: 49.030"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "+1,0 %",
+                "note": "Schluss; Nachmittag: rund 18.850"
+              }
+            ],
+            "news": [
+              "Technologie trägt die Erholung, Europas Börsen beenden eine Serie von fünf Verlusttagen. Mailand liegt dank Chip- und Energiewerten vorn.",
+              "Defensive Werte werden verkauft, das bremst vor allem den Schweizer Markt."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Nikkei, KOSPI, Shanghai und CSI 300: Schlussstände. Hang Seng: letzter Stand nach einem Marktbericht vom Mittag (MEZ). Taiex: Punktestand zum Schluss n. v.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "59.765,96",
+                "c": "+3,0 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.616,04",
+                "c": "−0,2 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "3.992,54",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "21.872,67",
+                "c": "−0,4 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.153,09",
+                "c": "+2,3 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "+3,8 %"
+              }
+            ],
+            "news": [
+              "Tokio, Seoul und Taipeh folgen der Chip-Rally an der Wall Street. Dazu will Samsung die US-Chipinvestitionen auf rund 133 Mrd. $ erhöhen.",
+              "China und Hongkong machen nicht mit: Der Hang Seng fällt den dritten Tag in Folge auf den tiefsten Stand seit über 18 Monaten."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Ein Stand von 18 Uhr war nicht verfügbar. Zwischenstände aus einem Bericht von ca. 16:27 MEZ, Kurse bis zu 20 Minuten verzögert. Um 17:28 MEZ meldete Ansa den Dow bei +1,5 % und die Nasdaq bei +3,1 %. Vortag = Schluss vom Mittwoch, 16.12.; für den Nasdaq 100 gab es keinen belastbaren Stand, daher der breitere Nasdaq Composite.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 16:27 MEZ)",
+                "v": "7.129",
+                "c": "+2,2 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Nasdaq Composite (ca. 16:27 MEZ)",
+                "v": "24.130",
+                "c": "+2,9 %"
+              },
+              {
+                "n": "Dow Jones (ca. 16:27 MEZ)",
+                "v": "48.539",
+                "c": "+1,3 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "6.974,08",
+                "c": "+1,17 %"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "23.448,50",
+                "c": "+1,48 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "47.916,42",
+                "c": "+0,43 %"
+              }
+            ],
+            "news": [
+              "Die Erholung ist breiter als am Mittwoch: Auch der Nebenwerte-Index Russell 2000 steigt um 1,6 %. Der VIX, das Maß für erwartete Schwankungen, fällt auf rund 21 Punkte.",
+              "Handelsminister Lutnick steht im Senat wegen des Vorwurfs unter Druck, sein Haus habe Chip-Schmuggel nach China nicht verhindert. Ergebnisse der Anhörung lagen noch nicht vor."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "3,04 %",
+              "c": "+7 bp",
+              "note": "Nachmittag"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,18 %",
+              "c": "+7 bp",
+              "note": "ca. 17:28 Uhr"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,76 %",
+              "c": "ca. +4 bp",
+              "note": "Nachmittag; Veränderung selbst berechnet (Vortag 4,72 %)"
+            },
+            {
+              "n": "US 10J",
+              "v": "4,97 %",
+              "c": "+8 bp",
+              "note": "ca. 16:30 MEZ"
+            },
+            {
+              "n": "US 30J",
+              "v": "über 5,30 %",
+              "c": "n. v.",
+              "note": "genauer Stand nicht verfügbar; Vortag je nach Quelle 5,29–5,31 %"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "101 bp",
+              "c": "ca. −1 bp",
+              "note": "ca. 17:28 Uhr; BTP-Rendite 4,19 %"
+            },
+            {
+              "n": "OAT 10J",
+              "v": "4,52 %",
+              "c": "+6 bp",
+              "note": "ca. 17:28 Uhr"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,69 %",
+              "c": "+12 bp"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "ca. 5,00 %",
+              "c": "n. v.",
+              "note": "mittags, kurz nach dem Zinsentscheid 2 bp tiefer als direkt davor"
+            }
+          ],
+          "comment": [
+            "EZB: Nach der Erhöhung rechnet der Markt laut Reuters bis Juni 2027 mit weiteren rund 23 bp, also knapp einem Schritt. Ökonomen sind gespalten: Commerzbank und HSBC erwarten ihn im März, Capital Economics und Oddo BHF sehen den Gipfel erreicht.",
+            "Bund-Kurve: Zwei- und zehnjährige Renditen steigen gleich stark, der Abstand bleibt bei rund 14 bp. Höhere Inflationsprognose, teureres Öl und der Rekord-Emissionsplan wirken in dieselbe Richtung.",
+            "USA: Die zehnjährige Rendite nähert sich 5 %. Der Abstand zur Bundesanleihe war mit 183 bp zeitweise so groß wie seit 18 Monaten nicht.",
+            "Japan: Renditen springen vor der Notenbanksitzung, auch weil Tokio neue Anleihen über rund 40 Bio. Yen erwägt. Die Auktion 20-jähriger Papiere lief gut: Gebote deckten das Angebot 3,7-fach."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "88,95 $",
+            "c": "+3,2 %",
+            "note": "ca. 17:00 Uhr"
+          },
+          {
+            "n": "WTI",
+            "v": "81,23 $",
+            "c": "+3,7 %",
+            "note": "15:40 Uhr"
+          },
+          {
+            "n": "Gold",
+            "v": "3.676 $",
+            "c": "+0,5 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Silber",
+            "v": "43,03 $",
+            "c": "+1,6 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Kupfer",
+            "v": "5,40 $/lb",
+            "c": "+3,4 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Erdgas (USA)",
+            "v": "3,63 $",
+            "c": "−7,0 %",
+            "note": "ohne Uhrzeit"
+          },
+          {
+            "n": "Erdgas (Europa, TTF)",
+            "v": "69 €/MWh",
+            "c": "+4 %",
+            "note": "ca. 17:00 Uhr"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0712",
+            "c": "+0,4 %",
+            "note": "Nachmittag"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "161,55",
+            "c": "−0,4 %",
+            "note": "ca. 16:50 MEZ"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "Referenzkurs der Notenbank: 6,7087"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "45.680 $",
+            "c": "+4,0 %",
+            "note": "ca. 13:45 MEZ"
+          }
+        ],
+        "cfNews": [
+          "Öl steht deutlich über dem Viermonatstief von 83,20 $ vom Dienstag. Dämpfend wirkt, dass die Internationale Energieagentur für 2027 weiter einen Überschuss von 2,5 Mio. Barrel am Tag erwartet.",
+          "Der Dollar gibt nach der Mittwochs-Rally etwas ab. Der Yen legt vor der Bank of Japan am stärksten zu, Gold erholt sich leicht."
+        ],
+        "tomorrow": [
+          "Heute Abend: Zahlen von Micron (ca. 22:00 MEZ) und Nike (ca. 22:15 MEZ). Sie geben die Richtung für den Freitag vor, vor allem bei Chipwerten.",
+          "00:30 MEZ: Japan – Verbraucherpreise November (Kernrate, Prognose +2,6 % nach +2,2 %).",
+          "Morgens, ohne feste Uhrzeit: Bank of Japan – Zinsentscheid (Prognose 1,50 %, das wäre ein Plus von 0,25 Punkten).",
+          "08:00 MEZ: Deutschland – Erzeugerpreise November (Prognose −0,5 % zum Vormonat, +7,9 % zum Vorjahr) und Konsumklima (Prognose −29,8 nach −30,2). Großbritannien – Einzelhandelsumsatz (Prognose +0,1 %).",
+          "10:00 MEZ: Bundesbank – neue Konjunkturprognose für Deutschland.",
+          "11:30 MEZ: Russland – Zinsentscheid.",
+          "14:30 MEZ: USA – Leistungsbilanz 3. Quartal (Prognose −325,5 Mrd. $).",
+          "16:00 MEZ: USA – Verbrauchervertrauen der Uni Michigan, endgültig (Prognose 55,7; November 51,5), und Frühindikatoren (Prognose −0,1 %).",
+          "Großer Verfallstag: Optionen und Futures auf Indizes und Aktien laufen aus. Kurse können zeitweise ohne Nachrichten stark schwanken."
+        ],
+        "sources": [
+          {
+            "t": "ad-hoc-news / dpa-AFX: Aktien Frankfurt Schluss",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/aktien-frankfurt-schluss-dax-weiter-auf-erholungskurs-nach-ezb-zinserhoehung/70683279"
+          },
+          {
+            "t": "nachrichten-heute / dts: Dax, Öl, Gas, Euro",
+            "u": "https://www.nachrichten-heute.net/1810985-dax-legt-deutlich-zu-anleger-setzen-wieder-verstaerkt-auf-ki.html"
+          },
+          {
+            "t": "finanzen.at / dpa-AFX: Dax am Nachmittag, Deutsche Börse",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-frankfurt-dax-weiter-auf-erholungskurs-nach-ezb-zinserhoehung-1036845740"
+          },
+          {
+            "t": "finanzen.at / Dow Jones: Aktien Schweiz",
+            "u": "https://www.finanzen.at/nachrichten/aktien/aktien-schweiz-gut-behauptet-nestle-bremst-smi-aus-1036846213"
+          },
+          {
+            "t": "Borse.it: Europa Schluss",
+            "u": "https://www.borse.it/articolo/ultime-notizie/chiusura-positiva-per-le-borse-ue-milano-corre-con-i-chip-mentre-la-bce-alza-i-tassi"
+          },
+          {
+            "t": "Ansa: Europa im Finale, Renditen, Spread",
+            "u": "https://www.ansa.it/sito/notizie/topnews/2026/12/17/borsa-europa-positiva-nel-finale-insieme-a-wall-street-milano-2_570f2ebf-2b66-4e24-985f-8bd9cf7b5ecb.html"
+          },
+          {
+            "t": "Ansa: Mailand am Nachmittag, WTI",
+            "u": "https://www.ansa.it/sito/notizie/economia/2026/12/17/borsa-milano-corre-16-con-technoprobe-ed-stm-pesa-cucinelli_191b0dff-5f64-4126-aa05-910e07cd0470.html"
+          },
+          {
+            "t": "Idéal Investisseur: CAC 40",
+            "u": "https://www.ideal-investisseur.fr/bourse-cryptos/cac-40-une-seance-sans-saveur-malgre-la-vague-ia-34283.html"
+          },
+          {
+            "t": "Bolsamanía: Ibex 35",
+            "u": "https://www.bolsamania.com/noticias/cronica-ibex/17-diciembre-2026-subida-bce-sorpresa-boe--24474483.html"
+          },
+          {
+            "t": "Investing.com: FTSE 100, Gilts",
+            "u": "https://uk.investing.com/news/stock-market-news/londons-ftse-100-attempts-rebound-from-3week-lows-ahead-of-boe--verdict-5041269"
+          },
+          {
+            "t": "TokenPost: Nikkei und KOSPI Schluss",
+            "u": "https://www.tokenpost.com/news/investing/77127"
+          },
+          {
+            "t": "FX678: Shanghai und CSI 300 Schluss",
+            "u": "https://news.fx678.com/202612171501032361.shtml"
+          },
+          {
+            "t": "Eurasia Business News: Asien",
+            "u": "https://eurasiabusinessnews.com/2026/12/17/european-and-asian-stock-markets-today-december-17-2026-tech-rally-lifts-europe-and-asia-ahead-of-ecb/"
+          },
+          {
+            "t": "AP / ClickOrlando: Asien",
+            "u": "https://www.clickorlando.com/business/2026/12/17/asian-shares-advance-led-by-tech-stocks-after-wall-street-rallies-to-its-best-day-in-weeks/"
+          },
+          {
+            "t": "Investrade: Mid-Morning Look 17.12.",
+            "u": "https://investrade.com/mid-morning-look-december-17-2026/"
+          },
+          {
+            "t": "Reuters / Kitco: S&P 500, Nasdaq, Lutnick, Bessent",
+            "u": "https://www.kitco.com/news/off-the-wire/2026-12-17/sp-500-nasdaq-jump-2-chips-extend-rally-lutnick-testimony-focus"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 17.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+          },
+          {
+            "t": "Invezz: Nvidia, Fed-Erwartungen",
+            "u": "https://invezz.com/news/2026/12/17/dow-jones-rises-as-chip-stocks-rally-nvidia-gains-7/"
+          },
+          {
+            "t": "Everhint: Moderna, UBS",
+            "u": "https://www.everhint.com/stock-market-news-december-17-2026-morning-update-last-9-hours-pacific-time/"
+          },
+          {
+            "t": "note.com / Miyano: US-Schluss 16.12.",
+            "u": "https://note.com/hirokimiyano/n/n10584332feea?hl=en"
+          },
+          {
+            "t": "SEC: Wolfspeed 8-K zum Micron-Deal",
+            "u": "https://www.sec.gov/Archives/edgar/data/895419/000119312526500457/d77365d8k.htm"
+          },
+          {
+            "t": "Business Wire / Yahoo: Micron und Wolfspeed",
+            "u": "https://finance.yahoo.com/technology/articles/micron-wolfspeed-announce-600-million-140500166.html"
+          },
+          {
+            "t": "Benzinga: Wolfspeed, Micron-Erwartungen",
+            "u": "https://www.benzinga.com/trading-ideas/movers/26/12/64255144/wolfspeed-stock-surges-on-600-million-micron-ai-deal"
+          },
+          {
+            "t": "Aries: Wolfspeed Kurs",
+            "u": "https://www.aries.com/us/en/stocks/WOLF"
+          },
+          {
+            "t": "CompaniesMarketCap: Wolfspeed Marktwert",
+            "u": "https://companiesmarketcap.com/wolfspeed/marketcap/"
+          },
+          {
+            "t": "6ix: Wolfspeed Aktienzahl, Umsatz, Marge",
+            "u": "https://6ix.com/stock/nyse-wolf/wolfspeed-inc"
+          },
+          {
+            "t": "aktiencheck: Live-Ticker EZB",
+            "u": "https://aktiencheck.de/artikel/live-ticker-ezb-zinsentscheid-17-dezember-2026"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen nach der EZB",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-nach-ezb-zinserhoehung-zweijaehrige-304-zehnjaehrige-flache-kurve"
+          },
+          {
+            "t": "InvestingCube: Bank of England",
+            "u": "https://www.investingcube.com/deep-analysis/boe-interest-rate-decision-surprise-hold-at-4-sends-pound-lower/"
+          },
+          {
+            "t": "finanzen.at / dpa-AFX: Emissionsplan Bund 2027",
+            "u": "https://www.finanzen.at/nachrichten/anleihen/roundup-bund-will-2027-rekordsumme-bei-investoren-einsammeln-1036845485"
+          },
+          {
+            "t": "Investing.com: US- und Euro-Renditen",
+            "u": "https://in.investing.com/news/forex-news/euro-yields-hold-steady-ahead-of-expected-ecb-boe-rate-hikes-5762446"
+          },
+          {
+            "t": "FXStreet: Yen, JGB, Bank of Japan",
+            "u": "https://www.fxstreet.com/news/japanese-yen-outperforms-major-peers-as-bond-yields-surge-boj-decision-looms-202612171547"
+          },
+          {
+            "t": "Newsquawk / StockNow: European Market Wrap",
+            "u": "https://stocknow.ai/en/breaking-news/ep0qyfn8abpiqxntfrwlszkk/newsquawk-european-market-wrap-17th-december-2026"
+          },
+          {
+            "t": "investingLive: European session wrap, Bitcoin",
+            "u": "https://investinglive.com/news/investinglive-european-session-wrap-boe-surprises-with-a-hold-stocks-surge-as-dollar-retreats"
+          },
+          {
+            "t": "Trading Economics: Rohstoffe",
+            "u": "https://tradingeconomics.com/commodity/brent-crude-oil"
+          },
+          {
+            "t": "HDFC Sky: Öl, IEA",
+            "u": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-17-2026-brent-crude-jumps-1-7percent-to-87-7-on-supply-fears"
+          },
+          {
+            "t": "finanzen.net / dpa-AFX: Termine 18.12.",
+            "u": "https://www.finanzen.net/nachricht/aktien/tagesvorschau-termine-am-18-dezember-2026-16123356"
+          },
+          {
+            "t": "finanznachrichten / Dow Jones: Tagesvorschau 18.12.",
+            "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70414603-tagesvorschau-freitag-18-dezember-vorlaeufige-fassung-015.htm"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-16",
       "marketUpdate": {
