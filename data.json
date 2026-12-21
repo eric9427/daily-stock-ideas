@@ -1,6 +1,474 @@
 {
-  "updated": "2026-12-18T17:56:05+01:00",
+  "updated": "2026-12-21T18:20:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-21",
+      "marketUpdate": {
+        "summary": "Freundlicher Start in die kurze Weihnachtswoche: Der DAX steigt um rund 1,3 % auf etwa 25.785 Punkte, angeführt von MTU (Interesse an Melrose) und Rüstungswerten; in Asien treibt Japans neue Sicherheitsstrategie die Rüstungsaktien. Die Wall Street legt leicht zu (S&P 500 +0,5 %), obwohl die zehnjährige US-Rendite wieder über 5 % steigt – Trump fordert drei Prozentpunkte Zinssenkung, der Markt erwartet dagegen eine weitere Erhöhung im Januar.",
+        "highlights": [
+          "Fed gegen Weißes Haus: Präsident Trump fordert eine Zinssenkung um drei Prozentpunkte und verspricht dafür 20 Bio. $ „Gewinne“ in zehn Jahren (ohne Rechenweg). Der Markt sieht es umgekehrt: Laut CME FedWatch liegt die Wahrscheinlichkeit einer weiteren Erhöhung nach der Januar-Sitzung bei 82,7 %. Die zehnjährige US-Rendite steigt auf 5,03 %, erstmals seit zwei Wochen über 5 %. Dazu Börsenpremiere im Nasdaq 100: Anthropic (ANT) ist seit heute nach den „Fast Entry“-Regeln im Index und fiel vorbörslich um 2,9 %. Der US-Senat hat am Sonntag schärfere Exportkontrollen für KI-Chips beschlossen, das Repräsentantenhaus soll schnell folgen; Nvidia steigt trotzdem um gut 1 % (Freitag-Schluss 141,22 $).",
+          "Japan rüstet auf, die Börse feiert: Die Regierung Takaichi hat am 18.12. eine neue Sicherheitsstrategie beschlossen, mit über 66,3 Bio. Yen (ca. 410 Mrd. $) Verteidigungsausgaben in fünf Jahren und rund 3 % der Wirtschaftsleistung bis 2031. Mitsubishi Heavy Industries steigt um 8,3 %, Kawasaki Heavy um 6,9 %, SoftBank Group um 8,8 %. Der Nikkei gewinnt rund 1,3 % auf etwa 61.300 Punkte, Taiwan sogar fast 3 %. Die Zinserhöhung der Bank of Japan auf 1,50 % gilt ab heute; der Yen bleibt schwach (rund 161,9 je Dollar).",
+          "Übernahmefieber in Europa: MTU Aero Engines ist mit gut +5 % (zeitweise +7,4 %) größter DAX-Gewinner, weil MTU Interesse an einer Übernahme des britischen Industriekonzerns Melrose (Mutter von GKN Aerospace) zeigt. In London legen Altria und Japan Tobacco laut Investing.com einen vierten gemeinsamen Vorschlag für Imperial Brands vor: bis zu 29,87 Mrd. £ bzw. 39,77 £ je Aktie inklusive Dividenden; den dritten Vorschlag (38 £) hatte Imperial am 17.12. abgelehnt, Frist für ein festes Angebot ist der 24.12., 18 Uhr MEZ. Verlierer: Vinci (−2,9 %, Gewinnprognose wegen höherer Steuern in Frankreich gesenkt), Anglo American (knapp −2 %, Chiles Umweltgericht stoppt die Kupfermine Los Bronces für zehn Tage).",
+          "Frühradar (Rückblick auf die Vorwoche): Wolfspeed (Auslöser 17.12., Micron-Paket über 600 Mio. $) stieg weiter auf rund 30,40 $ (18.12.), also gut +30 % seit dem Einstiegspreis von Micron (23,25 $) und laut Motley Fool rund +61 % in der Woche. Marktwert rund 1,6 Mrd. $ (eigene Rechnung, 53,6 Mio. Aktien vor dem Deal). Ob der Deal am 18.12. abgeschlossen und die Anleihe über rund 724 Mio. $ heute abgelöst wurde, war bis Redaktionsschluss nicht bestätigt; der Deal schafft rund 16 % neue Aktien, Micron kann die Mietvorauszahlung mit 60 Tagen Frist ohne Rückzahlung kündigen. Singulus (SpaceX-Auftrag vom 10.11.) notierte zuletzt bei rund 43,60 € (Datum n. v.), nach 47,10 € am 9.12. und über 52 € Anfang Dezember: Die Rally hat sich abgekühlt. Für net digital und Secunet lagen keine neuen Kurse vor. Kein neuer Frühradar-Wert heute. Alle vier bleiben wegen Marktwert unter 2 Mrd. $ bzw. Verlusten keine Picks. Hochspekulativ."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "US-Geldpolitik: Trumps Forderung nach drei Prozentpunkten Zinssenkung prallt auf eine Fed, die am 9.12. auf 4,00–4,25 % erhöht hat und laut Terminmarkt im Januar wohl nachlegt. Je lauter der politische Druck, desto mehr Sorge um die Unabhängigkeit der Notenbank – das treibt eher die langen Renditen (10J 5,03 %, 30J 5,40 %) als die Aktienkurse.",
+            "markets": "US-Anleihen, Dollar, Gold, wachstumsstarke Tech-Aktien"
+          },
+          {
+            "scope": "global",
+            "text": "Chip-Exportkontrollen: Der US-Senat hat ein Gesetzespaket verabschiedet, das KI-Chip-Exporte schärfer kontrolliert und Chips nachverfolgt; das Repräsentantenhaus soll zügig abstimmen. Für Nvidia & Co. heißt das: weniger China-Geschäft möglich, aber auch mehr Klarheit. Die Chip-Erholung der Vorwoche läuft vorerst weiter.",
+            "markets": "Halbleiter, Nasdaq, Taiwan, Korea, ASML"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Japan: Neue Sicherheitsstrategie (über 66,3 Bio. Yen in fünf Jahren, 75 % der Waffen aus heimischer Produktion) gibt Rüstungs- und Industriewerten Schub. Die höhere Leitzinsstufe von 1,50 % gilt ab heute, der Yen bleibt mit rund 161,9 je Dollar schwach.",
+            "markets": "Japanische Rüstungs- und Industriewerte, Yen, Nikkei"
+          },
+          {
+            "scope": "global",
+            "text": "Nahost und Öl: Nach den Tankerangriffen am Golf und Huthi-Angriffen auf einen saudischen Hafen bleibt ein Risikoaufschlag im Ölpreis. Die Quellen widersprechen sich heute beim Brent (87 bis 90 $); die Richtung ist ungefähr seitwärts nach dem Wochenplus von über 6 %.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Europa: Bundesanleihen verlieren, die zehnjährige Rendite steigt auf 3,21 %; in der ganzen Eurozone steigen die Renditen. Die Helaba warnt, dass die dünne Liquidität vor den Feiertagen die Schwankungen erhöhen kann. Bei VW drohen ab Januar Warnstreiks (Friedenspflicht endet am 31.12.).",
+            "markets": "Bundesanleihen, Autowerte, Banken"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Indexumstellungen: Neu im Nasdaq 100 sind Anthropic, General Motors, Hilton, Kimberly-Clark und Medline; Befesa steigt in den MDAX auf, SUSS MicroTec fällt in den SDAX. Indexfonds müssen umschichten, was einzelne Kurse kurzfristig bewegt. China lässt die Leitzinsen (LPR) den 19. Monat in Folge unverändert.",
+            "markets": "Einzelwerte, Indexfonds, China"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX: Indikation zum Xetra-Schluss (aktiencheck, 17:35 Uhr). MDAX, EuroStoxx 50 und SMI: Stände aus dem Handelsverlauf (wallstreet-online, Uhrzeit n. v.). Für CAC 40, FTSE 100, FTSE MIB und IBEX 35 lag kein Stand vom Nachmittag vor.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "ca. 25.785",
+                "c": "+1,3 %",
+                "note": "Tageshoch 25.809; Freitag 25.464,88; seit Jahresbeginn ca. +5 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.593,54",
+                "c": "+1,33 %",
+                "note": "Handelsverlauf"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.171,64",
+                "c": "+0,9 %",
+                "note": "Handelsverlauf"
+              },
+              {
+                "n": "CAC 40",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "morgens +0,31 %; Vinci belastet"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "morgens −0,11 %; Freitag 10.684,84"
+              },
+              {
+                "n": "SMI",
+                "v": "14.827,38",
+                "c": "+0,27 %",
+                "note": "Handelsverlauf"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Rückenwind von der Wall Street (beste Drei-Tage-Serie seit April 2025) und aus Asien: Luftfahrt, Rüstung und Autos vorn. MTU gut +5 %, Airbus +2,7 %, Mercedes +2,4 %; im MDAX Salzgitter +9 %, Kion +6,9 %, Renk +4,8 %.",
+              "Schwächer: Immobilien (Vonovia −1,5 %, Aroundtown −2,9 %), Beiersdorf, Puma (−2,4 %), ASML (ca. −2 %). Rheinmetall (−1,4 % auf rund 792 €) bleibt mit rund −49 % der schwächste DAX-Wert 2026; bester ist Bayer mit rund +46 %."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Stände aus dem späten Handelsverlauf (Kotak Neo, ca. 14:20 Uhr Tokio), keine bestätigten Schlussstände; die Quellen weichen teils voneinander ab (KOSPI +1,1 bis +2,7 %).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "ca. 61.276",
+                "c": "+1,3 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "ca. 3.632",
+                "c": "+0,4 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "ca. 22.201",
+                "c": "+0,9 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "ca. 5.240",
+                "c": "+1,8 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "ca. 39.559",
+                "c": "+2,9 %",
+                "note": "Gespräche über Verdopplung des Stabilisierungsfonds auf 1 Bio. NT$"
+              },
+              {
+                "n": "ASX 200",
+                "v": "8.866,40",
+                "c": "+0,9 %"
+              },
+              {
+                "n": "Sensex",
+                "v": "ca. 83.245",
+                "c": "−0,5 %",
+                "note": "vormittags"
+              }
+            ],
+            "news": [
+              "Die Erholung der US-Techwerte zieht fast ganz Asien mit. In Tokio führen Rüstung und Tech (SoftBank +8,8 %, Mitsubishi Heavy +8,3 %) nach der neuen Sicherheitsstrategie.",
+              "China bleibt zurück: Die Leitzinsen (1 Jahr 3,0 %, 5 Jahre 3,5 %) bleiben unverändert, Shanghai tritt fast auf der Stelle. Indien verliert leicht."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Ein Stand von 18 Uhr war nicht verfügbar. Zwischenstände aus der Yahoo-Kursleiste, ca. 16:30 MEZ. Nasdaq 100: kein Indexstand gefunden (vorbörslich ca. +0,4 %), daher Nasdaq Composite. Vortag = Schluss Freitag, 18.12.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 16:30 MEZ)",
+                "v": "7.338,28",
+                "c": "+0,51 %"
+              },
+              {
+                "n": "Nasdaq Composite (ca. 16:30 MEZ)",
+                "v": "24.964,82",
+                "c": "+0,31 %"
+              },
+              {
+                "n": "Dow Jones (ca. 16:30 MEZ)",
+                "v": "49.727,97",
+                "c": "+0,31 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.301,33",
+                "c": "+1,46 %",
+                "note": "Woche +3,3 %"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "24.888,18",
+                "c": "+1,92 %",
+                "note": "Woche +5,5 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "49.574,63",
+                "c": "+1,23 %"
+              }
+            ],
+            "news": [
+              "Die Gewinne bröckeln im Verlauf etwas ab (S&P 500 am frühen Handel noch ca. +0,8 %), weil die steigenden Renditen bremsen. Russell 2000 unverändert, VIX bei 17,4.",
+              "Nvidia gut +1 % trotz schärferer Exportgesetze; Oracle fester; Broadcom soll laut Berichten die Finanzierung von OpenAIs eigenen Chips absichern. SpaceX verschiebt den Starship-Testflug 16 wegen eines Lecks am Boden und will es morgen erneut versuchen."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,21 %",
+              "c": "+3 bp",
+              "note": "16:17 Uhr (dpa-AFX); Bund-Future −0,24 % auf 123,69"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,81 %",
+              "c": "n. v.",
+              "note": "Benzinga, Uhrzeit n. v."
+            },
+            {
+              "n": "US 10J",
+              "v": "5,03 %",
+              "c": "+5 bp",
+              "note": "ca. 16:30 MEZ; erstmals seit zwei Wochen über 5 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,40 %",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Renditen in allen Euroländern gestiegen"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            }
+          ],
+          "comment": [
+            "Anleihen sind heute das Gegengewicht zur Aktienrally: Die Renditen steigen beiderseits des Atlantiks. Bund 10J von 3,18 % am Morgen auf 3,21 %, so hoch wie zuletzt nach der EZB-Erhöhung.",
+            "USA: Die Kurve von 2 auf 10 Jahre ist mit gut 20 bp weiter flach. Der Markt preist eine Fed-Erhöhung im Januar zu rund 83 % ein; Trumps Ruf nach Zinssenkungen ändert daran nichts, schürt aber Sorgen um die Unabhängigkeit der Fed und drückt auf lange Laufzeiten.",
+            "Diese Woche entscheidend: Am Mittwoch kommen PCE-Inflation (die Lieblingsgröße der Fed) und das finale US-Wachstum für das dritte Quartal. Laut Yahoo könnten sie die Erwartung von mindestens zwei weiteren Erhöhungen 2027 festigen.",
+            "Vor den Feiertagen ist der Handel dünn (Helaba): Kleine Aufträge können größere Renditesprünge auslösen."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 87,3–90,5 $",
+            "c": "n. v.",
+            "note": "Quellen widersprüchlich: Benzinga (früher US-Handel) 87,27 $ −0,6 %, wallstreet-online 90,46 $ ±0 %"
+          },
+          {
+            "n": "WTI",
+            "v": "81,78 $",
+            "c": "+1,35 %",
+            "note": "Yahoo, ca. 16:30 MEZ; Benzinga früher 80,30 $ −0,5 %"
+          },
+          {
+            "n": "Gold",
+            "v": "3.636,90 $",
+            "c": "−1,1 %",
+            "note": "Yahoo, ca. 16:30 MEZ"
+          },
+          {
+            "n": "Silber",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "Stopp der Mine Los Bronces (Anglo American) für zehn Tage"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0709",
+            "c": "+0,3 %",
+            "note": "wallstreet-online, Uhrzeit n. v."
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 161,9",
+            "c": "n. v."
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,31",
+            "c": "±0,0 %"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "44.925 $",
+            "c": "−3,1 %",
+            "note": "Yahoo, ca. 16:30 MEZ; unter 45.000 $"
+          }
+        ],
+        "cfNews": [
+          "Gold verliert über 1 % trotz Trumps Zinssenkungsrufen, weil die realen Renditen steigen und der Markt weitere Fed-Erhöhungen erwartet. Öl hält das Wochenplus, die Angaben zum Brent widersprechen sich heute.",
+          "Bitcoin fällt um rund 3 % unter 45.000 $, der Euro erholt sich leicht auf rund 1,07 $; der Yen bleibt trotz BoJ-Zinsschritt nahe 162 je Dollar."
+        ],
+        "tomorrow": [
+          "Dienstag, 22.12.: Xetra handelt noch bis Mittwoch, Heiligabend und an den Feiertagen bleibt die Börse zu. US-Börsen schließen am Donnerstag früher und sind am Freitag zu.",
+          "07:00 MEZ: Hornbach – Zahlen zum dritten Quartal (Prognose zuvor angehoben).",
+          "16:00 MEZ: USA – Verbrauchervertrauen des Conference Board für Dezember.",
+          "SpaceX: neuer Startversuch für Starship-Testflug 16 (nach der Absage vom Sonntag).",
+          "Heute nachbörslich: RF Industries (USA, Nebenwert) – Zahlen zum vierten Quartal.",
+          "Vorschau Mittwoch, 23.12., 14:30 MEZ: USA – PCE-Inflation November, BIP Q3 (final), Auftragseingang langlebiger Güter; 16:00 MEZ Neubauverkäufe. Donnerstag, 24.12., 18:00 MEZ: Frist für ein festes Angebot von Altria/Japan Tobacco für Imperial Brands."
+        ],
+        "sources": [
+          {
+            "t": "aktiencheck: DAX Weihnachtsrally (Schlussindikation 17:35)",
+            "u": "https://aktiencheck.de/artikel/dax-prognose-weihnachtsrally-26000"
+          },
+          {
+            "t": "ad-hoc-news: DAX legt am Montag 1,06 % zu",
+            "u": "https://www.ad-hoc-news.de/boerse/news/marktberichte/dax-legt-am-montag-1-06-prozent-auf-25-735-punkte-zu/70692717"
+          },
+          {
+            "t": "wallstreet-online: Börsen-Update Europa 21.12.",
+            "u": "https://www.wallstreet-online.de/nachricht/21870138-boersen-update-boersen-update-europa-21-12-mdax-stark-1-33"
+          },
+          {
+            "t": "wallstreet-online: Indexumstellungen, MTU hebt ab",
+            "u": "https://www.wallstreet-online.de/nachricht/21869379-indexumstellungen-heute-dax-weihnachtsrallye-mtu-aktie-hebt-kraeftig"
+          },
+          {
+            "t": "aktiencheck: Börsentermine 21.12.",
+            "u": "https://aktiencheck.de/artikel/boersentermine-heute-2026-12-21"
+          },
+          {
+            "t": "aktiencheck: DAX-Jahresbilanz 21.12.",
+            "u": "https://aktiencheck.de/artikel/beste-dax-aktien-2026-rangliste-gewinner-verlierer-jahresbilanz-21-12-2026"
+          },
+          {
+            "t": "onvista/dpa-AFX: Deutsche Anleihen Kursverluste",
+            "u": "https://www.onvista.de/news/2026/12-21-deutsche-anleihen-kursverluste-0-10-26595609"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 21.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-nasdaq-monday-december-21-130322343.html"
+          },
+          {
+            "t": "Zacks/Yahoo: Stock Market News for Dec 21",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-21-083200828.html"
+          },
+          {
+            "t": "Benzinga: Trump fordert 3 Punkte Zinssenkung",
+            "u": "https://www.benzinga.com/markets/equities/26/12/64329494/stock-market-today-dow-jones-sp-500-futures-rise-after-trump-calls-for-3-point-fed-rate-cut-nvda-ant-spcx-in-focus"
+          },
+          {
+            "t": "Investing.com/Yahoo: FTSE 100 today",
+            "u": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-dip-084610063.html"
+          },
+          {
+            "t": "Share Talk: London shares set to slip",
+            "u": "https://www.share-talk.com/london-shares-set-to-slip-as-us-chip-curbs-weigh-on-sentiment/"
+          },
+          {
+            "t": "Kotak Neo: World Stock Market Today",
+            "u": "https://www.kotakneo.com/news/global-markets/world-stock-market-today-nikkei-225-kospi-and-hang-seng-rise-after-wall-street-rally-sensex-nifty-fall/"
+          },
+          {
+            "t": "TalkMarkets: Market Pulse 21.12.",
+            "u": "https://talkmarkets.com/article/market-pulse-monday-dec-21"
+          },
+          {
+            "t": "AP/WPXI: Japan adopts security strategy",
+            "u": "https://www.wpxi.com/news/business/japan-adopts/TFS72D6FDA4CHO42SBZFSZVYFA/"
+          },
+          {
+            "t": "Alliance News: Imperial-Angebot 38 £",
+            "u": "https://www.vermoegenszentrum.ch/en/stock-exchange-and-markets/news/altria-japan-tobacco-raise-imperial-brands-offer-gbp38-share"
+          },
+          {
+            "t": "SEC: Wolfspeed 8-K (Micron-Vereinbarung)",
+            "u": "https://www.sec.gov/Archives/edgar/data/0000895419/000119312526500457/d77365d8k.htm"
+          },
+          {
+            "t": "Motley Fool: Why Wolfspeed stock soared this week",
+            "u": "https://www.fool.com/coverage/market-movers/2026/12/18/why-wolfspeed-stock-soared-this-week-and-why-i-d-wait/"
+          },
+          {
+            "t": "goldesel: Singulus SpaceX-Fantasie",
+            "u": "https://goldesel.de/aktien/news/singulus-technologies-aktie-spacex-fantasie-treibt-kurs-auf-47-euro"
+          }
+        ]
+      },
+      "weeklyPicks": true,
+      "ideas": [],
+      "noIdeasNote": "Diese Woche schafft kein Pick die Hürde, zum sechsten Mal in Folge. Gesammelt wurden 14 Kandidaten aus der Vorwoche (14.–18.12.) und heute: Insiderkäufe (Flagstar Bank, Robinhood, Symbotic, Navios Maritime Partners, Comstock Resources, Atlassian), Übernahme-Situationen (Imperial Brands, MTU Aero Engines), Japans Rüstungswerte nach der neuen Sicherheitsstrategie (Mitsubishi Heavy), Rheinmetall nach dem Kursrutsch, Gold sowie die Frühradar-Werte Wolfspeed und Singulus und Reddit (schon in der Watchlist). Die meisten scheitern früh: Marktwert unter 2 Mrd. $ (Wolfspeed, Singulus), offene binäre Ereignisse (Imperial: Übernahmefrist 24.12.; MTU: mögliche Melrose-Übernahme mit offenem Preis und offener Finanzierung), Insiderkäufe ohne echtes Signal (Atlassian: fester Verkaufsplan; Flagstar: Käufe eines Großaktionärs, Schulden- und Gewinnzahlen nicht aus Primärquelle geprüft) und bei Robinhood, Symbotic, Navios und Comstock zentrale Zahlen (Free Cashflow, Schulden, Kurssprünge der letzten Tage) nicht aus Primärquelle verifiziert. Das Umfeld mahnt ebenfalls zur Vorsicht: Die US-Rendite steigt wieder über 5 %, die Fed dürfte im Januar erneut erhöhen, und vor den Feiertagen ist der Handel dünn. Lieber keine Idee als eine schwache.",
+      "notPicked": [
+        "MTU Aero Engines (MTX, Triebwerke, Deutschland): Stufe 2, offenes binäres Ereignis. Heute gut +5 % (zeitweise +7,4 %), weil MTU Interesse an Melrose (GKN Aerospace) zeigt. Ob, zu welchem Preis und wie finanziert ein Angebot kommt, ist offen; Übernahmen dieser Größe drücken oft erst einmal den Kurs des Käufers. Nach Klärung neu prüfen.",
+        "Imperial Brands (IMB, Tabak, Großbritannien): Stufe 2, offenes binäres Ereignis. Altria und Japan Tobacco bieten nach drei abgelehnten Vorschlägen nun laut Investing.com bis zu 39,77 £ je Aktie inklusive Dividenden; Frist für ein festes Angebot ist der 24.12. Der Kurs hängt jetzt am Ausgang des Bieterkampfs, nicht am Geschäft – kein Fall für 12 Monate Halten ohne Stopp.",
+        "Mitsubishi Heavy Industries (7011, Rüstung und Maschinenbau, Japan): Stufe 3/4, nicht berechenbar. Die neue Sicherheitsstrategie (über 66,3 Bio. Yen in fünf Jahren) ist ein echter Rückenwind, aber die Aktie stieg heute um 8,3 %. Bewertung, Free Cashflow und Gewinnrevisionen konnten wir nicht aus Primärquelle prüfen; nach dem Sprung ist ein Erwartungswert von +15 % mit 2:1 Chance-Risiko nicht belegbar.",
+        "Rheinmetall (RHM, Rüstung, Deutschland): Stufe 3, Momentum klar unter 10 Punkten. Mit rund −49 % seit Jahresbeginn (ca. 792 €) schwächster DAX-Wert 2026. Der heute diskutierte 738-Mio.-€-Auftrag aus Rumänien ist ein Abruf aus einem Rahmenvertrag vom Mai, also kein neues Geschäft; dazu ein Finanzchef-Wechsel. Wer fallende Messer fängt, braucht einen Auslöser – der fehlt noch.",
+        "Gold (Edelmetall, z. B. über ein ETC): Stufe 3, Trend und Katalysator schwach. Gold fällt heute um 1,1 % auf rund 3.637 $, nach zwei Verlustwochen in Folge. Steigende reale Renditen und erwartete Fed-Erhöhungen sprechen kurzfristig dagegen; Trumps Druck auf die Fed ist ein mögliches Gegenargument, aber noch kein messbarer Auslöser."
+      ],
+      "trackRecord": {
+        "summary": "3 von 8 Picks liegen vor dem S&P 500 (Trefferquote 38 %, Vorwoche 25 %): Reddit, CVS und knapp EMCOR. Durchschnitt seit Aufnahme ca. −6,5 %, relativ zum S&P 500 ca. −2,0 Prozentpunkte (Vorwoche −11,8 % bzw. −5,6 pp). Ehrlich: Die Verbesserung kommt vor allem von der Chip-Rally der Vorwoche (TTMI, NVDA) und dem Sprung bei Reddit; die Bilanz ist weiter negativ. Basis: Schlusskurse Fr. 18.12. (EME: stockanalysis; IT: massive.com; RDDT: Yahoo; NVDA: financialcontent) mit S&P 500 Schluss 7.301,33; TTMI Schluss Do. 17.12. (financialcontent) mit S&P 500 7.196,60. Für CVS, SANM und FUN fand sich kein neuer verlässlicher Kurs, dort gelten die Werte der Vorwoche (14.12. bzw. 11.12.). S&P-Stände der Aufnahmetage wie in den Vorwochen (zurückgerechnet).",
+        "rows": [
+          {
+            "n": "TTMI (TTM Technologies), seit 02.11.",
+            "v": "−12,8 %",
+            "c": "−8,3 pp",
+            "note": "S&P 500 −4,6 %. Schluss 17.12. 74,09 $ (Woche ca. +21 %). Status: beobachten."
+          },
+          {
+            "n": "EME (EMCOR Group), seit 02.11.",
+            "v": "−0,3 %",
+            "c": "+2,9 pp",
+            "note": "S&P 500 −3,2 %. Schluss 18.12. 687,22 $. Status: beobachten."
+          },
+          {
+            "n": "RDDT (Reddit), seit 03.11.",
+            "v": "+15,3 %",
+            "c": "+18,9 pp",
+            "note": "S&P 500 −3,6 %. Schluss 18.12. 107,84 $ (+8,2 % am Freitag). Status: beobachten."
+          },
+          {
+            "n": "IT (Gartner), seit 04.11.",
+            "v": "−14,1 %",
+            "c": "−9,0 pp",
+            "note": "S&P 500 −5,0 %. Schluss 18.12. 174,40 $. Status: beobachten."
+          },
+          {
+            "n": "CVS (CVS Health), seit 05.11.",
+            "v": "−0,1 %",
+            "c": "+3,2 pp",
+            "note": "Kurs vom 14.12. (79,86 $), kein neuer verlässlicher Kurs gefunden. Status: intakt."
+          },
+          {
+            "n": "SANM (Sanmina), seit 10.11.",
+            "v": "−11,2 %",
+            "c": "−5,1 pp",
+            "note": "Kurs vom 11.12. (159,02 $), kein neuer verlässlicher Kurs gefunden. Status: beobachten."
+          },
+          {
+            "n": "NVDA (NVIDIA), seit 11.11.",
+            "v": "−16,3 %",
+            "c": "−12,2 pp",
+            "note": "S&P 500 −4,1 %. Schluss 18.12. 141,22 $. Status: gebrochen."
+          },
+          {
+            "n": "FUN (Six Flags), seit 12.11.",
+            "v": "−12,4 %",
+            "c": "−6,0 pp",
+            "note": "Kurs vom 14.12. (ca. 9,77 $, nicht bestätigt), kein neuer verlässlicher Kurs gefunden. Status: beobachten."
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-18",
       "marketUpdate": {
@@ -11382,52 +11850,52 @@
       "name": "TTM Technologies",
       "added": "2026-11-02",
       "priceAdded": 85.0,
-      "lastPrice": 61.28,
-      "lastDate": "2026-12-11",
+      "lastPrice": 74.09,
+      "lastDate": "2026-12-17",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 135,
       "status": "beobachten",
-      "note": "Schluss 11.12. 61,28 $ (+2,6 %, massive.com), −28 % seit Aufnahme und knapp unter dem Stand vom 4.12. (64,44 $). Keine neue Firmenmeldung in der Woche. Hängt weiter voll am AI-Hardware-Sentiment, das sich heute leicht erholt."
+      "note": "Schluss 17.12. 74,09 $ (financialcontent), ca. +21 % in einer Woche dank der Chip-Rally, aber weiter −13 % seit Aufnahme. Freitagskurs nicht gefunden. Keine neue Firmenmeldung. Hängt voll am AI-Hardware-Sentiment."
     },
     {
       "ticker": "EME",
       "name": "EMCOR Group",
       "added": "2026-11-02",
       "priceAdded": 689.32,
-      "lastPrice": 639.48,
-      "lastDate": "2026-12-11",
+      "lastPrice": 687.22,
+      "lastDate": "2026-12-18",
       "currency": "USD",
       "fvLow": 830,
       "fvHigh": 900,
       "status": "beobachten",
-      "note": "639,48 $ am 11.12. (Robinhood), −7 % seit Aufnahme (Vorwoche −5 %). Keine Firmenmeldung vom 7.–14.12.; Zacks hebt das starke Rechenzentrums-Geschäft hervor (Umsatz mechanische Installationen dort +130 %). Risiko bleibt der KI-Rechenzentrums-Ausbau, der gerade an Finanzierungssorgen leidet."
+      "note": "Schluss 18.12. 687,22 $ (stockanalysis), praktisch auf Aufnahmekurs und knapp 3 Prozentpunkte vor dem S&P 500; am 21.12. vormittags ca. 685 $. Keine Firmenmeldung vom 14.–21.12. Risiko bleibt der schuldenfinanzierte KI-Rechenzentrums-Ausbau."
     },
     {
       "ticker": "RDDT",
       "name": "Reddit",
       "added": "2026-11-03",
       "priceAdded": 93.55,
-      "lastPrice": 94.79,
-      "lastDate": "2026-12-11",
+      "lastPrice": 107.84,
+      "lastDate": "2026-12-18",
       "currency": "USD",
       "fvLow": 120,
       "fvHigh": 140,
       "status": "beobachten",
-      "note": "Schluss 11.12. 94,79 $ (+1,4 %, Kalshi), +1 % seit Aufnahme und rund 8 Prozentpunkte vor dem S&P 500. Keine wesentliche Firmenmeldung in der Woche. Sorge um Google-KI-Suche bleibt."
+      "note": "Schluss 18.12. 107,84 $ (Yahoo), +8,2 % am Freitag; am 21.12. gegen 17:50 MEZ ca. 111,47 $ (+3,4 %). Grund laut TradingKey: Die Verhandlungen über den KI-Datenlizenzvertrag mit Google laufen in einer letzten 120-Tage-Frist, bestehende Zahlungen bleiben so lange erhalten. Bester Watchlist-Wert (+15 % seit Aufnahme). Status bleibt „beobachten“, bis der Google-Vertrag verlängert ist."
     },
     {
       "ticker": "IT",
       "name": "Gartner",
       "added": "2026-11-04",
       "priceAdded": 202.92,
-      "lastPrice": 176.76,
-      "lastDate": "2026-12-14",
+      "lastPrice": 174.4,
+      "lastDate": "2026-12-18",
       "currency": "USD",
       "fvLow": 245,
       "fvHigh": 275,
       "status": "beobachten",
-      "note": "Ca. 176,76 $ am 14.12. (Robinhood, ohne Uhrzeit), −13 % seit Aufnahme, gut 7 % unter dem Stand vom 4.12. BMO senkt das Kursziel auf 202 $ (von 212 $, Market Perform), Morgan Stanley hatte es um den 10.12. auf 197 $ angehoben. KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
+      "note": "Schluss 18.12. 174,40 $ (+3,1 %, massive.com), −14 % seit Aufnahme. Keine Firmenmeldung vom 14.–21.12.; EVP Scott Hensel geht zum 31.12. (Meldung vom 7.12.). KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
     },
     {
       "ticker": "CVS",
@@ -11440,7 +11908,7 @@
       "fvLow": 95,
       "fvHigh": 110,
       "status": "intakt",
-      "note": "Ca. 79,86 $ am 14.12. (Robinhood, ohne Uhrzeit), etwa auf Aufnahmekurs, aber ca. 7 % unter dem Stand vom 4.12.; eine Firmenmeldung als Ursache wurde nicht gefunden (Rotation innerhalb des Gesundheitssektors möglich). Relativ zum S&P 500 weiter +3 pp. Aufspaltung in Apotheke und Versicherung weiter geplant, Prognose 2026 zuletzt angehoben. These intakt, Kurs nächste Woche prüfen."
+      "note": "Kein neuer verlässlicher Kurs gefunden (letzter Stand 79,86 $ vom 14.12.; ein Artikel nennt undatiert 77,87 $ und −12,9 % in einem Monat). Omnicare, die verkaufte Pflegeheim-Apothekensparte, hat am 18.12. eine Interims-Chefin ernannt. Aufspaltungspläne unverändert. Kurs nächste Woche zwingend prüfen."
     },
     {
       "ticker": "SANM",
@@ -11453,20 +11921,20 @@
       "fvLow": 200,
       "fvHigh": 230,
       "status": "beobachten",
-      "note": "Schluss 11.12. 159,02 $ (+1,5 %, massive.com), −11 % seit Aufnahme, leicht erholt gegenüber dem 4.12. (153,94 $). Einzige Meldung: 8-K zum Bonusplan 2027 (11.12.). AI-Hardware-Klumpen."
+      "note": "Kein neuer verlässlicher Kurs gefunden (letzter Stand 159,02 $ vom 11.12.). Keine Firmenmeldung vom 14.–21.12. gefunden. AI-Hardware-Klumpen; dürfte von der Chip-Rally der Vorwoche profitiert haben (nicht belegt)."
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "added": "2026-11-11",
       "priceAdded": 168.8,
-      "lastPrice": 127.53,
-      "lastDate": "2026-12-11",
+      "lastPrice": 141.22,
+      "lastDate": "2026-12-18",
       "currency": "USD",
       "fvLow": 240,
       "fvHigh": 270,
       "status": "gebrochen",
-      "note": "Schluss 11.12. 127,53 $ (+1,6 %), am 10.12. mit 125,57 $ nur 4 Cent über dem Jahrestief-Schluss (125,53 $, 20.11.); heute ca. unverändert. Der verspätete Quartalsbericht warnt vor möglichen erheblichen Strafen wegen Chip-Lieferungen, Huangs Gehalt auf 1 $ gesenkt. Die Untersuchung zu Chips nach China läuft weiter, US-Handelsminister Lutnick sagt am 17.12. vor dem Senat aus. Status bleibt „gebrochen“."
+      "note": "Schluss 18.12. 141,22 $ (+2,5 %), nach +11,8 % am 17.12.; am 21.12. gut +1 %. Der Senat hat schärfere Exportkontrollen für KI-Chips beschlossen, das Repräsentantenhaus soll folgen. Mehrere Kanzleien werben Kläger für Sammelklagen an. Status bleibt „gebrochen“ (offene Untersuchungen)."
     },
     {
       "ticker": "FUN",
@@ -11479,7 +11947,7 @@
       "fvLow": 14,
       "fvHigh": 20,
       "status": "beobachten",
-      "note": "Ca. 9,77 $ am 14.12. laut Robinhood (ohne Uhrzeit, nicht aus zweiter Quelle bestätigt), −12 % seit Aufnahme und fast −19 % gegenüber dem 4.12.; eine Firmenmeldung als Ursache wurde nicht gefunden. Anwaltskanzleien werben seit Anfang Dezember Kläger an wegen des tödlichen Achterbahnunfalls vom Oktober (Aktie damals −14 %); daraus kann ein Klagerisiko entstehen. Schulden und Marktwert unter 2 Mrd. $ verletzen die neuen Regeln. Bei Bestätigung des Kursrutsches ohne neue Insiderkäufe Status „gebrochen“ prüfen."
+      "note": "Kein neuer verlässlicher Kurs gefunden (zuletzt ca. 9,77 $ am 14.12., nicht bestätigt). Direktor Rehan Jaffer kaufte am 1.–3.12. rund 345.000 Aktien für ca. 4,1 Mio. $ (11,78–12,05 $), nach 375.000 Aktien Ende November. Gegenwind: Besucherzahlen im dritten Quartal −13,8 %, JPMorgan-Kursziel 12 $ (von 22 $). Marktwert unter 2 Mrd. $ verletzt die neuen Regeln."
     }
   ]
 }
