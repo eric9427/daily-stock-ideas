@@ -1,6 +1,438 @@
 {
-  "updated": "2026-12-21T18:20:00+01:00",
+  "updated": "2026-12-22T18:15:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-22",
+      "marketUpdate": {
+        "summary": "Chip-Gesetz statt Weihnachtsruhe: Der US-Kongress hat schärfere Exportkontrollen für KI-Chips beschlossen, Halbleiter fallen weltweit (Nvidia ca. −4 %, KOSPI −2,2 %, Nasdaq 100 ca. −1,7 %). Der DAX hält sich dank Autos und Bayer mit +0,6 % auf 25.940 Punkten; das US-Verbrauchervertrauen bricht auf 92,2 ein.",
+        "highlights": [
+          "Chip-Ausverkauf nach dem Exportgesetz: Nach dem Senat hat am Montag auch das Repräsentantenhaus das Export Controls Modernization Act (S.6088) mit 331:0 Stimmen verabschiedet. Es verschärft die Grenzen für Hochleistungs-KI-Chips (u. a. Nvidias Blackwell) nach China und verlangt Lizenzen auch für Cloud-Zugriff. In Kraft tritt es erst mit Trumps Unterschrift; das Weiße Haus hat sich noch nicht geäußert, China droht mit Gegenmaßnahmen. Gegen 17 Uhr MEZ: Nvidia −4,1 %, AMD −6,8 %, Marvell −9 %, Lam Research −6,8 %, Coherent −13,7 %, Chip-ETF SMH −5,2 %. In Europa ASML rund −3 bis −4,6 %, Infineon −2,3 % (DAX-Schlusslicht), Aixtron knapp −3 %.",
+          "US-Verbraucher verlieren die Zuversicht: Das Verbrauchervertrauen des Conference Board fällt im Dezember auf 92,2 Punkte, erwartet waren rund 102. Der Vormonat wurde von 103,3 auf 102,4 gesenkt. Der Erwartungsindex sinkt auf 73,8 – Werte unter 80 gelten traditionell als Rezessionssignal. Zusammen mit einer Fed, die im Januar laut CME FedWatch zu rund 85 % erneut erhöht, ist das eine unbequeme Mischung aus schwächerer Nachfrage und hohen Zinsen.",
+          "Autos und Commerzbank tragen den DAX: BMW, Mercedes-Benz und Volkswagen steigen am Nachmittag um 1,6 bis 1,9 %, Porsche AG um 2,5 % (Sechsmonatshoch). Gründe: Barclays stuft die Branche auf „Neutral“ hoch, EU und Großbritannien wollen einen 10-%-Zoll auf E-Autos vorerst abwenden, EU-Neuzulassungen im November +7,8 %. Die drei großen Autowerte liegen seit Jahresbeginn aber noch rund 35 % im Minus. Commerzbank +2,5 %: Vorstandschefin Orlopp und drei weitere Vorstände bieten Aufhebungsverträge an, UniCredit verzichtet auf einen Misstrauensantrag bei der Hauptversammlung am 4.2.2027. Bayer +1,5 % (bester DAX-Wert 2026 mit fast +50 %). Außerhalb Deutschlands: Reckitt −7 bis −8 % nach gesenkter Umsatzprognose (China); MP Materials +11 % (Seltene Erden profitieren vom China-Streit, laut wallstreet-online ohne konkrete Firmenmeldung). Kein neuer Frühradar-Wert heute: Die auffälligen Nebenwerte (Asante Gold +17 % ohne Meldung, Insolvenzrisiko; Vossloh mit 210-Mio.-€-Auftrag vom 14.12., aber steigenden Leerverkäufen) erfüllen die Kriterien nicht."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "US-Exportkontrollen für KI-Chips: Das Gesetz liegt nun bei Trump. Ursache für den Ausverkauf ist die Sorge um China-Umsätze und Gegenmaßnahmen Pekings; die EU warnt vor schärferen Chip-Engpässen. Gewinner sind Rohstoffwerte für Seltene Erden außerhalb Chinas.",
+            "markets": "Halbleiter weltweit, Nasdaq, Korea, Taiwan, Japan (Advantest, Tokyo Electron), ASML, Infineon"
+          },
+          {
+            "scope": "global",
+            "text": "US-Konjunktur und Fed: Das Verbrauchervertrauen fällt auf 92,2 (erwartet ca. 102). Trotzdem preist der Terminmarkt zu rund 85 % eine weitere Fed-Erhöhung im Januar ein; die zehnjährige Rendite hält sich knapp über 5 %. Morgen folgen PCE-Inflation und das finale BIP – sie entscheiden, ob die Zinssorgen bleiben.",
+            "markets": "US-Aktien, Treasuries, Dollar, Konsumwerte"
+          },
+          {
+            "scope": "global",
+            "text": "Nahost und Öl: Berichte über Huthi-Angriffe auf saudische Ziele (u. a. Hafen Jizan) und Tankerexplosionen nahe Hormus treiben den Ölpreis; Brent testete zeitweise 92 $. Die Angriffsberichte stammen teils aus regionalen Medien und sind nicht unabhängig bestätigt.",
+            "markets": "Öl, Energiewerte (in den USA heute stärkster Sektor), Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Europäische Autobranche: Analysten-Hochstufung (Barclays), mögliche Einigung zum E-Auto-Zoll und höhere Neuzulassungen lösen eine Erholung nach dem schwachen Jahr aus. Daimler Truck gilt als Gewinner neuer US-Abgasregeln für schwere Lkw.",
+            "markets": "DAX, Autowerte, Zulieferer, Stahl (Salzgitter)"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Eurozone-Zinsen: Die EZB-Einlagenzins-Erhöhung auf 2,75 % wird morgen wirksam; EZB-Rat Kazaks hält weitere Schritte für möglich. Die zehnjährige Bundrendite steigt auf rund 3,23 %, 13 bp mehr als vor einer Woche.",
+            "markets": "Bundesanleihen, Banken, Immobilienwerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX und MDAX: Xetra-Schluss (finanzen.ch / dpa-AFX). EuroStoxx 50 und SMI: Veränderung zum Schluss (finanzen.ch), Stand aus Kursleiste ohne Uhrzeit. FTSE 100 und IBEX 35: Stand am Nachmittag (Newsquawk via stocknow, ca. 16 Uhr). Für CAC 40 und FTSE MIB lag keine Tagesveränderung vor.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "25.939,93",
+                "c": "+0,59 %",
+                "note": "Schluss; Tageshoch ca. 26.069; vierter Gewinntag in Folge; Rekord 27.001,67 (12.11.)"
+              },
+              {
+                "n": "MDAX",
+                "v": "30.832,00",
+                "c": "+0,75 %",
+                "note": "Schluss"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "ca. 6.174",
+                "c": "+0,21 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "ca. 8.314",
+                "c": "n. v.",
+                "note": "Stand aus Kursleiste, Uhrzeit n. v.; Stellantis ca. +2 %"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "ca. 10.805",
+                "c": "+0,5 %",
+                "note": "Nachmittag; Reckitt −7 bis −8 %"
+              },
+              {
+                "n": "SMI",
+                "v": "ca. 14.943",
+                "c": "+0,78 %",
+                "note": "Stand früher am Tag; Amrize +3,6 %"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "+0,8 %",
+                "note": "Nachmittag"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "n. v.",
+                "c": "ca. +0,5 %",
+                "note": "morgens 651,14 (+0,62 %)"
+              }
+            ],
+            "news": [
+              "Autos (BMW, Mercedes, VW, Porsche AG) und Commerzbank (+2,5 %, Vorstand bietet Rückzug an) führen; Infineon (−2,3 %), Aixtron, Siltronic und SUSS leiden unter dem Chip-Gesetz.",
+              "PVA TePla −4,4 %: EBITDA-Prognose 2026 auf 20–23 Mio. € gesenkt. Hornbach: Q3-Umsatz +7,8 % auf 1,66 Mrd. €, bereinigtes EBIT +23 %, Jahresprognose bestätigt.",
+              "In London belastet Reckitt nach gesenkter Umsatzprognose; Rüstungs- und Bankwerte gefragt (Renk +2,3 %)."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände (Kyodo/Kabutan via NERO, Squawk). CSI 300 und Sensex: kein Stand gefunden.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "61.013,60",
+                "c": "−0,69 %",
+                "note": "Advantest −3,6 %, Tokyo Electron −3,2 %; Toyota +3,9 %, Honda +4,6 %"
+              },
+              {
+                "n": "TOPIX",
+                "v": "3.921,51",
+                "c": "+0,30 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.603,06",
+                "c": "−0,59 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.220,22",
+                "c": "+0,02 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.173,41",
+                "c": "−2,21 %",
+                "note": "SK Hynix −5,2 %, Samsung −3,6 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "38.667,49",
+                "c": "−2,16 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "n. v.",
+                "c": "+0,17 %"
+              },
+              {
+                "n": "Sensex",
+                "v": "n. v.",
+                "c": "n. v."
+              }
+            ],
+            "news": [
+              "Chipwerte in Korea, Taiwan und Japan brechen nach dem US-Exportgesetz ein; Chinas Handelsministerium droht mit Gegenmaßnahmen.",
+              "Der breite japanische Markt (TOPIX) steigt dennoch, getragen von Autowerten. Japans Kerninflation (BoJ-Maß) steigt im November auf 3,8 %, die höchste seit August 2023."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Ein Stand von 18 Uhr lag nicht vor. Zwischenstände gegen 17:00 MEZ (11 Uhr New York; IBTimes, Investing.com-Kursleiste, StockTitan). Vortag = Schluss Montag, 21.12.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 17:00 MEZ)",
+                "v": "7.301,64",
+                "c": "−0,65 %"
+              },
+              {
+                "n": "Nasdaq 100 (ca. 17:00 MEZ)",
+                "v": "27.427,30",
+                "c": "−1,69 %",
+                "note": "Kursleiste Investing.com, Uhrzeit nicht exakt"
+              },
+              {
+                "n": "Nasdaq Composite (17:01 MEZ)",
+                "v": "24.714,63",
+                "c": "−1,21 %"
+              },
+              {
+                "n": "Dow Jones (ca. 17:00 MEZ)",
+                "v": "49.709,76",
+                "c": "−0,18 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.349,16",
+                "c": "+0,66 %",
+                "note": "vierter Gewinntag in Folge"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "25.017,28",
+                "c": "+0,52 %",
+                "note": "erstmals seit 13.11. über 25.000"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "49.799,83",
+                "c": "+0,45 %"
+              }
+            ],
+            "news": [
+              "Halbleiter ziehen den Nasdaq nach unten (SMH −5,2 %); laut Marktberichten wurden in den ersten 30 Minuten über 500 Mrd. $ Börsenwert vernichtet.",
+              "Energiewerte steigen mit dem Ölpreis und stützen den Dow. Nachbörslich heute: Paychex und KB Home."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,23 %",
+              "c": "+2 bp",
+              "note": "10:14 Uhr (aktiencheck); Bund-Future ca. 123,4–123,5 (−0,2 %)"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,85 %",
+              "c": "−0 bp",
+              "note": "Investing.com, ca. 17 Uhr"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,02 %",
+              "c": "+1 bp",
+              "note": "Investing.com, ca. 17 Uhr"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,41 %",
+              "c": "+1 bp",
+              "note": "Investing.com, ca. 17 Uhr"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "OAT-Future ca. −0,5 %"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "2,71 %",
+              "c": "+1 bp",
+              "note": "Tageshoch 2,74 %, ca. Drei-Wochen-Hoch"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "laut Newsquawk kaum verändert"
+            }
+          ],
+          "comment": [
+            "Europa: Bundesanleihen geben weiter nach, die zehnjährige Rendite steigt auf rund 3,23 % (vor einer Woche 3,10 %). Grund ist die EZB-Erhöhung, die morgen wirksam wird, und Signale für weitere Schritte; Französische Anleihen verlieren stärker.",
+            "USA: Trotz schwachem Verbrauchervertrauen kaum Bewegung – die zehnjährige Rendite bleibt knapp über 5 %, die Kurve von 2 auf 10 Jahre ist mit rund 17 bp flach. Der Markt erwartet weiter eine Fed-Erhöhung im Januar (ca. 85 %).",
+            "Heute Abend (19 Uhr MEZ) versteigert das US-Finanzministerium 20-jährige Anleihen; morgen bestimmen PCE-Inflation und BIP die Richtung.",
+            "Japan: Höhere Kerninflation (3,8 %) hält Druck auf die Renditen; BoJ-Chef Ueda spricht am 24.12."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 91,1–91,9 $",
+            "c": "+1 bis +3 %",
+            "note": "Quellen weichen ab; zeitweise 92 $ (März-Kontrakt)"
+          },
+          {
+            "n": "WTI",
+            "v": "84,07 $",
+            "c": "+2,9 %",
+            "note": "Yahoo, ca. 16 Uhr MEZ"
+          },
+          {
+            "n": "Gold",
+            "v": "3.627,00 $",
+            "c": "−0,2 %",
+            "note": "Yahoo, ca. 16 Uhr; Tagestief 3.567,94 $"
+          },
+          {
+            "n": "Silber",
+            "v": "40,72 $",
+            "c": "n. v.",
+            "note": "Newsquawk"
+          },
+          {
+            "n": "Kupfer (LME 3M)",
+            "v": "11.844 $/t",
+            "c": "n. v."
+          },
+          {
+            "n": "Erdgas TTF",
+            "v": "70,45 €/MWh",
+            "c": "n. v.",
+            "note": "gestiegen"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0707",
+            "c": "−0,02 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 161,6",
+            "c": "±0,0 %"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "ca. 106,1",
+            "c": "n. v."
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "45.387 $",
+            "c": "+0,6 %",
+            "note": "Yahoo, ca. 16 Uhr"
+          }
+        ],
+        "cfNews": [
+          "Öl steigt auf Berichte über Angriffe am Golf (Brent zeitweise 92 $), Gold rutscht kurz unter 3.600 $ und erholt sich.",
+          "Devisen ruhig vor den Feiertagen; der Yen bleibt mit rund 161,6 je Dollar schwach, Bitcoin stabilisiert sich um 45.000 $."
+        ],
+        "tomorrow": [
+          "Mittwoch, 23.12.: letzter voller Xetra-Handelstag vor Weihnachten (Xetra zu am 24., 25. und 31.12.). Die EZB-Zinserhöhung auf 2,75 % (Einlagenzins) wird wirksam.",
+          "14:30 MEZ: USA – PCE-Inflation (Kernrate) und persönliche Einkommen/Ausgaben November, BIP Q3 (dritte Schätzung), Auftragseingang langlebiger Güter, Erstanträge Arbeitslosenhilfe.",
+          "16:00 MEZ: USA – Neubauverkäufe November.",
+          "Ganztägig: Ob Trump das Chip-Exportgesetz unterschreibt und wie China reagiert.",
+          "Vorschau Donnerstag, 24.12.: US-Börsen schließen um 19 Uhr MEZ, BoJ-Chef Ueda spricht; 18 Uhr MEZ Frist für ein festes Angebot von Altria/Japan Tobacco für Imperial Brands. Freitag, 25.12.: US-Börsen geschlossen."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.ch: Aktien Frankfurt Schluss – Weihnachtsrally geht weiter",
+            "u": "https://www.finanzen.ch/nachrichten/aktien/aktien-frankfurt-schluss-weihnachtsrally-geht-munter-weiter-1036850788"
+          },
+          {
+            "t": "aktiencheck: DAX knackt 26.000 – Autoaktien",
+            "u": "https://aktiencheck.de/artikel/dax-26000-weihnachtsrally-bullenfalle-autoaktien"
+          },
+          {
+            "t": "aktiencheck: Börse heute 22.12. (Hornbach, PVA TePla)",
+            "u": "https://aktiencheck.de/artikel/boerse-heute-10-punkte-2026-12-22"
+          },
+          {
+            "t": "ms-aktuell: DAX zeitweise über 26.000",
+            "u": "https://ms-aktuell.de/welt/dax-26000-punkte-22-12-2026/"
+          },
+          {
+            "t": "Newsquawk via stocknow: European Market Wrap 22.12.",
+            "u": "https://stocknow.ai/en/breaking-news/tojfr3joc9afpuvjlu57a1c6/european-market-wrap-22nd-december-2026"
+          },
+          {
+            "t": "Business Recorder (Reuters): European shares rise, tech lags",
+            "u": "https://www.brecorder.com/news/40454800/european-shares-rise-as-banks-defence-stocks-gain-tech-lags"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – Rendite 3,23 %",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-rendite-3-23-prozent-weihnachtsrally-bund-future"
+          },
+          {
+            "t": "NERO: Nikkei fällt um 425 Punkte",
+            "u": "https://nerosignal.substack.com/p/the-nikkei-fell-42516-points-while"
+          },
+          {
+            "t": "Squawk News LiveCast 22.12.",
+            "u": "https://squawknews.com/brief/livecast/2026-12-22"
+          },
+          {
+            "t": "moomoo: The Capital Breakdown 22.12.",
+            "u": "https://www.moomoo.com/community/feed/the-capital-breakdown-tuesday-december-22-2026-117829511806981"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today 22.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-22-dow-sp-500-nasdaq-chip-stocks-090406995.html"
+          },
+          {
+            "t": "Yahoo/Zacks: Stock Market News for Dec 22",
+            "u": "https://finance.yahoo.com/markets/stocks/articles/stock-market-news-dec-22-105700499.html"
+          },
+          {
+            "t": "Investing.com (Reuters): US consumer confidence falls in December",
+            "u": "https://www.investing.com/news/economic-indicators/us-consumer-confidence-falls-in-december-amid-stock-market-selloff-5100579"
+          },
+          {
+            "t": "GlobalEye: Consumer confidence 92.2",
+            "u": "https://globaleye24.com/news/us-consumer-confidence-collapses-to-92-2-as-stocks-fall-at-the-open-6577"
+          },
+          {
+            "t": "StockTitan: Stock Market Today Live 22.12.",
+            "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-22-2026"
+          },
+          {
+            "t": "IBTimes: Nasdaq fällt nach Chip-Gesetz",
+            "u": "https://www.ibtimes.com.au/nasdaq-falls-chip-export-bill-china-1881579"
+          },
+          {
+            "t": "Investrade: Mid-Morning Look 22.12.",
+            "u": "https://investrade.com/mid-morning-look-december-22-2026/"
+          },
+          {
+            "t": "FXEmpire: Chip sell-off hits futures",
+            "u": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-chip-sell-off-hits-futures-ahead-of-consumer-confidence-report-1654325"
+          },
+          {
+            "t": "wallstreet-online: MP Materials springt nach oben",
+            "u": "https://www.wallstreet-online.de/nachricht/21875649-rueckenwind-mp-materials-registered-a-springt-monatsplus-waechst"
+          },
+          {
+            "t": "aktiencheck: Asante Gold – Kurssprung ohne Meldung",
+            "u": "https://aktiencheck.de/artikel/warum-steigt-asante-gold-aktie-heute-22-dezember-2026"
+          },
+          {
+            "t": "aktiencheck: Vossloh Leerverkäufe 22.12.",
+            "u": "https://aktiencheck.de/artikel/vossloh-leerverkaeufe-22-12-2026"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-21",
       "marketUpdate": {
