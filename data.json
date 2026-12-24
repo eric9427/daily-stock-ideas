@@ -1,6 +1,403 @@
 {
-  "updated": "2026-12-23T18:20:00+01:00",
+  "updated": "2026-12-24T18:05:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-24",
+      "marketUpdate": {
+        "summary": "Ruhiger Heiligabend mit Gewinnen: Die USA und China verlängern ihren Handelsfrieden um sechs Monate bis 10.7.2027. Die Wall Street steigt bis zum frühen Handelsschluss um rund 0,7 %, London und Paris schließen leicht im Plus. Xetra, Zürich und Mailand waren geschlossen.",
+        "highlights": [
+          "USA und China verlängern den Handelsfrieden: Finanzminister Bessent und Handelsbeauftragter Greer sagen, die Vereinbarung (Zölle gedeckelt, laut Asia Times US-Zölle auf chinesische Waren bei 20 %) läuft jetzt bis 10.7.2027 statt bis 10.1.2027. China hat das laut Yahoo Finance noch nicht bestätigt; laut Yahoo verspricht Peking, keine Exportbeschränkungen für Seltene Erden zu verhängen. Folge: Die Seltene-Erden-Aktien geben ihre Gewinne vom Mittwoch teils ab (vorbörslich MP Materials ca. −5 %, USA Rare Earth und Critical Metals je ca. −8 %). Offen bleibt das Chip-Exportgesetz S.6088: Trump hat weder unterschrieben noch ein Veto eingelegt. Lässt er es über den Jahreswechsel liegen, kann es ohne Unterschrift scheitern (sogenanntes Taschenveto).",
+          "Imperial Brands vor der Übernahme: Der Verwaltungsrat ist bereit, das verbesserte Angebot von Altria und Japan Tobacco zu empfehlen: 40 £ je Aktie in bar plus erlaubte Dividenden, insgesamt bis zu 41,70 £, zusammen rund 30,2 Mrd. £. Ein festes Angebot gibt es noch nicht; die britische Übernahmeaufsicht hat die Frist bis 15.1.2027 verlängert. Die Aktie steigt um 4,9 % auf 38,35 £, den höchsten Stand seit April 2017.",
+          "Wall Street mit Weihnachtsrally: Gegen 17:48 Uhr MEZ liegt der S&P 500 bei 7.426 Punkten (+0,65 %), der Dow bei rund 50.458 (+0,70 %). Damit steuern die US-Börsen auf die zweite Gewinnwoche in Folge zu. SpaceX steigt vorbörslich um 1,3 % nach einem Bericht, das Unternehmen wolle 2027 für fast 250 Mrd. $ KI-Chips bei Nvidia kaufen. Der Angstindex VIX fällt unter 15. Kein neuer Frühradar-Wert heute: Der Handel ist feiertagsbedingt dünn, und die großen Ausschläge (FibroBiologics vorbörslich +125 % nach einem Insiderkauf, Andrada Mining in London +38 % wegen eines möglichen Übernahmeangebots von Huayou) sind entweder Kleinstwerte ohne Geschäftsauslöser oder schon eine Übernahmestory."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Handelsfrieden USA–China bis 10.7.2027 verlängert: Das nimmt das Risiko hoher gegenseitiger Zölle zum 10.1. vom Tisch. Asien (Japan, Korea, Taiwan) und Europa steigen; Rohstoffwerte außerhalb Chinas, die auf einen Lieferstopp bei Seltenen Erden gesetzt hatten, verlieren.",
+            "markets": "Asien, Halbleiter, Exportwerte, Seltene Erden (MP, USAR, CRML), Kupfer"
+          },
+          {
+            "scope": "global",
+            "text": "Chip-Exportgesetz S.6088 weiter offen: Der Kongress hat es einstimmig beschlossen, Trump hat noch nicht entschieden. Bleibt es bis nach dem 3.1. liegen, kann es ohne Unterschrift scheitern. China droht mit Gegenmaßnahmen, nennt aber keine konkreten.",
+            "markets": "Nvidia, AMD, Chip-Ausrüster, Taiwan, Japan-Tech"
+          },
+          {
+            "scope": "global",
+            "text": "Fed-Zinserhöhung im Januar fast sicher eingepreist: Nach der heißen Kerninflation vom Mittwoch (3,4 %) sehen die Terminmärkte laut CME FedWatch rund 85 % Wahrscheinlichkeit für eine weitere Erhöhung am 27.1. Die zehnjährige US-Rendite steigt auf rund 5,03–5,04 %, den höchsten Stand seit 3.12. Trump kritisiert die Zinserhöhungen der Fed erneut.",
+            "markets": "Treasuries, Dollar, Gold, Wachstumswerte, Immobilien"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Öl bleibt nach dem Rutsch vom Mittwoch schwach (Brent ca. −0,5 %), weil Trump vorerst keinen Angriff auf Iran plant. Angriffe auf Tanker nahe der Straße von Hormus bleiben ein Risiko. Seit Jahresbeginn liegt Brent laut Kitco rund 49 % im Plus.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Übernahmen in London: Imperial Brands (+4,9 %) treibt den FTSE 100; im Nebenwerte-Segment springt Andrada Mining um 38 % wegen eines möglichen Barangebots von Huayou (322 Mio. $). Rüstung in Europa mit der stärksten Wochenbilanz seit sechs Monaten (Rheinmetall-Notiz außerhalb Xetra +3,6 %).",
+            "markets": "UK, Tabak, Bergbau, Rüstung"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Heiligabend: Xetra/Frankfurt, Zürich (SIX), Mailand, Wien und die nordischen Börsen geschlossen. London schloss um 13:30 Uhr MEZ, Euronext (Paris, Amsterdam) und Madrid um 14 Uhr. Schlussstände laut mlq.ai (Daten von CNBC/Yahoo). Für den EuroStoxx 50 lag kein Wert vor.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.305,62",
+                "c": "geschlossen",
+                "note": "Handel geschlossen; Wert = Schluss Mittwoch, 23.12. (+1,41 %)"
+              },
+              {
+                "n": "MDAX",
+                "v": "n. v.",
+                "c": "geschlossen",
+                "note": "Handel geschlossen"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.382,20",
+                "c": "+0,32 %",
+                "note": "verkürzter Handel; beendet zweiwöchige Verlustserie"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.946,32",
+                "c": "+0,36 %",
+                "note": "Schluss 13:30 Uhr MEZ"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "geschlossen",
+                "note": "SIX am 24. und 25.12. geschlossen"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "geschlossen",
+                "note": "Borsa Italiana geschlossen"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "19.532,30",
+                "c": "+0,35 %",
+                "note": "Schluss 14 Uhr"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "658,49",
+                "c": "+0,22 %",
+                "note": "höchster Stand seit 16.11. (Reuters: 658,29, +0,19 %)"
+              },
+              {
+                "n": "AEX",
+                "v": "1.137,76",
+                "c": "+0,40 %"
+              }
+            ],
+            "news": [
+              "Dünner Halbtageshandel mit leichten Gewinnen: Banken (+0,4 %, erste Wochenbilanz im Plus seit vier Wochen), Technologie (+0,3 %; ASML +0,8 %, STMicro +1,3 %, BE Semi +1,6 %) und Rüstung (+0,3 %) vorn.",
+              "London: Imperial Brands +4,9 % (Übernahme), Goldminen wie Endeavour +2,1 %, HSBC +1,0 %. Verlierer: BAT −1,0 %, BT −0,9 %, Experian −0,9 %, BP −0,4 %. Die zehnjährige Gilt-Rendite fällt leicht auf 5,04 %."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Stände laut Armenpress (ca. 14 Uhr MEZ veröffentlicht); KOSPI und ASX 200 nur frühe Stände (Kaohoon, ca. 3 Uhr MEZ), Taiex nur Prozentwert (Kitco). Hongkong und Australien mit verkürztem Handel. Für CSI 300 und Sensex lag kein Wert vor.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.615,39",
+                "c": "+0,70 %"
+              },
+              {
+                "n": "TOPIX",
+                "v": "3.925,33",
+                "c": "+0,66 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.583,72",
+                "c": "+0,14 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.697,41",
+                "c": "+0,46 %",
+                "note": "verkürzter Handel"
+              },
+              {
+                "n": "KOSPI",
+                "v": "ca. 5.271",
+                "c": "ca. +0,8 bis +0,9 %",
+                "note": "früher Stand 5.271,41 (+0,92 %); Kitco: ca. +0,8 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "+2,1 %",
+                "note": "Kitco"
+              },
+              {
+                "n": "ASX 200",
+                "v": "ca. 9.022",
+                "c": "ca. +0,6 %",
+                "note": "früher Stand, verkürzter Handel"
+              }
+            ],
+            "news": [
+              "Erholung bei Chipwerten: Taiwan (+2,1 %), Japan und Korea steigen nach der Wall-Street-Rally vom Mittwoch und der Verlängerung des Handelsfriedens. China tritt auf der Stelle, weil Peking laut Reuters zugleich neue Beschränkungen bei Seltenen Erden als Antwort auf das US-Chipgesetz prüft.",
+              "SK Hynix will 2027 rund 10 Mrd. $ in einen Fonds für KI und Halbleiter stecken."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Verkürzter Handel bis 13 Uhr Ortszeit (19 Uhr MEZ), Anleihemarkt bis 20 Uhr MEZ. Zwischenstand ca. 17:48 Uhr MEZ (Yahoo Finance). Für den Nasdaq 100 lag kein Indexstand vor; vorbörslich lagen die Nasdaq-100-Futures bei +0,1 bis +0,3 %. Vortag = Schluss Mittwoch, 23.12.",
+            "indices": [
+              {
+                "n": "S&P 500 (ca. 17:48 MEZ)",
+                "v": "7.426,10",
+                "c": "+0,65 %"
+              },
+              {
+                "n": "Nasdaq 100 (ca. 17:48 MEZ)",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Nasdaq Composite (ca. 17:48 MEZ)",
+                "v": "25.212,98",
+                "c": "+0,74 %"
+              },
+              {
+                "n": "Dow Jones (ca. 17:48 MEZ)",
+                "v": "50.458,32",
+                "c": "+0,70 %"
+              },
+              {
+                "n": "Russell 2000 (ca. 17:48 MEZ)",
+                "v": "2.709,31",
+                "c": "+0,76 %"
+              },
+              {
+                "n": "S&P 500 Vortag (Schluss)",
+                "v": "7.378,44",
+                "c": "+0,82 %"
+              },
+              {
+                "n": "Nasdaq Composite Vortag (Schluss)",
+                "v": "25.028,96",
+                "c": "+1,14 %"
+              },
+              {
+                "n": "Dow Jones Vortag (Schluss)",
+                "v": "50.106,46",
+                "c": "+0,65 %",
+                "note": "erstmals seit Längerem über 50.000"
+              }
+            ],
+            "news": [
+              "Breite Gewinne zum Feiertag: Am Mittwoch schlossen alle Sektoren des S&P 500 im Plus, angeführt von Technologie; heute setzt sich das fort. VIX bei 14,9 (−4,7 %).",
+              "Einzelwerte vorbörslich: SpaceX +1,3 % (Bericht über Nvidia-Chipkäufe von fast 250 Mrd. $ in 2027), Bridgeline Digital −26 % nach schwachen Zahlen, GoPro −5 % nach +56 % am Mittwoch. Seltene-Erden-Werte geben wegen des Handelsfriedens nach."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "geschlossen",
+              "note": "kein Handel in Deutschland"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "n. v.",
+              "c": "geschlossen",
+              "note": "kein Handel; letzter Stand 23.12. ca. 3,24 %"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,86 %",
+              "c": "ca. ±0 bp",
+              "note": "früh (Benzinga 4,855 %)"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,03 %",
+              "c": "ca. +1 bp",
+              "note": "ca. 17:48 MEZ (Yahoo); Kitco: 5,04 %, höchster Stand seit 3.12."
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "geschlossen",
+              "note": "Mailand geschlossen"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,04 %",
+              "c": "−2 bp",
+              "note": "5,036 % (−2,2 bp)"
+            }
+          ],
+          "comment": [
+            "USA: Die zehnjährige Rendite hält sich knapp über 5 %. Mit rund 85 % eingepreister Fed-Erhöhung im Januar ist viel Schlechtes schon im Kurs; neue Impulse kommen erst mit den Daten im Januar.",
+            "Kurve: Zwei- und zehnjährige US-Renditen liegen nur rund 17 bp auseinander (flache Kurve = Markt erwartet, dass hohe Leitzinsen das Wachstum später bremsen).",
+            "Europa: Bundesanleihen und italienische Anleihen wurden heute nicht gehandelt. Britische Staatsanleihen legten leicht zu (Rendite −2 bp).",
+            "Bis Jahresende ist der Handel dünn; einzelne Aufträge können Renditen stärker bewegen als üblich."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 90,2 $",
+            "c": "−0,5 %",
+            "note": "Februar-Kontrakt, 13:38 Uhr MEZ; laut AP der weiter laufende Kontrakt unter 88 $ (−0,9 %)"
+          },
+          {
+            "n": "WTI",
+            "v": "80,91 $",
+            "c": "−0,47 %",
+            "note": "ca. 17:48 MEZ (Yahoo)"
+          },
+          {
+            "n": "Gold",
+            "v": "ca. 3.647 $",
+            "c": "+0,8 %",
+            "note": "Future ca. 17:48 MEZ; Spot laut Benzinga 3.652,81 $ (+0,75 %)"
+          },
+          {
+            "n": "Silber",
+            "v": "42,54 $",
+            "c": "+1,33 %",
+            "note": "Spot, ca. 14:30 MEZ (Kitco)"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "steigt",
+            "note": "Anglo American verlängert Stopp einer großen Mine in Chile"
+          },
+          {
+            "n": "Erdgas TTF",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0693",
+            "c": "+0,2 %",
+            "note": "13:48 Uhr MEZ"
+          },
+          {
+            "n": "GBP/USD",
+            "v": "1,2778",
+            "c": "+0,2 %",
+            "note": "Vortag 1,2750"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,29",
+            "c": "−0,07 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 48.200–49.800 $",
+            "c": "+2 bis +6,7 %",
+            "note": "Quellen weichen stark ab (Benzinga früh 48.193 $, Yahoo mittags 49.842 $)"
+          }
+        ],
+        "cfNews": [
+          "Gold steigt auf rund 3.650 $ und Silber um gut 1 %, weil der Dollar leicht nachgibt und der Handelsfrieden die Stimmung hebt. Öl bleibt nach dem Rückgang vom Mittwoch schwach.",
+          "Der Euro erholt sich leicht auf 1,069 $, bleibt aber nahe dem 52-Wochen-Tief. Bitcoin nähert sich wieder der Marke von 50.000 $."
+        ],
+        "tomorrow": [
+          "Freitag, 25.12. (1. Weihnachtstag): Börsen in Deutschland, Europa, den USA und Hongkong geschlossen. Japan und Festland-China handeln normal.",
+          "Ganztägig über die Feiertage: Entscheidung Trumps über das Chip-Exportgesetz S.6088 (Unterschrift, Veto oder Liegenlassen bis nach dem 3.1.) und mögliche Gegenmaßnahmen Chinas; offizielle Bestätigung des Handelsfriedens durch Peking.",
+          "Montag, 28.12.: Xetra öffnet wieder (normaler Handel). London bleibt voraussichtlich wegen des Ersatzfeiertags für den 2. Weihnachtstag geschlossen. Dünner Handel zwischen den Jahren, Santa-Claus-Rally-Fenster läuft bis 5.1.",
+          "Imperial Brands: Frist für ein festes Angebot von Altria/Japan Tobacco jetzt bis 15.1.2027."
+        ],
+        "sources": [
+          {
+            "t": "Yahoo Finance: Stock market today, Dec 24 (Live, Stand ca. 11:48 ET)",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-24-dow-sp-500-nasdaq-santa-claus-rally-121804405.html"
+          },
+          {
+            "t": "Spectrum News/AP: U.S. stocks tick higher in their final, abbreviated day of trading",
+            "u": "https://spectrumlocalnews.com/us/snplus/business/2026/12/24/u-s--stocks-tick-higher-christmas-eve"
+          },
+          {
+            "t": "Benzinga: Futures rise on trade truce extension with China",
+            "u": "https://www.benzinga.com/markets/equities/26/12/64426722/stock-market-today-dow-sp-500-nasdaq-futures-rise-on-trade-truce-extension-with-china-blin-spcx-ctrx-in-focus"
+          },
+          {
+            "t": "mlq.ai: FTSE 100 and STOXX 600 edge higher in Christmas Eve half day as Xetra shuts",
+            "u": "https://mlq.ai/news/ftse-100-and-stoxx-600-edge-higher-in-christmas-eve-half-day-as-xetra-shuts/"
+          },
+          {
+            "t": "Share Talk: FTSE 100 closes higher as Imperial Brands takeover fuels Santa rally",
+            "u": "https://www.share-talk.com/ftse-100-closes-higher-as-imperial-brands-takeover-fuels-christmas-eve-santa-rally/"
+          },
+          {
+            "t": "Devdiscourse (Reuters): European shares scale five-week peak in Christmas Eve rally",
+            "u": "https://www.devdiscourse.com/article/international/4025699-european-shares-scale-five-week-peak-in-christmas-eve-rally"
+          },
+          {
+            "t": "Armenpress: Asian Stocks up – 24-12-26",
+            "u": "https://armenpress.am/en/article/1269204"
+          },
+          {
+            "t": "Kaohoon International: Asian stocks mixed as US-China trade truce lifts Tokyo and Seoul",
+            "u": "https://www.kaohooninternational.com/markets/597107"
+          },
+          {
+            "t": "Kitco: Gold and silver extend gains as dollar eases",
+            "u": "https://www.kitco.com/news/article/2026-12-24/gold-and-silver-extend-gains-dollar-eases-us-china-trade-truce-lifts"
+          },
+          {
+            "t": "Tech Times: Chip export bill passed 331-0 can die unsigned",
+            "u": "https://www.techtimes.com/articles/332842/20261222/chip-export-bill-passed-331-0-can-die-unsigned-if-donald-trump-gets-it-after-tuesday.htm"
+          },
+          {
+            "t": "Asia Times: US AI chip bill tightens squeeze as rare earth truce nears end",
+            "u": "https://asiatimes.com/2026/12/us-ai-chip-bill-tightens-squeeze-as-rare-earth-truce-nears-end/"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-23",
       "marketUpdate": {
