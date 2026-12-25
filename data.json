@@ -1,6 +1,366 @@
 {
-  "updated": "2026-12-24T18:05:00+01:00",
+  "updated": "2026-12-25T18:05:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-25",
+      "marketUpdate": {
+        "summary": "1. Weihnachtstag: Europa, die USA, Hongkong und Korea haben geschlossen. Nur Tokio (−0,6 %) und Festland-China (Shanghai −0,7 bis −0,8 %, Shenzhen −1,6 %) handeln und geben nach, weil Trump das Chip-Exportgesetz unterschreiben will und China mit Gegenmaßnahmen droht. Die Wall Street hatte Heiligabend mit +0,7 % (S&P 500) geschlossen.",
+        "highlights": [
+          "Trump will das Chip-Exportgesetz unterschreiben: Er sagte NBC News, er werde „kein Veto“ einlegen. Das Gesetz (Export Controls Modernization Act of 2026, im Kongress einstimmig bzw. 331:0 beschlossen) hält das Exportverbot für Nvidias Blackwell-Chips und ähnlich starke Prozessoren nach China mindestens 18 Monate aufrecht und verlangt Kontrollen, wohin exportierte Chips gehen. Damit ist das sogenannte Taschenveto (Scheitern durch Liegenlassen) vom Tisch. Chinas Botschaft in Washington droht mit „entschlossenen Gegenmaßnahmen“, nennt aber keine konkreten. Trump spielt das Risiko herunter: „China und ich haben ein gutes Verhältnis.“",
+          "Chinas Technikwerte unter Druck: Der Shenzhen-Index fällt um 1,6 % auf 10.310 Punkte (Tagestief), der Wachstumsindex ChiNext sogar um 2,2 %. Auch der Yuan gibt laut Reuters nach. In Tokio verlieren Chipwerte: Advantest −2,2 %, Tokyo Electron −1,75 %, SoftBank Group −1,7 %. Eine einzelne Auslöser-Meldung für den Rückgang in Shenzhen nennen die Quellen nicht; der Handel ist feiertagsbedingt dünn.",
+          "Wall Street schließt Heiligabend im Plus und knapp an der Rekordzone: S&P 500 +0,71 % auf 7.430,93, Dow Jones +0,86 % auf 50.539,15, Nasdaq Composite +0,63 %. Zweite Gewinnwoche in Folge (S&P +1,8 % in der Woche). Der S&P 500 liegt damit noch rund 5 % unter seinem Rekord vom 6.10. (7.818,93), nachdem er vor einer Woche fast 12 % darunter lag. Kein Frühradar-Wert heute: Nur zwei große Börsenplätze handeln, ungewöhnliche Bewegungen mit echter Geschäftsnachricht waren nicht zu finden."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Chip-Exportgesetz kommt: Trump kündigt die Unterschrift an, China droht mit Gegenmaßnahmen (möglich wären etwa Beschränkungen bei Seltenen Erden, bisher nicht angekündigt). Das belastet Chipwerte in Asien und dämpft die Freude über den verlängerten Handelsfrieden.",
+            "markets": "China-Tech, Japan-Chipwerte, Nvidia/AMD, Yuan, Seltene Erden"
+          },
+          {
+            "scope": "global",
+            "text": "Handelsfrieden USA–China um sechs Monate bis 10.7.2027 verlängert (Zölle gedeckelt, Lieferungen kritischer Rohstoffe laufen weiter). Peking hat die Verlängerung laut den gelesenen Quellen noch nicht ausdrücklich bestätigt; Chinas Handelsministerium wirft den USA in einem Jahresbericht zugleich Missbrauch von Exportkontrollen und „willkürliche“ Zölle vor.",
+            "markets": "Asien, Exportwerte, Kupfer, Seltene Erden"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Tokioter Inflation steigt: Die Kernrate für Dezember klettert auf 3,1 % (November 2,8 %), den höchsten Stand seit anderthalb Jahren, knapp unter der Prognose von 3,2 %. Das hält die Erwartung weiterer Zinserhöhungen der Bank of Japan am Leben.",
+            "markets": "Japan, Yen, japanische Staatsanleihen, Banken"
+          },
+          {
+            "scope": "global",
+            "text": "Fed-Zinserhöhung im Januar weitgehend eingepreist (Stand Donnerstag rund 85 % laut CME FedWatch): Die zehnjährige US-Rendite bleibt bei 5,03 %. Neue Hinweise bringt erst das Protokoll der Dezember-Sitzung am 30.12.",
+            "markets": "Treasuries, Dollar, Gold, Wachstumswerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Am 25.12. sind alle großen europäischen Börsen geschlossen. Werte = Schluss vom 24.12. (Xetra, SIX, Mailand waren schon am 24.12. zu; DAX/SMI/FTSE MIB daher letzter Handelstag 23.12.). Quellen siehe Ausgabe vom 24.12.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.305,62",
+                "c": "geschlossen",
+                "note": "Schluss 23.12. (+1,41 %)"
+              },
+              {
+                "n": "MDAX",
+                "v": "n. v.",
+                "c": "geschlossen"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "n. v.",
+                "c": "geschlossen"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.382,20",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,32 %)"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.946,32",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,36 %)"
+              },
+              {
+                "n": "SMI",
+                "v": "n. v.",
+                "c": "geschlossen"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "geschlossen"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "19.532,30",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,35 %)"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "658,49",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,22 %)"
+              }
+            ],
+            "news": [
+              "Feiertag, kein Handel. Am Montag, 28.12., öffnet Xetra wieder normal; London bleibt laut Admirals wegen des Ersatzfeiertags geschlossen.",
+              "Stimmung vor dem Wiederbeginn: leicht belastet durch das Chipgesetz (Halbleiter wie ASML, Infineon, BE Semi im Blick), gestützt durch die US-Gewinne vom Heiligabend."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Hongkong, Korea und Australien geschlossen (AP/MLQ). Schlussstände Tokio/China laut AP und MLQ. CSI 300 und Topix in den Quellen nicht genannt. KOSPI, Hang Seng und ASX 200 = Schluss 24.12. (Kaohoon).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.245,04",
+                "c": "−0,61 %",
+                "note": "Vortag 60.615,39"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.557,74",
+                "c": "−0,7 bis −0,8 %",
+                "note": "MLQ −0,73 %, AP −0,8 %"
+              },
+              {
+                "n": "Shenzhen Component",
+                "v": "10.310,05",
+                "c": "−1,60 %",
+                "note": "Tagestief"
+              },
+              {
+                "n": "ChiNext",
+                "v": "2.189,33",
+                "c": "−2,18 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.697,41",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,46 %)"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.246,43",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,44 %)"
+              },
+              {
+                "n": "ASX 200",
+                "v": "9.026,90",
+                "c": "geschlossen",
+                "note": "Schluss 24.12. (+0,65 %)"
+              }
+            ],
+            "news": [
+              "Chipgesetz drückt die Stimmung: Japan-Chipwerte (Advantest −2,2 %, Tokyo Electron −1,75 %) und chinesische Technikwerte (ChiNext −2,2 %) fallen. Toyota nur −0,3 %.",
+              "Tokioter Kerninflation steigt auf 3,1 %. Die Bank of Japan kauft im 1. Quartal 2027 laut MLQ-Schlagzeile monatlich nur noch 2,1 Billionen Yen Staatsanleihen (Abbau der Anleihekäufe geht weiter)."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Am 25.12. geschlossen, daher kein Zwischenstand um 18 Uhr. Werte = Schluss Donnerstag, 24.12. (verkürzter Handel bis 19 Uhr MEZ), laut Portfolio Terminal, bestätigt durch AP/Kaohoon. Nasdaq 100 in den Quellen nicht genannt.",
+            "indices": [
+              {
+                "n": "S&P 500 (Schluss 24.12.)",
+                "v": "7.430,93",
+                "c": "+0,71 %",
+                "note": "Woche +1,78 %, seit Jahresbeginn +8,55 %"
+              },
+              {
+                "n": "Nasdaq 100 (Schluss 24.12.)",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Nasdaq Composite (Schluss 24.12.)",
+                "v": "25.187,15",
+                "c": "+0,63 %"
+              },
+              {
+                "n": "Dow Jones (Schluss 24.12.)",
+                "v": "50.539,15",
+                "c": "+0,86 %",
+                "note": "Woche +1,95 %"
+              },
+              {
+                "n": "Russell 2000 (Schluss 24.12.)",
+                "v": "2.701,40",
+                "c": "+0,47 %"
+              },
+              {
+                "n": "VIX",
+                "v": "14,82",
+                "c": "−5,5 %"
+              }
+            ],
+            "news": [
+              "Breite Gewinne an Heiligabend: Kommunikation (+1,2 %), Immobilien (+1,2 %) und Finanzwerte (+1,0 %) vorn, Technologie nur +0,45 %. Microsoft +1,4 %, Alphabet +1,2 %, Apple +0,95 %, Nvidia +0,7 %; Micron −1,4 %, AMD −1,3 %.",
+              "Morgan Stanley sieht den S&P 500 Ende 2027 bei 8.700 Punkten (Schlagzeile vom 22.12., Kaohoon)."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "geschlossen"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "n. v.",
+              "c": "geschlossen",
+              "note": "letzter Stand 23.12. ca. 3,24 %"
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "geschlossen",
+              "note": "Donnerstag früh ca. 4,86 %"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,03 %",
+              "c": "±0 bp",
+              "note": "Schluss 24.12. (5,028 %, Portfolio Terminal; AP: unverändert 5,03 %)"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "geschlossen"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "geschlossen"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "in den Quellen kein Wert"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,04 %",
+              "c": "geschlossen",
+              "note": "Schluss 24.12. (−2 bp)"
+            }
+          ],
+          "comment": [
+            "Heute kein Anleihehandel in Europa und den USA. Die zehnjährige US-Rendite bleibt über der 5-%-Marke, weil der Markt eine weitere Zinserhöhung der Fed am 27.1. fast sicher erwartet.",
+            "Japan: Die höhere Tokioter Inflation (3,1 %) und der langsamere Abbau der Anleihekäufe der Bank of Japan sprechen für weiter steigende japanische Renditen; ein Tageswert für die zehnjährige JGB lag nicht vor.",
+            "Nächster wichtiger Termin für Anleihen: das Fed-Protokoll am Mittwoch, 30.12., 20 Uhr MEZ. Zwischen den Jahren ist der Handel dünn, einzelne Aufträge können Renditen stark bewegen."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "88,22–90,80 $",
+            "c": "−0,3 % bis +0,2 %",
+            "note": "Schluss 24.12.; Quellen nutzen verschiedene Kontrakte (AP: 88,22 $, −0,3 %; Reuters Februar-Kontrakt: 90,80 $, +0,17 %). Heute kein Handel."
+          },
+          {
+            "n": "WTI",
+            "v": "80,23–80,93 $",
+            "c": "ca. −0,4 %",
+            "note": "Schluss 24.12. (AP 80,23 $; Reuters Februar 80,93 $, −0,44 %)"
+          },
+          {
+            "n": "Gold",
+            "v": "3.651,50 $",
+            "c": "+0,91 %",
+            "note": "Februar-Future, Schluss 24.12. (Reuters via Kaohoon)"
+          },
+          {
+            "n": "Silber",
+            "v": "42,54 $",
+            "c": "+1,33 %",
+            "note": "Spot 24.12. nachmittags (Kitco)"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Erdgas TTF",
+            "v": "n. v.",
+            "c": "geschlossen"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "ca. 1,0704",
+            "c": "ca. +0,1 %",
+            "note": "Freitag früh (AP)"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "161,82",
+            "c": "−0,1 %",
+            "note": "Freitag früh, Vortag 161,97 (AP)"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,06",
+            "c": "−0,29 %",
+            "note": "Schluss 24.12."
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "Yuan schwächer",
+            "note": "Reuters via Al Jazeera, wegen des Chipgesetzes"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "49.766 $",
+            "c": "+4,4 % (24 h)",
+            "note": "07:08 Uhr UTC (CoinGecko via MLQ); Angst-und-Gier-Index 15 = „extreme Angst“"
+          }
+        ],
+        "cfNews": [
+          "Rohstoffe ruhen am Feiertag. Gold schloss Heiligabend mit +0,9 % bei rund 3.650 $, Öl blieb schwach, weil Trump vorerst keinen Angriff auf Iran plant und die US-Lagerbestände stiegen.",
+          "Der Yen bleibt mit gut 161 je Dollar sehr schwach, trotz höherer Inflation in Tokio. Bitcoin nähert sich 50.000 $, die Stimmung am Kryptomarkt bleibt aber ängstlich."
+        ],
+        "tomorrow": [
+          "Wochenende. Nächster Handelstag: Montag, 28.12. Xetra und die meisten europäischen Börsen öffnen normal; London bleibt laut Admirals geschlossen (Ersatzfeiertag). Montag ist Picks-Tag in dieser App.",
+          "Montag, 14:30 Uhr MEZ: US-Handelsbilanz (Waren) für November, zuvor −149,7 Mrd. $ (laut Admirals; LiteFinance führt den Termin nicht).",
+          "Über das Wochenende: Unterschrift Trumps unter das Chip-Exportgesetz und mögliche konkrete Gegenmaßnahmen Chinas (z. B. Seltene Erden). Das kann Chipwerte am Montag bewegen.",
+          "Rest der Woche: Di 16 Uhr US-Verbrauchervertrauen; Mi 9 Uhr Inflation Spanien, 20 Uhr Fed-Protokoll; Do 2:30 Uhr China-Einkaufsmanagerindex, 14:30 Uhr US-Arbeitslosenanträge; Xetra am 31.12. geschlossen, Neujahr alle Börsen zu."
+        ],
+        "sources": [
+          {
+            "t": "AP via KSAT: Shares fall in Japan and China after US stocks finish a second straight winning week",
+            "u": "https://www.ksat.com/business/2026/12/25/shares-fall-in-japan-and-china-after-us-stocks-finish-a-second-straight-winning-week/"
+          },
+          {
+            "t": "mlq.ai: Shenzhen falls 1.5% and Nikkei 0.6% as China and Japan trade on Christmas",
+            "u": "https://mlq.ai/news/shenzhen-falls-15-and-nikkei-06-as-china-and-japan-trade-on-christmas/"
+          },
+          {
+            "t": "Kaohoon International: Japan's Nikkei slips as Tokyo inflation accelerates",
+            "u": "https://www.kaohooninternational.com/markets/597173"
+          },
+          {
+            "t": "Portfolio Terminal: Stock Market Close December 24, 2026",
+            "u": "https://portfolio-terminal.com/markets/stock-market-close/december-24-2026"
+          },
+          {
+            "t": "Al Jazeera: China accuses US of 'weaponising' trade as Trump to sign chip export bill",
+            "u": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+          },
+          {
+            "t": "Admirals: EUR/USD Outlook 28–31 December 2026",
+            "u": "https://admiralmarkets.com/analytics/traders-blog/eur-usd-outlook-28-31-december-2026"
+          },
+          {
+            "t": "LiteFinance: Weekly economic calendar 28.12.2026–03.01.2027",
+            "u": "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-28122026-03012027/"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-24",
       "marketUpdate": {
