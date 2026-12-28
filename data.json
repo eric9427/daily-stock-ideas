@@ -1,6 +1,462 @@
 {
-  "updated": "2026-12-25T18:05:00+01:00",
+  "updated": "2026-12-28T18:25:00+01:00",
   "editions": [
+    {
+      "date": "2026-12-28",
+      "marketUpdate": {
+        "summary": "US-Luftangriff auf Kuba und das Chip-Exportgesetz, das ohne Trumps Unterschrift in Kraft tritt, drücken Chipwerte weltweit: KOSPI −2,1 %, Nasdaq am Vormittag −0,7 %, S&P 500 −0,4 %. Der DAX hält sich dagegen mit rund +0,4 % (Rheinmetall, Commerzbank vorn); Gold fällt wegen des starken Dollars unter 3.600 $.",
+        "highlights": [
+          "USA greifen Kuba an: Laut Weißem Haus zerstörte ein Luftschlag am frühen Montag eine Militäranlage und eine Werft im Hafen von Havanna, wo Kuba angeblich Luft- und Seedrohnen baut. Bodentruppen waren nicht beteiligt, weitere Angriffe sind laut Trump nicht geplant, außer Kuba schlägt zurück. Die US-Luftfahrtbehörde FAA sperrte den kubanischen Luftraum für US-Airlines bis 20 Uhr MEZ; American, Delta, United und JetBlue fielen um mehr als 2 %. Frankreichs Präsident Macron verurteilte den Angriff. Am Ölmarkt blieb die Reaktion klein, weil Kuba selbst kaum Öl liefert.",
+          "Chip-Exportgesetz wird Gesetz ohne Unterschrift: Trump will das Gesetz (Export Controls Modernization Act, im Kongress einstimmig) nicht unterschreiben, aber auch kein Veto einlegen. Damit tritt es Anfang Januar automatisch in Kraft; es hält unter anderem das Verbot für Nvidias Blackwell-Chips nach China aufrecht. China warnt erneut vor Gegenmaßnahmen. Folge: Chipwerte fallen breit, Nvidia rund −2 %, Micron −3 %, SK Hynix −2,4 %, ASML −2 %, Infineon −1,4 %; US-Seltene-Erden-Werte steigen dagegen (USA Rare Earth +8 bis +9 %, MP Materials über +4 %), weil Anleger mit chinesischen Exportbeschränkungen rechnen.",
+          "DAX trotzt dem Gegenwind: Der Leitindex lag am Nachmittag bei 26.412 Punkten (+0,4 %), bei Umsätzen rund 30 % unter dem Jahresschnitt. Rheinmetall +3,6 % auf 854 € (keine Firmenmeldung; die Bundesregierung meldete Rüstungsexport-Genehmigungen über 20,7 Mrd. €), Commerzbank +2,3 % (UniCredit hält jetzt über 50 %). Autowerte schwach: VW Vz. −1,3 %, BMW −1,2 %, Mercedes −0,9 %.",
+          "Frühradar (Wiedervorlage Vorwoche): Singulus Technologies (SNG, Deutschland) steigt heute zeitweise um fast 10 % auf rund 52–54 € und liegt damit knapp unter dem Jahreshoch von 54,20 € (9.12.). Eine neue Nachricht gibt es laut wallstreet-online nicht. Auslöser war der SpaceX-Auftrag vom 10.11. (Solarzellen-Fertigungslinie für über 60 Mio. €, mehr als 70 % des erwarteten Jahresumsatzes). Gelaufen: rund +250 % seit dem Tief vom 20.11. (14,95 €), seit Jahresbeginn gut +3.500 %. Marktwert ca. 480 Mio. € (nicht aus Primärquelle bestätigt). Größte Risiken: ein einziger Großkunde, der zugleich Geldgeber ist; mögliche Verwässerung durch eine Wandelanleihe (bis ca. 17 % mehr Aktien); Quartalsverlust im dritten Quartal; CEO-Wechsel zum 1.1. Hochspekulativ. Kein Top Pick: Marktwert unter 2 Mrd. $ und Kurssprünge über 10 % in den letzten Tagen. Wolfspeed (Radar der Vorwoche): kein verlässlicher neuer Stand gefunden."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "US-Militärschlag gegen Kuba: Ursache ist laut Trump ein kubanisches Drohnen- und Raketenprogramm. Wirkung: mehr Vorsicht, stärkerer Dollar, Airlines und Kryptowährungen unter Druck, Volatilitätsindex VIX steigt um rund 9–14 %. Ölangebot kaum betroffen.",
+            "markets": "USA, Airlines, Dollar, Bitcoin, Volatilität"
+          },
+          {
+            "scope": "global",
+            "text": "Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft; China droht mit Gegenmaßnahmen, möglich wären Exportbeschränkungen für Seltene Erden. Wirkung: Halbleiter weltweit schwächer, Rohstoff-Förderer außerhalb Chinas gesucht.",
+            "markets": "Chipwerte USA/Korea/Taiwan/Europa, Seltene Erden, Yuan"
+          },
+          {
+            "scope": "global",
+            "text": "Fed-Zinserhöhung im Januar fast sicher eingepreist (CME FedWatch rund 85 %); die US-Kerninflation (PCE) lag im November bei 3,4 %. Wirkung: zehnjährige US-Rendite bleibt über 5 %, Dollar-Index nahe dem höchsten Stand seit fast zwei Jahren (rund 106,4), Gold und Silber fallen.",
+            "markets": "Anleihen, Dollar, Gold, Wachstumswerte"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Yen auf Fünfmonatstief (rund 162 je Dollar): Der starke Dollar und der Zinsabstand zu den USA drücken die Währung; Marktteilnehmer achten auf mögliche Eingriffe der japanischen Behörden.",
+            "markets": "Japan, Yen, japanische Exporteure"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Jahresendhandel: In Deutschland liegen die Umsätze rund 30 % unter dem 12-Monats-Schnitt, London ist feiertagsbedingt geschlossen. Einzelne Aufträge bewegen die Kurse dadurch stärker als sonst.",
+            "markets": "Europa, Nebenwerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Schlusskurse lagen bei Redaktionsschluss nicht vor. DAX: Stand 15:46 Uhr (finanzen.at); MDAX 13:59 Uhr (wallstreet-online); SMI 12:10 Uhr (finanzen.ch); CAC 40, FTSE MIB, IBEX 35, Stoxx 600 gegen 13:20 Uhr (ProtoThema); EuroStoxx 50 laut Kurszeile finanzen.at ohne Uhrzeit. London geschlossen (Feiertag).",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.411,58",
+                "c": "+0,40 %",
+                "note": "15:46 Uhr, Tageshoch 26.420"
+              },
+              {
+                "n": "MDAX",
+                "v": "31.242,63",
+                "c": "−0,03 %",
+                "note": "13:59 Uhr"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.278",
+                "c": "+0,3 %",
+                "note": "Uhrzeit n. v."
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.382,66",
+                "c": "+0,01 %",
+                "note": "Mittag"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.938",
+                "c": "geschlossen",
+                "note": "Feiertag, Schluss 24.12."
+              },
+              {
+                "n": "SMI",
+                "v": "15.150,64",
+                "c": "+0,4 %",
+                "note": "12:10 Uhr"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "51.286,79",
+                "c": "+0,18 %",
+                "note": "Mittag"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "19.524,40",
+                "c": "−0,04 %",
+                "note": "Mittag"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "658,62",
+                "c": "±0,0 %",
+                "note": "Mittag"
+              }
+            ],
+            "news": [
+              "Rüstung und Banken vorn: Rheinmetall +3,6 %, Renk +2 %, Hensoldt +1,5 %, Commerzbank +2,3 %. Chipwerte hinten: ASML −2 %, Infineon −1,4 %, Nokia −2 %. Energie (TotalEnergies +0,9 %) stützt.",
+              "Prysmian kauft die Glasfasersparte von TKH für 225 Mio. € (Abschluss im ersten Halbjahr 2027). Springer Nature nimmt nach möglichem Cyberangriff Plattformen vom Netz."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände laut AP/Armenpress. CSI 300, Shenzhen und Taiex in den Quellen nicht genannt.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "59.947,27",
+                "c": "−0,49 %"
+              },
+              {
+                "n": "Topix",
+                "v": "3.916,57",
+                "c": "+0,14 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.553,67",
+                "c": "−0,11 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.383,55",
+                "c": "−1,38 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.139,09",
+                "c": "−2,1 %"
+              }
+            ],
+            "news": [
+              "Chipgesetz trifft Korea und Taiwan: Samsung und SK Hynix führen die Verluste in Seoul an, TSMC und Kioxia deutlich schwächer. Analysten erwarten von China eher keine heftige Vergeltung, Seltene-Erden-Beschränkungen bleiben aber ein Risiko.",
+              "Yen fällt auf ein Fünfmonatstief zum Dollar (rund 162,2–162,8)."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand gegen 16:33 Uhr MEZ (10:33 Uhr New York, journalarta); ein Stand von 18 Uhr lag bei Redaktionsschluss nicht vor. Vortagesschluss Do., 24.12.: S&P 500 7.430,93 (+0,71 %), Nasdaq Composite 25.187,15 (+0,63 %), Dow 50.539,15 (+0,86 %).",
+            "indices": [
+              {
+                "n": "S&P 500 (16:33 MEZ)",
+                "v": "7.402,50",
+                "c": "−0,38 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "27.755",
+                "c": "−0,9 %",
+                "note": "Kurszeile finanzen.at, Uhrzeit n. v."
+              },
+              {
+                "n": "Nasdaq Composite (16:33 MEZ)",
+                "v": "25.001,69",
+                "c": "−0,74 %"
+              },
+              {
+                "n": "Dow Jones (16:33 MEZ)",
+                "v": "50.473,21",
+                "c": "−0,13 %"
+              },
+              {
+                "n": "Russell 2000",
+                "v": "2.699,84",
+                "c": "−0,06 %"
+              },
+              {
+                "n": "VIX",
+                "v": "16,11",
+                "c": "+8,7 %"
+              },
+              {
+                "n": "S&P 500 (Schluss 24.12.)",
+                "v": "7.430,93",
+                "c": "+0,71 %"
+              }
+            ],
+            "news": [
+              "Chipwerte belasten: Nvidia rund −2 %, Micron −3 %, AMD, Broadcom und Intel schwächer, IonQ −5 %. Ein Bericht, wonach OpenAI interne Umsatzziele fürs vierte Quartal verfehlt hat, drückt zusätzlich auf KI-Werte.",
+              "Gewinner: Seltene-Erden-Werte (USA Rare Earth +8–9 %, MP Materials über +4 %), Adobe +2 %, IBM +1,6 %, Walmart +1,1 %, CVS +1,4 %. Verlierer: Airlines nach der Kuba-Luftraumsperre."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,26 %",
+              "c": "±0 bp",
+              "note": "09:28 Uhr, ggü. 23.12. (aktiencheck)"
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "US 10J",
+              "v": "5,02–5,03 %",
+              "c": "−1 bp",
+              "note": "Yahoo 15:33 MEZ 5,02 %; journalarta 16:33 MEZ 5,03 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,04 %",
+              "c": "geschlossen",
+              "note": "Feiertag, Stand 24.12."
+            }
+          ],
+          "comment": [
+            "Der Kuba-Angriff löst keine Flucht in Bundesanleihen aus: Der Bund-Future bewegt sich kaum (123,22, −0,04 %), die zehnjährige Rendite bleibt bei 3,26 %. Die EZB-Einlagenrate liegt nach der Dezember-Erhöhung bei 2,75 %.",
+            "US-Renditen leicht tiefer, aber über 5 %: Der Markt rechnet zu rund 85 % mit einer weiteren Fed-Erhöhung am 27.1. (Leitzins aktuell 4,00–4,25 %). Das Fed-Protokoll am Mittwoch, 20 Uhr MEZ, kann diese Erwartung bestätigen oder dämpfen.",
+            "Großes Angebot zum Jahresende: Das US-Finanzministerium versteigert am Montag und Dienstag Papiere über rund 139–183 Mrd. $ (Quellen nennen unterschiedliche Summen, überwiegend kurze Laufzeiten). Schwache Nachfrage würde die kurzen Renditen treiben.",
+            "Kurven- und Spread-Daten (2J, 30J, BTP–Bund, JGB) lagen in den gelesenen Quellen heute nicht vor; im dünnen Feiertagshandel sind Tagesbewegungen ohnehin wenig aussagekräftig."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "88,56 $",
+            "c": "+0,3 %",
+            "note": "wallstreet-online; Kitco nennt 90,85 $ (anderer Kontraktmonat)"
+          },
+          {
+            "n": "WTI",
+            "v": "79,56 $",
+            "c": "−1,7 %",
+            "note": "16:33 MEZ, journalarta; früh noch ca. 81 $"
+          },
+          {
+            "n": "Gold",
+            "v": "3.586,40 $",
+            "c": "−1,36 %",
+            "note": "14:31 MEZ, Kitco"
+          },
+          {
+            "n": "Silber",
+            "v": "41,53 $",
+            "c": "−2,27 %",
+            "note": "Kitco"
+          },
+          {
+            "n": "Kupfer",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Erdgas",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0678",
+            "c": "−0,25 %"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "162,24",
+            "c": "+0,3 %"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9241",
+            "c": "−0,4 %"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,42",
+            "c": "+0,34 %"
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "48.738 $",
+            "c": "−1,0 %",
+            "note": "16:33 MEZ; früh zeitweise −2,7 bis −3,6 %"
+          }
+        ],
+        "cfNews": [
+          "Gold fällt unter 3.600 $, Silber über 2 %: Der Dollar ist so stark wie seit fast zwei Jahren nicht, und eine weitere Fed-Erhöhung gilt als sicher. Der Kuba-Angriff bringt keinen Krisenaufschlag.",
+          "Öl ohne klare Richtung (Quellen widersprüchlich): Kuba ist selbst Ölimporteur, deshalb kein Angebotsrisiko. Der Yen bleibt schwach, der Euro gibt leicht nach."
+        ],
+        "tomorrow": [
+          "Dienstag, 29.12.: US-Hauspreise (FHFA und S&P Case-Shiller, 15 Uhr MEZ) und US-Verbrauchervertrauen (Conference Board, 16 Uhr MEZ). Weitere Auktionen von US-Staatsanleihen.",
+          "Politik: mögliche Antwort Kubas und konkrete Gegenmaßnahmen Chinas auf das Chipgesetz (z. B. Seltene Erden). Beides kann Chip-, Rüstungs- und Rohstoffwerte bewegen.",
+          "Mittwoch, 30.12.: letzter Xetra-Handelstag des Jahres (verkürzt bis 14 Uhr), 20 Uhr MEZ Protokoll der Fed-Sitzung vom Dezember.",
+          "Donnerstag, 31.12.: 2:30 Uhr MEZ China-Einkaufsmanagerindex, 14:30 Uhr US-Arbeitslosenanträge; Xetra geschlossen. Neujahr alle Börsen zu. Kaum Unternehmenszahlen bis zum 5.1."
+        ],
+        "sources": [
+          {
+            "t": "Yahoo Finance: Stock market today 28.12. (Kuba-Angriff)",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+          },
+          {
+            "t": "Yahoo Finance Live (Vorbörse 28.12.)",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-122857576.html"
+          },
+          {
+            "t": "journalarta: Nasdaq slips 0.7% on chip curbs, Cuba strike",
+            "u": "https://journalarta.com/en/2026/12/28/stock-market-today-nasdaq-and-sp-500-slip-on-china-chip-curbs-and-cuba-strike/"
+          },
+          {
+            "t": "AP via KSAT: World shares mixed after US strikes on Cuba",
+            "u": "https://www.ksat.com/business/2026/12/28/asian-shares-and-us-futures-slip-while-oil-prices-rise-as-a-tumultuous-year-winds-down/"
+          },
+          {
+            "t": "AFP via Yahoo: Asian stocks sink as Trump allows chip bill",
+            "u": "https://finance.yahoo.com/markets/world-indices/articles/asian-stocks-sink-trump-allow-024553679.html"
+          },
+          {
+            "t": "Armenpress: Asian Stocks 28-12-26",
+            "u": "https://armenpress.am/en/article/1269469"
+          },
+          {
+            "t": "Kitco: Gold falls below $3,590",
+            "u": "https://www.kitco.com/news/article/2026-12-28/gold-falls-below-3590-silver-sheds-over-2-us-dollar-strengthens-following"
+          },
+          {
+            "t": "TipRanks: Stock Market Today, Dec. 28",
+            "u": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins"
+          },
+          {
+            "t": "ProtoThema: European markets on edge after US attack on Cuba",
+            "u": "https://en.protothema.gr/2026/12/28/european-markets-on-edge-after-us-attack-on-cuba-us-futures-under-pressure-oil-prices-fluctuate/"
+          },
+          {
+            "t": "Business Recorder/Reuters: European shares muted",
+            "u": "https://www.brecorder.com/news/40455634/european-shares-muted-as-energy-gains-offset-tech-losses"
+          },
+          {
+            "t": "finanzen.at: DAX am Nachmittag stärker",
+            "u": "https://www.finanzen.at/nachrichten/aktien/gute-stimmung-in-frankfurt-dax-am-nachmittag-starker-1036854330"
+          },
+          {
+            "t": "wallstreet-online: Börsen-Update Europa 28.12.",
+            "u": "https://www.wallstreet-online.de/nachricht/21893793-boersen-update-boersen-update-europa-28-12-se-30-schwach-0-42"
+          },
+          {
+            "t": "finanzen.ch: Pluszeichen im DAX",
+            "u": "https://www.finanzen.ch/nachrichten/aktien/pluszeichen-in-frankfurt-pluszeichen-im-dax-1036854166"
+          },
+          {
+            "t": "aktiencheck: DAX-Analyse am Morgen 28.12.",
+            "u": "https://aktiencheck.de/artikel/dax-analyse-am-morgen-2026-12-28"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – Kuba-Schlag lässt Anleger kalt",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-kuba-schlag-laesst-anleger-kalt-warum-der-bund-future-kaum-zuckt"
+          },
+          {
+            "t": "wallstreet-online: Singulus Kurssprung 28.12.",
+            "u": "https://www.wallstreet-online.de/nachricht/21892578-kurssprung-singulus-technologies-kurssprung-fuehrt-dicht-ans-jahreshoch"
+          },
+          {
+            "t": "aktiencheck: Was treibt Singulus und Almonty an?",
+            "u": "https://aktiencheck.de/artikel/nebenwerte-singulus-almonty-kurstreiber-dezember-2026"
+          }
+        ]
+      },
+      "weeklyPicks": true,
+      "ideas": [],
+      "noIdeasNote": "Diese Woche schafft kein Pick die Hürde, zum siebten Mal in Folge. Gesammelt wurden 14 Kandidaten aus der Vorwoche (21.–24.12.) und von heute: Insiderkäufe (Golar LNG, Microchip, Nordic American Tankers, Atlassian, Kodiak Sciences), Analysten-Hochstufungen (Dollar General, Hartford, CubeSmart, Invitation Homes), Rheinmetall nach der Erholung, Gold, US-Seltene-Erden-Werte (USA Rare Earth, MP Materials) nach dem Chipgesetz sowie der Frühradar-Wert Singulus. Viele scheitern früh: Marktwert unter 2 Mrd. $ (Singulus, Nordic American Tankers), Kurssprünge über 10 % (Singulus) oder offene binäre Ereignisse (Seltene Erden: hängt an einer möglichen chinesischen Exportsperre; Kodiak: Biotech mit offenen Studien). Atlassians CEO kauft nach festem Plan, das ist kein echtes Signal. Bei den übrigen fehlte die Prüfung zentraler Zahlen (Free Cashflow, Schulden, Gewinnschätzungen) aus Primärquellen – Unternehmensberichte und Agenturen waren zwischen den Feiertagen nicht abrufbar. Das Umfeld spricht ebenfalls für Geduld: neuer geopolitischer Konflikt (Kuba), Chipgesetz mit möglicher Vergeltung Chinas, US-Rendite über 5 % und eine erwartete Fed-Erhöhung im Januar. Lieber keine Idee als eine schwache.",
+      "notPicked": [
+        "Golar LNG (GLNG, LNG-Infrastruktur, Bermuda/USA): Stufe 2, Daten nicht verifiziert. Direktor Tor Olav Trøim kaufte am 22.12. 100.000 Aktien zu 45,22 $ (4,5 Mio. $), CEO Karl Fredrik Staubo 15.000 Aktien zu 45,00 $. Ein starkes Signal, aber Schulden im Verhältnis zum Betriebsgewinn und Free Cashflow (bei schwimmenden Verflüssigungsanlagen meist stark schwankend) konnten wir nicht aus dem Geschäftsbericht prüfen. Nach Prüfung neu bewerten.",
+        "Microchip Technology (MCHP, Halbleiter, USA): Stufe 2/5. CEO Steve Sanghi kaufte am 18.12. rund 31.000 Aktien zu ca. 63,7 $ (ca. 2 Mio. $). Aber: Das Chip-Exportgesetz und mögliche Gegenmaßnahmen Chinas sind ein offenes Ereignis für die ganze Branche, und die Watchlist ist mit TTMI, SANM und NVDA schon stark im Chip-/KI-Hardware-Thema. Ein weiterer Chipwert würde das Klumpenrisiko erhöhen.",
+        "Dollar General (DG, Discounter, USA): Stufe 2, Daten nicht verifiziert. Stifel stufte am 21.12. auf Kaufen hoch (Kursziel 170 $ statt 145 $), weil auch Kunden mit höherem Einkommen sparen. Die Aktie fiel an dem Tag trotzdem um 1,6 %. Aktueller Kurs, Verschuldung (inkl. Mietverpflichtungen) und Gewinnrevisionen nicht aus Primärquelle geprüft.",
+        "Rheinmetall (RHM, Rüstung, Deutschland): Stufe 3, Momentum weiter unter 10 Punkten. Heute +3,6 % auf 854 € und damit rund 8 % über dem Stand von vor einer Woche, aber seit Jahresbeginn immer noch etwa −45 % (eigene Rechnung aus den Ständen der Vorwoche). Ein konkreter neuer Auslöser fehlt: Die heutigen Exportgenehmigungen der Bundesregierung (20,7 Mrd. €) sind laut aktiencheck kein belegter Kurstreiber.",
+        "Gold (Edelmetall, z. B. über ein ETC): Stufe 3, Trend und Katalysator negativ. Gold fällt heute um 1,4 % auf rund 3.586 $, obwohl es einen neuen militärischen Konflikt gibt. Der starke Dollar (höchster Stand seit fast zwei Jahren) und die erwartete Fed-Erhöhung wiegen schwerer. Erst wenn die Fed signalisiert, dass der Zinsgipfel erreicht ist, wird es interessant."
+      ],
+      "trackRecord": {
+        "summary": "2 von 8 Picks liegen vor dem S&P 500 (Trefferquote 25 %, Vorwoche 38 %): Reddit und EMCOR; CVS liegt genau gleichauf. Durchschnitt seit Aufnahme ca. −6,4 %, relativ zum S&P 500 ca. −2,5 Prozentpunkte (Vorwoche −6,5 % bzw. −2,0 pp). Ehrlich: Die Bilanz bleibt negativ, getragen fast allein von Reddit; die KI-Hardware-Werte (NVDA, TTMI, SANM) und Gartner liegen klar zurück. Basis: NVDA Schluss 24.12. 141,83 $ (journalarta/fourweekmba) mit S&P 500 Schluss 24.12. 7.430,93; CVS 80,43 $ am 28.12. gegen 15:40 MEZ (journalarta-Schlagzeile) mit S&P 500 ca. 7.402,50. Für TTMI, EME, RDDT, IT, SANM und FUN fand sich kein neuer verlässlicher Kurs; dort gelten die Werte der Vorwoche (11.–18.12.). Laut TIKR stieg Reddit in der Woche bis 23.12. um weitere 18 %, ein genauer Kurs fehlt. S&P-Stände der Aufnahmetage wie in den Vorwochen (zurückgerechnet).",
+        "rows": [
+          {
+            "n": "TTMI (TTM Technologies), seit 02.11.",
+            "v": "−12,8 %",
+            "c": "−8,3 pp",
+            "note": "Kurs vom 17.12. (74,09 $), kein neuer verlässlicher Kurs. Status: beobachten."
+          },
+          {
+            "n": "EME (EMCOR Group), seit 02.11.",
+            "v": "−0,3 %",
+            "c": "+2,9 pp",
+            "note": "Kurs vom 18.12. (687,22 $), kein neuer verlässlicher Kurs. Status: beobachten."
+          },
+          {
+            "n": "RDDT (Reddit), seit 03.11.",
+            "v": "+15,3 %",
+            "c": "+18,9 pp",
+            "note": "Kurs vom 18.12. (107,84 $); laut TIKR bis 23.12. weitere +18 % in einer Woche (genauer Kurs n. v., tatsächliche Performance also höher). Status: beobachten."
+          },
+          {
+            "n": "IT (Gartner), seit 04.11.",
+            "v": "−14,1 %",
+            "c": "−9,0 pp",
+            "note": "Kurs vom 18.12. (174,40 $), kein neuer verlässlicher Kurs. Status: beobachten."
+          },
+          {
+            "n": "CVS (CVS Health), seit 05.11.",
+            "v": "+0,7 %",
+            "c": "±0,0 pp",
+            "note": "S&P 500 +0,7 %. 80,43 $ am 28.12. (+1,4 %, Handelsverlauf). Status: intakt."
+          },
+          {
+            "n": "SANM (Sanmina), seit 10.11.",
+            "v": "−11,2 %",
+            "c": "−5,1 pp",
+            "note": "Kurs vom 11.12. (159,02 $), kein neuer verlässlicher Kurs. Status: beobachten."
+          },
+          {
+            "n": "NVDA (NVIDIA), seit 11.11.",
+            "v": "−16,0 %",
+            "c": "−13,6 pp",
+            "note": "S&P 500 −2,4 %. Schluss 24.12. 141,83 $; heute rund −2 % (Chipgesetz). Status: gebrochen."
+          },
+          {
+            "n": "FUN (Six Flags), seit 12.11.",
+            "v": "−12,4 %",
+            "c": "−6,0 pp",
+            "note": "Kurs vom 14.12. (ca. 9,77 $, nicht bestätigt), kein neuer verlässlicher Kurs. Status: beobachten."
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-25",
       "marketUpdate": {
@@ -13471,7 +13927,7 @@
       "fvLow": 120,
       "fvHigh": 135,
       "status": "beobachten",
-      "note": "Schluss 17.12. 74,09 $ (financialcontent), ca. +21 % in einer Woche dank der Chip-Rally, aber weiter −13 % seit Aufnahme. Freitagskurs nicht gefunden. Keine neue Firmenmeldung. Hängt voll am AI-Hardware-Sentiment."
+      "note": "28.12.: kein neuer verlässlicher Kurs gefunden, Stand unverändert. Schluss 17.12. 74,09 $ (financialcontent), ca. +21 % in einer Woche dank der Chip-Rally, aber weiter −13 % seit Aufnahme. Freitagskurs nicht gefunden. Keine neue Firmenmeldung. Hängt voll am AI-Hardware-Sentiment. Das Chipgesetz belastet heute KI-Hardware-Werte allgemein."
     },
     {
       "ticker": "EME",
@@ -13484,7 +13940,7 @@
       "fvLow": 830,
       "fvHigh": 900,
       "status": "beobachten",
-      "note": "Schluss 18.12. 687,22 $ (stockanalysis), praktisch auf Aufnahmekurs und knapp 3 Prozentpunkte vor dem S&P 500; am 21.12. vormittags ca. 685 $. Keine Firmenmeldung vom 14.–21.12. Risiko bleibt der schuldenfinanzierte KI-Rechenzentrums-Ausbau."
+      "note": "28.12.: kein neuer verlässlicher Kurs gefunden, Stand unverändert. Schluss 18.12. 687,22 $ (stockanalysis), praktisch auf Aufnahmekurs und knapp 3 Prozentpunkte vor dem S&P 500; am 21.12. vormittags ca. 685 $. Keine Firmenmeldung vom 14.–21.12. Risiko bleibt der schuldenfinanzierte KI-Rechenzentrums-Ausbau."
     },
     {
       "ticker": "RDDT",
@@ -13497,7 +13953,7 @@
       "fvLow": 120,
       "fvHigh": 140,
       "status": "beobachten",
-      "note": "Schluss 18.12. 107,84 $ (Yahoo), +8,2 % am Freitag; am 21.12. gegen 17:50 MEZ ca. 111,47 $ (+3,4 %). Grund laut TradingKey: Die Verhandlungen über den KI-Datenlizenzvertrag mit Google laufen in einer letzten 120-Tage-Frist, bestehende Zahlungen bleiben so lange erhalten. Bester Watchlist-Wert (+15 % seit Aufnahme). Status bleibt „beobachten“, bis der Google-Vertrag verlängert ist."
+      "note": "Kein genauer neuer Kurs gefunden (letzter bestätigter Stand 107,84 $ vom 18.12.). Laut TIKR (24.12.) +18 % in einer Woche und +30 % in einem Monat, aber −50 % seit Jahresbeginn; Truist senkte das Kursziel am 21.12. auf 174 $ (weiter Kaufen), Citi und B. Riley bestätigen Kaufen. Rückläufige US-Tagesnutzer (−2 % auf 50,7 Mio.) sind ein Warnsignal. Status „beobachten“, bis der Google-Datenvertrag verlängert ist."
     },
     {
       "ticker": "IT",
@@ -13510,20 +13966,20 @@
       "fvLow": 245,
       "fvHigh": 275,
       "status": "beobachten",
-      "note": "Schluss 18.12. 174,40 $ (+3,1 %, massive.com), −14 % seit Aufnahme. Keine Firmenmeldung vom 14.–21.12.; EVP Scott Hensel geht zum 31.12. (Meldung vom 7.12.). KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
+      "note": "28.12.: kein neuer verlässlicher Kurs gefunden, Stand unverändert. Schluss 18.12. 174,40 $ (+3,1 %, massive.com), −14 % seit Aufnahme. Keine Firmenmeldung vom 14.–21.12.; EVP Scott Hensel geht zum 31.12. (Meldung vom 7.12.). KI-Disruptionssorge bei Beratung/Research bleibt das Hauptrisiko."
     },
     {
       "ticker": "CVS",
       "name": "CVS Health",
       "added": "2026-11-05",
       "priceAdded": 79.9,
-      "lastPrice": 79.86,
-      "lastDate": "2026-12-14",
+      "lastPrice": 80.43,
+      "lastDate": "2026-12-28",
       "currency": "USD",
       "fvLow": 95,
       "fvHigh": 110,
       "status": "intakt",
-      "note": "Kein neuer verlässlicher Kurs gefunden (letzter Stand 79,86 $ vom 14.12.; ein Artikel nennt undatiert 77,87 $ und −12,9 % in einem Monat). Omnicare, die verkaufte Pflegeheim-Apothekensparte, hat am 18.12. eine Interims-Chefin ernannt. Aufspaltungspläne unverändert. Kurs nächste Woche zwingend prüfen."
+      "note": "80,43 $ am 28.12. gegen 15:40 MEZ (+1,4 %, journalarta-Schlagzeile: Medicare weitet die Vergütung von Apotheker-Leistungen aus). Damit leicht über Aufnahmekurs und gleichauf mit dem S&P 500. Aufspaltungspläne unverändert, Kill-Bedingung nicht eingetreten."
     },
     {
       "ticker": "SANM",
@@ -13536,20 +13992,20 @@
       "fvLow": 200,
       "fvHigh": 230,
       "status": "beobachten",
-      "note": "Kein neuer verlässlicher Kurs gefunden (letzter Stand 159,02 $ vom 11.12.). Keine Firmenmeldung vom 14.–21.12. gefunden. AI-Hardware-Klumpen; dürfte von der Chip-Rally der Vorwoche profitiert haben (nicht belegt)."
+      "note": "28.12.: kein neuer verlässlicher Kurs gefunden, Stand unverändert. Kein neuer verlässlicher Kurs gefunden (letzter Stand 159,02 $ vom 11.12.). Keine Firmenmeldung vom 14.–21.12. gefunden. AI-Hardware-Klumpen; dürfte von der Chip-Rally der Vorwoche profitiert haben (nicht belegt). Das Chipgesetz belastet heute KI-Hardware-Werte allgemein."
     },
     {
       "ticker": "NVDA",
       "name": "NVIDIA",
       "added": "2026-11-11",
       "priceAdded": 168.8,
-      "lastPrice": 141.22,
-      "lastDate": "2026-12-18",
+      "lastPrice": 141.83,
+      "lastDate": "2026-12-24",
       "currency": "USD",
       "fvLow": 240,
       "fvHigh": 270,
       "status": "gebrochen",
-      "note": "Schluss 18.12. 141,22 $ (+2,5 %), nach +11,8 % am 17.12.; am 21.12. gut +1 %. Der Senat hat schärfere Exportkontrollen für KI-Chips beschlossen, das Repräsentantenhaus soll folgen. Mehrere Kanzleien werben Kläger für Sammelklagen an. Status bleibt „gebrochen“ (offene Untersuchungen)."
+      "note": "Schluss 24.12. 141,83 $ (+0,7 %), am 28.12. rund −2 %. Das Chip-Exportgesetz tritt ohne Trumps Unterschrift in Kraft (Blackwell-Verbot für China bleibt), China droht mit Gegenmaßnahmen. S&P Global senkte Nvidias Bonitätsnote auf AA- (Governance, interne Kontrollen); Untersuchungen wegen möglicher Exportverstöße laufen weiter. Status bleibt „gebrochen“."
     },
     {
       "ticker": "FUN",
@@ -13562,7 +14018,7 @@
       "fvLow": 14,
       "fvHigh": 20,
       "status": "beobachten",
-      "note": "Kein neuer verlässlicher Kurs gefunden (zuletzt ca. 9,77 $ am 14.12., nicht bestätigt). Direktor Rehan Jaffer kaufte am 1.–3.12. rund 345.000 Aktien für ca. 4,1 Mio. $ (11,78–12,05 $), nach 375.000 Aktien Ende November. Gegenwind: Besucherzahlen im dritten Quartal −13,8 %, JPMorgan-Kursziel 12 $ (von 22 $). Marktwert unter 2 Mrd. $ verletzt die neuen Regeln."
+      "note": "28.12.: kein neuer verlässlicher Kurs gefunden, Stand unverändert. Kein neuer verlässlicher Kurs gefunden (zuletzt ca. 9,77 $ am 14.12., nicht bestätigt). Direktor Rehan Jaffer kaufte am 1.–3.12. rund 345.000 Aktien für ca. 4,1 Mio. $ (11,78–12,05 $), nach 375.000 Aktien Ende November. Gegenwind: Besucherzahlen im dritten Quartal −13,8 %, JPMorgan-Kursziel 12 $ (von 22 $). Marktwert unter 2 Mrd. $ verletzt die neuen Regeln."
     }
   ]
 }
