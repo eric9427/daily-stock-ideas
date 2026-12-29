@@ -1,6 +1,436 @@
 {
-  "updated": "2026-12-28T18:25:00+01:00",
+  "updated": "2026-12-29T18:00:31+01:00",
   "editions": [
+    {
+      "date": "2026-12-29",
+      "marketUpdate": {
+        "summary": "Ruhiger Jahresendhandel mit steigenden Zinsen: Der DAX tritt nach sechs Gewinntagen auf der Stelle (rund 26.460, ±0 %), die Wall Street liegt am Vormittag leicht im Minus (S&P 500 −0,3 %). Die zehnjährige Bundrendite springt auf 3,32 %, die US-Rendite steigt zeitweise über 5,1 %; Seltene-Erden-Werte und Ölaktien sind gefragt, Airlines und Chipwerte schwach.",
+        "highlights": [
+          "Kuba bricht die diplomatischen Beziehungen zu den USA ab: Nach dem US-Luftschlag vom Montag tagt heute um 16 Uhr MEZ der UN-Sicherheitsrat. Eine militärische Antwort Kubas gibt es bisher nicht; Asiens Börsen erholten sich deshalb (Nikkei +1,4 %, KOSPI +1,9 %). Die EU-Luftsicherheitsbehörde EASA rät bis 4. Januar, den Luftraum um Havanna zu meiden: IAG −1,9 %, Air France-KLM −1,5 %, Lufthansa −0,8 % (dort lehnte zudem die Kabinengewerkschaft UFO den Tarifkompromiss ab). In den USA verlängerte die FAA das Kuba-Flugverbot bis 20 Uhr MEZ.",
+          "Seltene Erden statt Chips: Das Chip-Exportgesetz tritt laut AP am Freitag ohne Trumps Unterschrift in Kraft. Anleger rechnen mit chinesischen Gegenmaßnahmen bei Seltenen Erden: Critical Metals +22 % (zeitweise +29 %), USA Rare Earth +6,5 %, MP Materials +2,6 %. Chipwerte fallen dagegen weiter (Micron −1,9 %, Chip-ETF SMH −0,9 %). Alphabet −1,7 %: Google meldete der Börsenaufsicht, dass ein Angreifer an Weihnachten Code von zwei KI-Modellen aus einer Testumgebung kopiert hat; Kundendaten seien nicht betroffen. IonQ +11,6 %, weil die Aktie am 4.1. in den S&P MidCap 400 aufrückt.",
+          "Zinsen ziehen an: Die zehnjährige Bundrendite steigt um 6 Basispunkte auf 3,32 % (höchster Stand seit Anfang Dezember), die US-Rendite erreicht zeitweise 5,105 %. Ein klarer Auslöser fehlt; genannt werden höhere US-Renditen nach schwachen Auktionen am Montag, der Ölpreis und die erwartete Fed-Zinserhöhung im Januar (CME FedWatch rund 82–83 %). Der Yen fällt auf 162,8 je Dollar, den schwächsten Stand seit Juli.",
+          "Frühradar (Wiedervorlage): Singulus Technologies (SNG, Deutschland) steigt auf Tradegate um 9,3 % auf 58,60 € (17:58 Uhr) und damit über das bisherige Jahreshoch von 54,20 €. Eine neue Firmenmeldung gibt es nicht; es sind Jahresend-Käufe. Auslöser bleibt der SpaceX-Auftrag vom 10.11. (über 60 Mio. € bei rund 48 Mio. € Umsatz 2025). Gelaufen: fast +300 % seit dem Tief vom 20.11. (14,95 €), seit Jahresbeginn ein Vielfaches (gut +3.500 % laut Vortagesstand). Marktwert laut Finanznachrichten über 400 Mio. € (eher rund 500 Mio. € beim heutigen Kurs, nicht aus Primärquelle). Größte Risiken: negatives Eigenkapital laut Finanznachrichten, SpaceX ist zugleich Kunde und Geldgeber (rund 52 Mio. € Kredit, Option auf ca. 17 % der Aktien = Verwässerung), Verlust im dritten Quartal, CEO-Wechsel am 1.1. Kritische Stimmen raten zu Gewinnmitnahmen, die Deutsche Bank nennt ein Kursziel von 82 €. Hochspekulativ. Kein Top Pick: Marktwert unter 2 Mrd. $ und Tagessprünge um 10 %."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "US-Militärschlag gegen Kuba, Kuba bricht die Beziehungen ab, UN-Sicherheitsrat tagt. Ursache: angebliches kubanisches Drohnenprogramm. Wirkung: Luftraumsperren treffen Airlines und Kreuzfahrtwerte; da es keine Gegenreaktion Kubas gab, beruhigten sich Asien und Europa.",
+            "markets": "Airlines, Kreuzfahrt, Dollar, Volatilität"
+          },
+          {
+            "scope": "global",
+            "text": "Chip-Exportgesetz tritt am Freitag in Kraft, China droht mit Gegenmaßnahmen. Wirkung: Chipwerte unter Druck; Förderer Seltener Erden außerhalb Chinas steigen, weil sie von Exportbeschränkungen Chinas profitieren würden.",
+            "markets": "Chipwerte USA/Europa/Asien, Seltene Erden, Yuan"
+          },
+          {
+            "scope": "global",
+            "text": "Steigende Anleiherenditen: Schwache US-Auktionen am Montag, eine erwartete Fed-Zinserhöhung im Januar und der hohe Ölpreis heben die Renditen. Wirkung: Bund 10J +6 bp, US 10J über 5 %, Dollar fest, Gold kommt kaum vom Fleck.",
+            "markets": "Anleihen, Dollar, Gold, Wachstumswerte"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Neue Angriffe auf Schiffe in der Straße von Hormus halten den Ölpreis nahe 90 $ (Brent). Wirkung: Ölkonzerne in Europa vorn (BP +1,8 %, Shell +1,1 %, Eni +1,1 %).",
+            "markets": "Energiewerte, Öl"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Yen schwächster Stand seit Juli (162,8 je Dollar), weil der Zinsabstand zu den USA groß bleibt. Händler sprechen über mögliche Eingriffe der japanischen Behörden.",
+            "markets": "Japan, Yen, japanische Exporteure"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Jahresendhandel: Xetra handelt morgen nur bis 14 Uhr und ist Silvester zu. Wenig Umsatz, Kursbewegungen einzelner Werte fallen dadurch stärker aus.",
+            "markets": "Europa, Nebenwerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Schlusskurse lagen bei Redaktionsschluss nicht vor. DAX: Stand 14:44 Uhr (klamm.de); MDAX 14:44 Uhr (klamm.de); übrige Indizes 12:15 Uhr (mlq.ai, Yahoo-Daten).",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.463",
+                "c": "+0,03 %",
+                "note": "14:44 Uhr, Tageshoch 26.537, Vortag 26.454,58"
+              },
+              {
+                "n": "MDAX",
+                "v": "31.420",
+                "c": "+0,3 %",
+                "note": "14:44 Uhr"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.291,92",
+                "c": "+0,02 %",
+                "note": "12:15 Uhr"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.394,74",
+                "c": "−0,08 %",
+                "note": "12:15 Uhr"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.943,76",
+                "c": "+0,05 %",
+                "note": "12:15 Uhr, erster Handelstag nach Weihnachten"
+              },
+              {
+                "n": "SMI",
+                "v": "15.102,07",
+                "c": "−0,43 %",
+                "note": "12:15 Uhr"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "51.400,99",
+                "c": "+0,01 %",
+                "note": "12:15 Uhr"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "19.530,80",
+                "c": "−0,03 %",
+                "note": "12:15 Uhr"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "661,35",
+                "c": "−0,03 %",
+                "note": "12:15 Uhr, nahe Rekordhoch"
+              }
+            ],
+            "news": [
+              "Rüstung und Energie vorn: Rheinmetall rund +1,7 % (865 €), Siemens Energy/Omterra +1,5 %, Renk +1,3 bis +2,2 %; Secunet (SDAX) +4,9 % wegen anhaltender Cyberangriffe. Verlierer: Bayer −1 % (Kläger gehen gegen den US-Glyphosat-Vergleich in Berufung), Merck KGaA −0,9 %, Beiersdorf −0,8 %, DHL −0,8 %.",
+              "Commerzbank: Der Aufsichtsrat lehnt den UniCredit-Antrag ab, 9 von 20 Aufsichtsräten auszutauschen; die Aktionäre entscheiden am 4. Februar. Italiens Senat verabschiedet den Haushalt 2027 (Defizit 3,4 %)."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Schlussstände laut AP (via Profile News) und Kitco. CSI 300, Taiex, ASX 200 und Sensex in den gelesenen Quellen nicht mit Stand genannt (laut mlq-Schlagzeile Taiex +2,4 %).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "60.755,81",
+                "c": "+1,4 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.562,50",
+                "c": "+0,3 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.496,09",
+                "c": "+0,5 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.238,44",
+                "c": "+1,9 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "n. v.",
+                "c": "+2,4 %",
+                "note": "nur Schlagzeile (mlq.ai)"
+              }
+            ],
+            "news": [
+              "Erholung der Chipwerte in Asien nach dem Rückgang am Montag. Anleger gehen davon aus, dass der US-Einsatz gegen Kuba nicht zu einem größeren Konflikt wird."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstand 11:03 Uhr New York (17:03 MEZ), laut StockTitan in Prozent gegenüber Montag; Indexstände daraus berechnet bzw. Eröffnung 9:36 Uhr (FXBrokerTrust). Vortagesschluss laut Zacks.",
+            "indices": [
+              {
+                "n": "S&P 500 (17:03 MEZ)",
+                "v": "ca. 7.396",
+                "c": "−0,31 %"
+              },
+              {
+                "n": "Nasdaq 100 (15:36 MEZ)",
+                "v": "27.922,36",
+                "c": "−0,01 %",
+                "note": "Eröffnung; späterer Stand n. v."
+              },
+              {
+                "n": "Nasdaq Composite (17:03 MEZ)",
+                "v": "n. v.",
+                "c": "−0,24 %"
+              },
+              {
+                "n": "Dow Jones (17:03 MEZ)",
+                "v": "n. v.",
+                "c": "−0,16 %"
+              },
+              {
+                "n": "S&P 500 (Schluss 28.12.)",
+                "v": "7.418,97",
+                "c": "−0,2 %"
+              },
+              {
+                "n": "Nasdaq Composite (Schluss 28.12.)",
+                "v": "25.090,63",
+                "c": "−0,4 %"
+              },
+              {
+                "n": "Dow Jones (Schluss 28.12.)",
+                "v": "50.481,92",
+                "c": "−0,1 %"
+              },
+              {
+                "n": "VIX (Schluss 28.12.)",
+                "v": "15,43",
+                "c": "+4,1 %"
+              }
+            ],
+            "news": [
+              "Seltene-Erden-Werte und Quantencomputer gefragt (Critical Metals +22 %, IonQ +11,6 %, Rigetti +6,7 % nach Abnahme eines Systems durch Indiens C-DAC), Chipwerte und Alphabet schwach. Reise- und Kreuzfahrtwerte bleiben wegen Kuba unter Druck (Norwegian Cruise −2 %).",
+              "Heute um 19 Uhr MEZ: Auktion siebenjähriger Staatsanleihen über 44 Mrd. $; Ergebnis lag bei Redaktionsschluss nicht vor."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "3,12 %",
+              "c": "n. v.",
+              "note": "29.12. vormittags (aktiencheck/Trading Economics)"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,32 %",
+              "c": "+6 bp",
+              "note": "10:15 Uhr, höchster Stand seit Anfang Dezember"
+            },
+            {
+              "n": "US 2J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Montags-Auktion schwach (höhere Rendite als erwartet)"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,06 %",
+              "c": "+2 bp",
+              "note": "17:03 MEZ; Vortag 5,036 %, Tageshoch 5,105 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,46 %",
+              "c": "+2 bp",
+              "note": "14:31 MEZ; Vortag 5,438 %"
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund 10J)",
+              "v": "ca. 107 bp",
+              "c": "+1 bp",
+              "note": "14:27 Uhr, Veränderung ggü. 23.12. (106 bp)"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "in den Quellen kein Wert"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "in den Quellen kein Wert; Schluss 24.12. 5,04 %"
+            }
+          ],
+          "comment": [
+            "Die Renditen steigen auf beiden Seiten des Atlantiks. Bund-Future −0,4 % auf 122,65. Die Kurve bleibt steil: zehnjährige Bunde (3,32 %) rentieren rund 0,2 Prozentpunkte über zweijährigen (3,12 %).",
+            "Notenbanken: Die EZB hat den Einlagesatz am 23.12. zum dritten Mal 2026 auf 2,75 % erhöht; eine weitere Erhöhung im März ist laut Trading Economics (Stand 23.12.) zu rund 60 % eingepreist, zuletzt etwas weniger. Die Fed hat im Dezember auf 4,00–4,25 % angehoben; für Januar erwartet der Markt zu gut 80 % eine weitere Erhöhung.",
+            "Auktionen: Montag schwache Nachfrage bei 2- und 5-jährigen US-Anleihen, heute 19 Uhr MEZ 7-jährige über 44 Mrd. $. Morgen 20 Uhr MEZ das Fed-Protokoll, das zeigt, wie viele Fed-Mitglieder weitere Erhöhungen wollen.",
+            "Italien: Der Haushalt 2027 ist durch den Senat; der Spread bleibt mit rund 107 bp ruhig."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent",
+            "v": "ca. 88,3–91,2 $",
+            "c": "−0,3 % bis +1,1 %",
+            "note": "Quellen widersprüchlich: AP 88,34 $ (+0,4 %), Reuters früh 91,18 $ (+1,1 %), Reuters 14:20 MEZ 89,92 $ (−0,3 %)"
+          },
+          {
+            "n": "WTI",
+            "v": "79,84 $",
+            "c": "−0,1 %",
+            "note": "14:21 MEZ, Februar-Kontrakt"
+          },
+          {
+            "n": "Gold",
+            "v": "3.598,30 $",
+            "c": "+0,15 %",
+            "note": "Spot 14:50 MEZ (Kitco); 2026 bisher über −16 %"
+          },
+          {
+            "n": "Silber",
+            "v": "42,16 $",
+            "c": "+0,9 %",
+            "note": "Spot 14:50 MEZ (Kitco)"
+          },
+          {
+            "n": "Platin",
+            "v": "1.417,73 $",
+            "c": "+3,1 %",
+            "note": "15:09 MEZ (Reuters via Profile News)"
+          },
+          {
+            "n": "Kupfer",
+            "v": "5,47 $/lb",
+            "c": "n. v.",
+            "note": "Future 15:01 MEZ (TheStreet)"
+          },
+          {
+            "n": "Erdgas TTF",
+            "v": "n. v.",
+            "c": "n. v."
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0678",
+            "c": "n. v.",
+            "note": "16:25 MEZ; früh neues Jahrestief bei 1,0662"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "162,77",
+            "c": "n. v.",
+            "note": "16:25 MEZ; schwächster Yen seit Juli"
+          },
+          {
+            "n": "Dollar-Index",
+            "v": "106,46",
+            "c": "±0,0 %",
+            "note": "Tokio, nach +0,3 % am Montag"
+          },
+          {
+            "n": "USD/CNY",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "n. v.",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "48.311 $",
+            "c": "+0,1 %",
+            "note": "13:46 MEZ (Yahoo)"
+          }
+        ],
+        "cfNews": [
+          "Gold erholt sich nur leicht, weil steigende Renditen und ein fester Dollar bremsen; Platin springt um 3 %. Öl schwankt um 90 $ (Brent) zwischen Hormus-Risiken und Hoffnung auf Diplomatie.",
+          "Der Euro markiert ein neues Jahrestief unter 1,067 $, der Yen fällt auf den tiefsten Stand seit Juli."
+        ],
+        "tomorrow": [
+          "Mittwoch, 30.12.: letzter Xetra-Handelstag des Jahres, verkürzt bis 14 Uhr (Schlussauktion). Silvester bleibt Frankfurt geschlossen, nächster Xetra-Handelstag ist Montag, 4.1.2027.",
+          "9 Uhr MEZ: Inflation Spanien (Dezember, vorläufig). Quartalszahlen Gerresheimer (ohne Uhrzeit).",
+          "20 Uhr MEZ: Protokoll der Fed-Sitzung vom 8./9. Dezember. Wichtig für die Frage, ob die Fed im Januar erneut erhöht.",
+          "Außerdem im Blick: Reaktion Chinas auf das US-Chipgesetz (Inkrafttreten Freitag) und weitere Schritte im Kuba-Konflikt. Donnerstag 2:30 Uhr MEZ China-Einkaufsmanagerindex, 14:30 Uhr US-Arbeitslosenanträge."
+        ],
+        "sources": [
+          {
+            "t": "klamm.de: Dax verliert Jahresend-Momentum",
+            "u": "https://www.klamm.de/news/dax-verliert-jahresend-momentum-nur-noch-003-prozent-im-plus-64N20261229144449.html"
+          },
+          {
+            "t": "aktiencheck: DAX Kursliste 29.12.2026",
+            "u": "https://aktiencheck.de/artikel/dax-aktuell-kursliste-29-12-2026"
+          },
+          {
+            "t": "aktiencheck: DAX am Mittag 29.12.2026",
+            "u": "https://aktiencheck.de/artikel/dax-aktuell-29-12-2026-mittag"
+          },
+          {
+            "t": "ariva/dpa-AFX: Börsentag auf einen Blick 29.12.26",
+            "u": "https://www.ariva.de/news/dpa-afx-boersentag-auf-einen-blick-dax-stabil-erwartet-12253269"
+          },
+          {
+            "t": "mlq.ai: European stocks edge up as FTSE 100 reopens",
+            "u": "https://mlq.ai/news/european-stocks-edge-up-as-ftse-100-reopens-and-chipmakers-rebound/"
+          },
+          {
+            "t": "invezz: STOXX 600 nears record high",
+            "u": "https://invezz.com/news/2026/12/29/stoxx-600-nears-record-high-as-energy-and-tech-stocks-lead-europes-rally/"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – Zehnjährige springt auf 3,32 %",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-zehnjaehrige-332-prozent-hoechster-stand-seit-dezember-ezb-29-12"
+          },
+          {
+            "t": "aktiencheck: Italien-Anleihen – Senat beschließt Haushalt 2027",
+            "u": "https://aktiencheck.de/artikel/italien-anleihen-senat-beschliesst-haushalt-2027-btp-spread-zu-bundesanleihen"
+          },
+          {
+            "t": "StockTitan: Stock Market Today Live, December 29, 2026",
+            "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-29-2026"
+          },
+          {
+            "t": "AP via CP24: Wall Street opens mostly lower",
+            "u": "https://cp24.com/news/money/2026/12/29/wall-street-opens-mostly-lower-as-declines-in-travel-and-tech-stocks-weigh-on-market"
+          },
+          {
+            "t": "Zacks via MetaTrader: Stock Market News for Dec 29, 2026",
+            "u": "https://www.metatrader.com/en/news/zacks/5495871-stock-market-news-for-dec-29-2026"
+          },
+          {
+            "t": "FXBrokerTrust: US indices open little changed",
+            "u": "https://www.fxbrokertrust.com/insights/us-major-stock-indices-open-little-changed-on-29-december"
+          },
+          {
+            "t": "TheStreet: Stock Market Today December 29, 2026",
+            "u": "https://pro.thestreet.com/stock-market-today/2026-12-29#update-wp:43777"
+          },
+          {
+            "t": "Kitco: Gold and silver recover as bargain hunters return",
+            "u": "https://www.kitco.com/news/article/2026-12-29/gold-and-silver-recover-bargain-hunters-return-despite-10-year-yield"
+          },
+          {
+            "t": "Profile News: Gold and Oil Prices Today",
+            "u": "https://www.profilenews.com/en/gold-and-oil-prices-december-29-2026/"
+          },
+          {
+            "t": "Yahoo Finance: Stock market today live, Dec 29",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+          },
+          {
+            "t": "The Daily Letter: Dollar pauses near December highs, yen at 162.77",
+            "u": "https://dailyletter.us/story/dollar-pauses-near-december-highs-yen-holds-162-77-after-weakest-print-since-july"
+          },
+          {
+            "t": "MQL5: Market Outlook December 29, 2026",
+            "u": "https://www.mql5.com/en/blogs/post/787362"
+          },
+          {
+            "t": "FinanzNachrichten: Singulus Technologies",
+            "u": "https://www.finanznachrichten.de/nachrichten-aktien/singulus-technologies-ag.htm"
+          },
+          {
+            "t": "FinanzNachrichten: Absturz-Alarm bei Singulus",
+            "u": "https://www.finanznachrichten.de/nachrichten-2026-12/70483253-absturz-alarm-bei-singulus-zu-schnell-zu-hoch-gestiegen-fahnenstange-wann-bricht-sie-die-gefaehrliche-wette-auf-spacex-012.htm"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-28",
       "marketUpdate": {
