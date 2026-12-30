@@ -1,6 +1,405 @@
 {
-  "updated": "2026-12-29T18:00:31+01:00",
+  "updated": "2026-12-30T17:55:27+01:00",
   "editions": [
+    {
+      "date": "2026-12-30",
+      "marketUpdate": {
+        "summary": "Ruhiger letzter Xetra-Handelstag: Der DAX schließt nach dem achten Gewinntag in Folge bei 26.585 Punkten (+0,35 %) und beendet 2026 mit rund +8,6 %, gut 1 % unter dem Rekord. Die Wall Street tritt vor dem Fed-Protokoll (20 Uhr MEZ) auf der Stelle; Öl fällt um 1–2,5 % nach einem großen Lageraufbau in den USA, Cyber-Security-Aktien steigen nach dem Google-Hack.",
+        "highlights": [
+          "DAX schließt das Jahr fast auf Rekordniveau: Schluss 26.585,06 Punkte (+0,35 %) im um 3,5 Stunden verkürzten Handel, achter Gewinntag in Folge. Jahresbilanz 2026 rund +8,6 % (Reuters: +8,5 %), MDAX nur +2,9 %. Gewinner des Jahres im DAX: Bayer, Deutsche Börse, Symrise (je rund +45 bis +50 %); Verlierer: Rheinmetall, Mercedes-Benz, VW (rund −30 bis −45 %). Heute vorn SAP (+1,2 %), hinten Hochtief (−0,9 %). Der Rekord von Mitte November (knapp über 27.000) ist nur gut 1 % entfernt. Xetra ist an Silvester und Neujahr geschlossen.",
+          "Google-Hack treibt Cyber-Security-Aktien, Chipwerte fallen weiter: Nachdem Alphabet gemeldet hatte, dass ein Angreifer Code von zwei Gemini-KI-Modellen kopiert hat, steigen CrowdStrike (rund +4 bis +5,7 %) und Palo Alto Networks (+3 bis +5,4 %) im frühen US-Handel; Okta +6,6 %. Micron fällt um 4,5 % (siebter Verlusttag in Folge), weil sich der Anstieg der Speicherchip-Preise im 1. Quartal 2027 abschwächen soll; in Seoul fielen SK Hynix (−2,9 %) und Samsung (−2,8 %), der KOSPI verlor 1,2 %. In Europa: Kering −3,4 %, weil Konzernchef Luca de Meo die besten Kunden intern als „Verrückte“ und „Melkkühe“ bezeichnet haben soll; Reckitt +1,5 bis +2 % nach einem Vergleich über bis zu 425 Mio. $ im US-Babynahrungs-Streit (Aktienrückkauf ausgesetzt).",
+          "Öl gibt trotz Huthi-Angriffen nach: Brent fällt auf rund 87–88 $ (−1,4 bis −2,5 %), WTI auf rund 77 $ (bis −2,6 %). Grund: Der Verband API meldet für die Woche bis 25.12. einen Anstieg der US-Rohöllager um 8,5 Mio. Barrel (erwartet war ein Rückgang). Die Huthi melden Angriffe auf saudische Energieanlagen (u. a. Jazan, Pumpstation bei Yanbu) und forderten Reedereien auf, sieben saudische Häfen zu meiden; ein Tanker an der Aramco-Raffinerie Jazan wurde getroffen (Besatzung unverletzt). Brent liegt seit dem 22.12. rund 6 % tiefer, im Gesamtjahr aber fast 50 % höher.",
+          "Frühradar (Wiedervorlage): Singulus Technologies (SNG, Deutschland) fällt nach dem gestrigen Sprung über das Jahreshoch auf Tradegate um 9,9 % auf 53,00 € (13:07 Uhr). Eine neue Firmenmeldung gibt es nicht; Kommentare sprechen von einer „Fahnenstange“ im Chart. Auslöser bleibt der SpaceX-Auftrag vom 10.11. (über 60 Mio. €, rund 70 % des erwarteten Jahresumsatzes 2026). Gelaufen: rund +250 % seit dem Tief vom 20.11. (14,95 €), seit Jahresbeginn ein Vielfaches. Marktwert rund 450–500 Mio. € (Schätzung, nicht aus Primärquelle). Größte Risiken: SpaceX ist zugleich Kunde und Geldgeber (Wandelrecht auf bis zu 1,8 Mio. Aktien zu rund 2 € = Verwässerung), dünne Gewinnbasis (9-Monats-EBIT 1,2 Mio. €), CEO-Wechsel am 1.1. (Lars Lieberwirth), sehr hohe Schwankungen (Tagesbewegungen um 10 %). Kursziele: Deutsche Bank 82 €, MPCM 61 €. Hochspekulativ. Kein Top Pick: Marktwert unter 2 Mrd. $ und Tagessprünge über 10 %."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Fed-Protokoll heute 20 Uhr MEZ: Die US-Notenbank hatte im Dezember auf 4,00–4,25 % erhöht. Der Markt preist für Januar eine weitere Erhöhung um 0,25 Prozentpunkte zu rund 85–90 % ein (CME FedWatch). Wirkung: US-Renditen bleiben über 5 %, Dollar auf dem höchsten Stand seit rund 22 Monaten, Aktien warten ab.",
+            "markets": "Anleihen, Dollar, US-Aktien, Gold"
+          },
+          {
+            "scope": "global",
+            "text": "Chip-Exportgesetz der USA tritt am Freitag in Kraft, dazu Hack bei Google-KI. Wirkung: Chip- und Speicherwerte schwach (Micron, SK Hynix, Samsung, KOSPI), Cyber-Security-Aktien gefragt. Der DAX profitiert davon, kaum Chipwerte zu enthalten (Stanzl, Consorsbank: Rüstung, Banken und Industrie statt Halbleiter).",
+            "markets": "Chipwerte USA/Korea/Taiwan, Cyber-Security, DAX relativ"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Öl: großer US-Lageraufbau (API +8,5 Mio. Barrel) wiegt schwerer als die Huthi-Angriffe auf Saudi-Arabien und Zwischenfälle nahe Hormus. Die offiziellen EIA-Lagerdaten kamen heute Nachmittag. Wirkung: Öl −1,4 bis −2,6 %, Energiewerte bremsen, Reisewerte in Europa leicht fester.",
+            "markets": "Öl, Energiewerte, Airlines, Inflationserwartungen"
+          },
+          {
+            "scope": "punktuell",
+            "text": "US-Luftschläge auf Kuba: Die Märkte nehmen sie inzwischen gelassen hin (dpa-AFX: „relativ gelassen aufgenommen“). Reisewerte bleiben anfällig; Papst Leo XIV ruft zu Gesprächen auf.",
+            "markets": "Reise und Kreuzfahrt, Volatilität"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Jahresendhandel mit dünnen Umsätzen (laut Reuters niedrigste des Jahres): Xetra nur bis 14 Uhr, Silvester in Frankfurt, Zürich, Mailand und Tokio geschlossen. Einzelne Kursbewegungen fallen dadurch größer aus.",
+            "markets": "Europa, Nebenwerte"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "DAX und MDAX: Schluss 14:00 Uhr (dpa-AFX via finanzen.at). EuroStoxx 50, FTSE 100, SMI: Mittagsstand 12:05 Uhr (dpa-AFX via finanzen.net). CAC 40: früher Handel (Eurasia Business News). Stoxx 600: 09:07 Uhr MEZ (Reuters). FTSE MIB und IBEX 35: in den gelesenen Quellen nicht genannt.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.585,06",
+                "c": "+0,35 %",
+                "note": "Schluss; 2026: +8,6 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "31.511,05",
+                "c": "+0,01 %",
+                "note": "Schluss; 2026: +2,9 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.311,51",
+                "c": "+0,23 %",
+                "note": "12:05 Uhr; 2026 rund +9 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.412,45",
+                "c": "+0,2 %",
+                "note": "früher Handel"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.970,74",
+                "c": "+0,23 %",
+                "note": "12:05 Uhr"
+              },
+              {
+                "n": "SMI",
+                "v": "15.129,50",
+                "c": "+0,15 %",
+                "note": "12:05 Uhr"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "663,63",
+                "c": "+0,2 %",
+                "note": "09:07 Uhr; laut Bloomberg neunter Gewinntag in Folge"
+              }
+            ],
+            "news": [
+              "Gesundheit und Chemie vorn, Immobilien schwach. Gewinner: SAP +1,2 %, Reckitt +1,5 bis +2 % (US-Vergleich), ASML +0,8 % (SK Hynix kauft für rund 7 Mrd. $ Belichtungsanlagen), Stellantis +0,8 % (verkauft 49 % am US-Batterie-Gemeinschaftsunternehmen StarPlus für rund 760 Mio. € an Samsung SDI). Verlierer: Kering −3,4 %, Hochtief −0,9 %.",
+              "SDAX: Secunet +2,1 % auf 311 €, zeitweise 315,50 € und damit höchster Stand seit Juni 2022. Italiens Senat hat den Haushalt 2027 mit 3,4 % Defizit verabschiedet."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Nikkei und KOSPI: Schluss (FXBrokerTrust, Seoul Economic Daily). Hang Seng und Shanghai laut Eurasia Business News, nicht ausdrücklich als Schluss gekennzeichnet. Japan und Korea haben 2026 beendet und öffnen wieder am 4. Januar.",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "61.060,46",
+                "c": "+0,5 %",
+                "note": "Schluss; 2026: +21,3 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.583,58",
+                "c": "+0,6 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v."
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.723,81",
+                "c": "+1,0 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.177,80",
+                "c": "−1,16 %",
+                "note": "Schluss; 2026: +22,9 %, aber 43 % unter dem Rekord vom 22.6. (9.114,55)"
+              },
+              {
+                "n": "KOSDAQ",
+                "v": "n. v.",
+                "c": "+2,27 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "9.067,80",
+                "c": "−0,1 %",
+                "note": "früher Handel (AP)"
+              }
+            ],
+            "news": [
+              "Chipwerte belasten Seoul (Samsung −2,8 %, SK Hynix −2,9 %), Hongkong und Shanghai erholen sich. Der Nikkei schließt das Jahr mit über 21 % Plus, obwohl er vom Juni-Hoch (72.832) deutlich entfernt ist."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Zwischenstände: S&P 500 und Nasdaq Composite um 10:35 Uhr New York (16:35 MEZ) laut aroundprague.cz (Yahoo-Daten); Nasdaq 100 laut Bloomberg (via swissinfo, 16:37 Uhr). Ein Stand näher an 18 Uhr MEZ lag nicht vor. Vortagesschluss 29.12. laut Eurasia Business News/AP.",
+            "indices": [
+              {
+                "n": "S&P 500 (16:35 MEZ)",
+                "v": "7.391,62",
+                "c": "−0,02 %",
+                "note": "Bloomberg meldet zeitweise −0,2 bis −0,4 %"
+              },
+              {
+                "n": "Nasdaq 100 (ca. 16:35 MEZ)",
+                "v": "n. v.",
+                "c": "−0,4 %",
+                "note": "Bloomberg"
+              },
+              {
+                "n": "Nasdaq Composite (16:35 MEZ)",
+                "v": "24.960,09",
+                "c": "+0,10 %"
+              },
+              {
+                "n": "Dow Jones (16:35 MEZ)",
+                "v": "50.369,24",
+                "c": "−0,17 %"
+              },
+              {
+                "n": "S&P 500 (Schluss 29.12.)",
+                "v": "7.393,40",
+                "c": "−0,34 %"
+              },
+              {
+                "n": "Nasdaq Composite (Schluss 29.12.)",
+                "v": "24.936,33",
+                "c": "−0,61 %"
+              },
+              {
+                "n": "Dow Jones (Schluss 29.12.)",
+                "v": "50.455,94",
+                "c": "−0,05 %"
+              },
+              {
+                "n": "VIX (16:35 MEZ)",
+                "v": "15,48",
+                "c": "−0,5 %"
+              }
+            ],
+            "news": [
+              "Cyber-Security gefragt (CrowdStrike, Palo Alto, Okta), Palantir zeitweise +3,7 % Richtung Rekordschluss; NRG Energy +2 % nach einem 15-jährigen Stromliefervertrag mit einem großen Cloud-Anbieter. Schwach: Micron −4,5 %, Paramount Skydance −4,9 %, Meta −1,2 %, Nvidia −1,1 %. Snap zahlt bis zu 500 Mio. $ zur Beilegung von Klagen zum Kinderschutz.",
+              "Der S&P 500 liegt 2026 rund 8 % im Plus und 5,5 % unter seinem Oktober-Rekord. Die gestrige Auktion siebenjähriger Anleihen brachte 4,985 % Rendite."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "ca. 3,1 %",
+              "c": "n. v.",
+              "note": "Trading Economics 28./29.12."
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,29–3,30 %",
+              "c": "−2 bp",
+              "note": "dpa-AFX 09:56 Uhr 3,29 %, Bloomberg 3,30 %; Vortag 3,32 %; Bund-Future 122,86 (−0,10 %)"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,85 %",
+              "c": "−1 bp",
+              "note": "Vormittag New York"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,06 %",
+              "c": "±0 bp",
+              "note": "Bloomberg 5,06–5,07 %, Yahoo zeitweise 5,08 % (höchster Stand seit fast vier Wochen)"
+            },
+            {
+              "n": "US 30J",
+              "v": "ca. 5,46 %",
+              "c": "n. v."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "n. v.",
+              "c": "n. v."
+            },
+            {
+              "n": "JGB 10J",
+              "v": "ca. 2,7 %",
+              "c": "n. v."
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,08 %",
+              "c": "n. v.",
+              "note": "Bloomberg"
+            }
+          ],
+          "comment": [
+            "Die Bundrendite (Zinsertrag einer zehnjährigen Bundesanleihe) liegt mit rund 3,3 % gut 0,4 Prozentpunkte über dem Jahresanfang (2,85 %); der Höhepunkt war 3,58 % im September. Die EZB steht nach drei Erhöhungen bei 2,75 %; für März sehen Händler eine Erhöhung zu rund 50–60 %.",
+            "US-Kurve: 2 Jahre 4,85 %, 10 Jahre 5,06 %, 30 Jahre rund 5,46 %. Die zehnjährige Rendite war zuvor neun Tage in Folge gestiegen, die längste Serie seit 2017.",
+            "Fed-Erwartung: rund 85–90 % für eine Erhöhung im Januar, Bloomberg zufolge bis zu zwei weitere bis Mitte 2027. Das Protokoll um 20 Uhr MEZ kann diese Wetten bestätigen oder dämpfen.",
+            "Neue Bund-Emissionen: Schatz-Aufstockung am 5.1. (6 Mrd. €), neue zehnjährige Bundesanleihe am 6.1. (5,5 Mrd. €, Fälligkeit Februar 2037)."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent (Feb.)",
+            "v": "ca. 87,2–88,1 $",
+            "c": "−1,4 bis −2,5 %"
+          },
+          {
+            "n": "WTI (Feb.)",
+            "v": "ca. 76,8 $",
+            "c": "−2,6 %"
+          },
+          {
+            "n": "Gold",
+            "v": "3.528,40 $",
+            "c": "−0,4 %",
+            "note": "Kitco Vormittag"
+          },
+          {
+            "n": "Silber",
+            "v": "40,55 $",
+            "c": "−1,3 %"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0610",
+            "c": "−0,2 %",
+            "note": "tiefster Stand seit rund 22 Monaten"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "ca. 162",
+            "c": "−0,3 %",
+            "note": "Yen fester"
+          },
+          {
+            "n": "EUR/CHF",
+            "v": "0,9209",
+            "c": "−0,2 %"
+          },
+          {
+            "n": "GBP/USD",
+            "v": "1,2724",
+            "c": "n. v."
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 48.850 $",
+            "c": "+1,0 bis +1,7 %"
+          }
+        ],
+        "cfNews": [
+          "Öl fällt nach dem großen US-Lageraufbau laut API; die Huthi-Angriffe auf Saudi-Arabien stützen nur kurz. Die US-Notreserve liegt mit 255,7 Mio. Barrel auf dem tiefsten Stand seit 1982.",
+          "Der Dollar steuert auf sein bestes Jahr seit 2024 zu, der Euro fällt auf den tiefsten Stand seit rund 22 Monaten. Gold kommt bei steigenden Zinserwartungen kaum vom Fleck."
+        ],
+        "tomorrow": [
+          "Donnerstag, 31.12. (Silvester): Xetra/Frankfurt, SIX Zürich, Mailand und Tokio geschlossen. London schließt 13:30 Uhr, Euronext (Paris, Amsterdam) 14:05 Uhr. Wall Street handelt regulär bis 22:00 Uhr MEZ, der US-Anleihenmarkt bis 20:00 Uhr.",
+          "02:30 Uhr: China Einkaufsmanagerindizes Dezember (Industrie erwartet 49,4–49,5, Dienstleister 49,7–49,8; unter 50 = Schrumpfung).",
+          "14:30 Uhr: US-Erstanträge auf Arbeitslosenhilfe (erwartet 185.000–190.000, zuvor 181.000).",
+          "Heute Abend nachwirkend: Fed-Protokoll (20:00 Uhr MEZ) – Reaktion an der Wall Street am 31.12.",
+          "Freitag, 1.1.: Börsen weltweit geschlossen. Chip-Exportgesetz der USA tritt in Kraft.",
+          "Montag, 4.1.: Xetra öffnet 9:00 Uhr; Einkaufsmanagerindex Industrie Deutschland (9:55 Uhr), Sentix (10:30 Uhr). Danach: Inflation Deutschland (5.1.), Eurozone (6.1.), US-Arbeitsmarktbericht (8.1.)."
+        ],
+        "sources": [
+          {
+            "t": "finanzen.at (dpa-AFX): Aktien Frankfurt Schluss – Jahresendrally bringt Dax dem Rekordhoch nah",
+            "u": "https://www.finanzen.at/nachrichten/aktien/roundup-aktien-frankfurt-schluss-jahresendrally-bringt-dax-dem-rekordhoch-nah-1036856397"
+          },
+          {
+            "t": "onvista (Reuters): Dax beendet 2026 mit Jahresplus von 8,5 Prozent",
+            "u": "https://www.onvista.de/news/2026/12-30-dax-beendet-2026-mit-jahresplus-von-8-5-prozent-0-20-26598431"
+          },
+          {
+            "t": "finanzen.net (dpa-AFX): Aktien Europa – Leichte Gewinne vor dem Jahresende",
+            "u": "https://www.finanzen.net/nachricht/aktien/aktien-europa-leichte-gewinne-vor-dem-jahresende-16137803"
+          },
+          {
+            "t": "Reuters via WTVB: European shares set for best month since April",
+            "u": "https://wtvbam.com/2026/12/30/european-shares-set-for-best-month-since-april-fed-minutes-eyed/"
+          },
+          {
+            "t": "Bloomberg via swissinfo: Stocks Fall Into Year-End With Fed Minutes Ahead",
+            "u": "https://www.swissinfo.ch/eng/stocks-fall-into-year-end-with-fed-minutes-ahead:-markets-wrap/92612489"
+          },
+          {
+            "t": "aroundprague.cz: Stock Market Today – Dow slips 87 points",
+            "u": "https://aroundprague.cz/en/news/us/stock-market-today-dow-slips-87-points-s-p-500-is-flat-and-nasdaq-edges-up"
+          },
+          {
+            "t": "Eurasia Business News: Wall Street slips ahead of Fed minutes",
+            "u": "https://eurasiabusinessnews.com/2026/12/30/stock-market-today-december-30-2026-wall-street-slips-ahead-of-fed-minutes-as-santa-rally-fades/"
+          },
+          {
+            "t": "Yahoo Finance Live: Stock market today, 30.12.",
+            "u": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-30-dow-sp-500-nasdaq-123530806.html"
+          },
+          {
+            "t": "AP via WSLS: Asian shares are mixed",
+            "u": "https://www.wsls.com/business/2026/12/30/asian-shares-are-mixed-after-a-pullback-in-major-tech-stocks-drags-wall-st-lower/"
+          },
+          {
+            "t": "FXBrokerTrust: Nikkei up 21%, KOSPI nearly 23% as 2026 trading ends",
+            "u": "https://www.fxbrokertrust.com/insights/nikkei-up-21-kospi-nearly-23-as-2026-trading-ends"
+          },
+          {
+            "t": "Seoul Economic Daily: KOSPI ends 2026 at 5,177.80",
+            "u": "https://en.sedaily.com/market/2026/12/30/kospi-ends-2026-at-517780-after-topping-9000"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – letzter Handelstag 2026",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-letzter-handelstag-2026-zehnjaehrige-329-prozent-30-12-2026"
+          },
+          {
+            "t": "aktiencheck: Bundesanleihen – neue Zehnjährige am 6. Januar",
+            "u": "https://aktiencheck.de/artikel/bundesanleihen-neue-zehnjaehrige-6-januar-2027-kupon-rendite"
+          },
+          {
+            "t": "Invezz: Brent and WTI fall after large US crude stock build",
+            "u": "https://invezz.com/en-ae/news/2026/12/30/brent-and-wti-fall-after-large-us-crude-stock-build/"
+          },
+          {
+            "t": "Eastern Herald: Brent crude oil price, December 30, 2026",
+            "u": "https://easternherald.com/market/brent-crude-oil-price-december-30-2026-us-crude-build-houthi-saudi/"
+          },
+          {
+            "t": "aktiencheck: Wirtschaftskalender",
+            "u": "https://aktiencheck.de/artikel/wirtschaftskalender"
+          },
+          {
+            "t": "aktiencheck: Börsenkalender zum Jahreswechsel",
+            "u": "https://aktiencheck.de/artikel/boersenkalender-zum-jahreswechsel-fed-protokoll-silvester-pause"
+          },
+          {
+            "t": "Der Aktionär: Handelszeiten an Silvester und Neujahr",
+            "u": "https://www.deraktionaer.de/artikel/indizes/boerse-an-silvester-und-neujahr-2026-handelszeiten-im-ueberblick-20478488.html"
+          },
+          {
+            "t": "finanznachrichten.de: Singulus Technologies",
+            "u": "https://www.finanznachrichten.de/nachrichten-aktien/singulus-technologies-ag.htm"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-29",
       "marketUpdate": {
