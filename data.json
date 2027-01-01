@@ -1,6 +1,385 @@
 {
-  "updated": "2026-12-31T17:55:19+01:00",
+  "updated": "2027-01-01T18:00:00+01:00",
   "editions": [
+    {
+      "date": "2027-01-01",
+      "marketUpdate": {
+        "summary": "Neujahr: Die Börsen weltweit sind geschlossen, es gibt keine neuen Kurse. Die Lage zum Start ins Jahr ist angespannt: Iran meldet erneut brennende Tanker in der Straße von Hormus, Öl ist zum Jahresschluss um rund 7 % gestiegen, und die zehnjährige US-Rendite schloss 2026 mit 5,21 % so hoch wie seit 1999 nicht mehr.",
+        "highlights": [
+          "Iran und Hormus bleiben das Thema Nummer eins: Irans Militär meldet, mehrere Tanker (je nach Quelle 7 bis 9) hätten in der Straße von Hormus nach Treffern auf Seeminen Feuer gefangen; unabhängig bestätigt ist das nicht, das US-Zentralkommando hat ähnliche Meldungen früher bestritten. Laut einer Zählung des Joint Maritime Information Center wurden seit 1.12. 22 Schiffe in der Meerenge getroffen. Präsident Trump sagt zu neuen Angriffen auf Iran: „No decisions yet.“ Irans Außenminister Araghchi: „Wir sind bereit für Krieg.“ Folge: Brent schloss am 31.12. bei 90,33 $ (+7,1 %), WTI bei 80,87 $ (+5,9 %).",
+          "Rekord-Rendite zum Jahreswechsel: Die zehnjährige US-Staatsanleihe rentierte zum Jahresschluss 5,21 % (+15 Basispunkte am 31.12.; 1 Basispunkt = 0,01 Prozentpunkte), der höchste Jahresendstand seit 1999 und der erste Jahresschluss über 5 % seit 2001. Für Aktien heißt das: Sichere Anleihen werfen viel ab, das drückt auf die Bewertung. Der S&P 500 beendet 2026 mit +6,1 %, dem schwächsten Jahr seit 2022, nach vier Verlustmonaten in Folge.",
+          "Seit heute gilt der US-Zoll von 15 % auf eingeführtes raffiniertes Kupfer (ab 2028: 30 %). Comex-Kupfer war am 31.12. um 10,1 % auf 6,03 $ je Pfund gesprungen. Am Montag zeigt sich, ob der Aufschlag hält; Minenwerte (Freeport, Hudbay, Glencore, Antofagasta) bleiben im Fokus."
+        ],
+        "drivers": [
+          {
+            "scope": "global",
+            "text": "Iran/Hormus: unbestätigte Meldungen über Minentreffer bei Tankern und mögliche neue US-Angriffe. Wirkung: höhere Risikoprämie im Ölpreis, Inflationssorgen, Druck auf Airlines und Reisewerte; Ölkonzerne und Rüstungswerte profitieren. Am Montag ist eine Kurslücke beim Öl möglich.",
+            "markets": "Öl, Anleihen, Airlines, Reisewerte, Energiewerte"
+          },
+          {
+            "scope": "global",
+            "text": "Fed-Zinserhöhungserwartung: Das Fed-Protokoll zeigt, dass fast alle Notenbanker weitere Erhöhungen erwarten (nächste Sitzung 26./27.1.). Wirkung: US-Renditen über 5 %, starker Dollar, Gegenwind für Wachstumsaktien, Gold und Bitcoin.",
+            "markets": "US-Anleihen, Dollar, US-Tech, Gold, Krypto"
+          },
+          {
+            "scope": "punktuell",
+            "text": "US-Kupferzoll tritt heute in Kraft. Wirkung: US-Kupferpreis mit Zollaufschlag gegenüber London, Kostendruck für US-Industrie, Rückenwind für Minenbetreiber.",
+            "markets": "Kupfer, Minenaktien, US-Industrie"
+          },
+          {
+            "scope": "punktuell",
+            "text": "Feiertag: Alle großen Börsen geschlossen, nur Krypto handelt. Dünner Markt über das Wochenende, Nachrichten (Iran, Außenministertreffen in der Region am Sonntag) werden erst am Montag eingepreist.",
+            "markets": "alle Märkte, Krypto"
+          }
+        ],
+        "regions": [
+          {
+            "name": "Europa",
+            "note": "Neujahr: alle Börsen in Europa geschlossen. Gezeigt wird der letzte Schluss (DAX, MDAX, SMI, FTSE MIB: 30.12.; übrige: 31.12.) mit der damaligen Tagesveränderung. Nächster Handel: Montag, 4.1.",
+            "indices": [
+              {
+                "n": "DAX",
+                "v": "26.585,06",
+                "c": "+0,35 %",
+                "note": "Schluss 30.12.; 2026: +8,6 %"
+              },
+              {
+                "n": "MDAX",
+                "v": "31.511,05",
+                "c": "+0,01 %",
+                "note": "Schluss 30.12.; 2026: +2,9 %"
+              },
+              {
+                "n": "EuroStoxx 50",
+                "v": "6.300,81",
+                "c": "−0,17 %",
+                "note": "2026: fast +9 %"
+              },
+              {
+                "n": "CAC 40",
+                "v": "8.377,92",
+                "c": "−0,32 %",
+                "note": "2026: +2,8 %"
+              },
+              {
+                "n": "FTSE 100",
+                "v": "10.954,15",
+                "c": "+0,05 %",
+                "note": "neunter Gewinntag in Folge; 2026: +10,3 %"
+              },
+              {
+                "n": "SMI",
+                "v": "15.105,53",
+                "c": "−0,01 %",
+                "note": "Schluss 30.12.; Zürich heute geschlossen"
+              },
+              {
+                "n": "FTSE MIB",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "Mailand geschlossen"
+              },
+              {
+                "n": "IBEX 35",
+                "v": "n. v.",
+                "c": "−0,3 %",
+                "note": "Investing.com; 2026 Spanien rund +13 %"
+              },
+              {
+                "n": "AEX",
+                "v": "1.146,85",
+                "c": "−0,01 %",
+                "note": "2026: +20,6 %"
+              },
+              {
+                "n": "Stoxx 600",
+                "v": "n. v.",
+                "c": "+0,1 %",
+                "note": "Vortag 663,04; 2026 rund +12 %"
+              }
+            ],
+            "news": [
+              "Heute kein Handel. Europa hat 2026 deutlich besser abgeschnitten als die USA: Stoxx 600 rund +12 %, AEX +20,6 %, FTSE 100 +10,3 %, DAX +8,6 %, Paris knapp +3 %.",
+              "Am Montag drohen Abschläge bei Airlines und Reisewerten, Gewinne bei Öl- und Minenwerten: Seit dem letzten Xetra-Handel (30.12.) ist Brent um rund 7 % gestiegen, und die US-Börsen sind am 31.12. um rund 0,9 % gefallen."
+            ]
+          },
+          {
+            "name": "Asien",
+            "note": "Neujahr: Japan, China, Hongkong, Korea, Taiwan und Australien geschlossen. Gezeigt wird der letzte Schluss (Nikkei, KOSPI: 30.12.; übrige: 31.12.).",
+            "indices": [
+              {
+                "n": "Nikkei 225",
+                "v": "61.060,46",
+                "c": "+0,5 %",
+                "note": "Schluss 30.12.; 2026: +21,3 %"
+              },
+              {
+                "n": "Shanghai Composite",
+                "v": "3.589,09",
+                "c": "+0,15 %",
+                "note": "Mittag; nordfx: spät +0,8 %; 2026 rund −10 %"
+              },
+              {
+                "n": "CSI 300",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "2026 rund −14 % (Reuters)"
+              },
+              {
+                "n": "Hang Seng",
+                "v": "22.773,48",
+                "c": "+0,22 %",
+                "note": "2026: −11,2 %, erstes Verlustjahr nach zwei Gewinnjahren"
+              },
+              {
+                "n": "Hang Seng Tech",
+                "v": "3.528,55",
+                "c": "+0,09 %",
+                "note": "2026 rund −36 %"
+              },
+              {
+                "n": "KOSPI",
+                "v": "5.177,80",
+                "c": "−1,16 %",
+                "note": "Schluss 30.12.; 2026 rund +23 %"
+              },
+              {
+                "n": "Taiex",
+                "v": "38.842,78",
+                "c": "−0,60 %",
+                "note": "2026 rund +34 %"
+              },
+              {
+                "n": "ASX 200",
+                "v": "8.994,5",
+                "c": "−0,90 %",
+                "note": "2026: +3,2 %"
+              }
+            ],
+            "news": [
+              "Heute kein Handel. 2026 lief Asien auseinander: Taiwan, Korea und Japan mit +20 bis +34 %, Hongkong und China mit −10 bis −14 %.",
+              "Chinas offizieller Einkaufsmanagerindex (Umfrage unter Einkäufern, über 50 = Wachstum) lag zuletzt bei 49,5 für die Industrie: leichte Schrumpfung."
+            ]
+          },
+          {
+            "name": "USA",
+            "note": "Neujahr: Wall Street geschlossen, daher kein Zwischenstand um 18 Uhr. Gezeigt sind die endgültigen Schlusskurse vom 31.12.2026 (CEO Economy, StockTitan). Nasdaq 100: kein Indexstand in den Quellen (Fonds QQQ −1,06 %). Handel wieder ab Montag, 4.1., 15:30 Uhr MEZ.",
+            "indices": [
+              {
+                "n": "S&P 500 (Schluss 31.12.)",
+                "v": "7.265,61",
+                "c": "−0,90 %",
+                "note": "2026: +6,14 %; Dezember −1,08 %, vierter Verlustmonat in Folge"
+              },
+              {
+                "n": "Nasdaq Composite (Schluss 31.12.)",
+                "v": "24.493,17",
+                "c": "−0,96 %",
+                "note": "2026: +5,38 %"
+              },
+              {
+                "n": "Nasdaq 100",
+                "v": "n. v.",
+                "c": "n. v.",
+                "note": "QQQ −1,06 %"
+              },
+              {
+                "n": "Dow Jones (Schluss 31.12.)",
+                "v": "49.520,78",
+                "c": "−0,88 %",
+                "note": "2026: +3,03 %"
+              },
+              {
+                "n": "Russell 2000 (Nebenwerte)",
+                "v": "2.621,44",
+                "c": "−0,90 %",
+                "note": "2026: +5,62 %; Dezember −4,72 %"
+              },
+              {
+                "n": "Philadelphia-Chipindex",
+                "v": "9.339,92",
+                "c": "−1,60 %",
+                "note": "2026: +31,9 %"
+              },
+              {
+                "n": "VIX (Angstbarometer)",
+                "v": "17,69",
+                "c": "+5,2 %"
+              }
+            ],
+            "news": [
+              "Vierter Verlusttag in Folge zum Jahresende. Nur Energie im Plus; Industrie und Technik je rund −1,4 %. Kupferwerte stark (Freeport +12,5 %, Hudbay +13,1 %), Airlines und Kreuzfahrt schwach (JetBlue −13,1 %, Frontier −10,3 %, Norwegian −5,1 %).",
+              "Jahresbilanz 2026: bester S&P-500-Wert Moderna (+765 %), schwächster Fair Isaac (−65 %); Chipindex +32 %, Nvidia dagegen im Minus."
+            ]
+          }
+        ],
+        "bonds": {
+          "rows": [
+            {
+              "n": "Bund 2J",
+              "v": "ca. 3,1 %",
+              "c": "n. v.",
+              "note": "letzter Stand Ende Dezember (Trading Economics); heute kein Handel"
+            },
+            {
+              "n": "Bund 10J",
+              "v": "3,29 %",
+              "c": "±0 bp",
+              "note": "Jahresschluss 2026; 2026 rund +44 bp"
+            },
+            {
+              "n": "US 2J",
+              "v": "4,98 %",
+              "c": "+15 bp",
+              "note": "Schluss 31.12. (CEO Economy)"
+            },
+            {
+              "n": "US 10J",
+              "v": "5,21 %",
+              "c": "+15 bp",
+              "note": "Schluss 31.12.; höchster Jahresendstand seit 1999; Spanne 2026: 3,97–5,31 %"
+            },
+            {
+              "n": "US 30J",
+              "v": "5,59 %",
+              "c": "+12 bp",
+              "note": "Schluss 31.12."
+            },
+            {
+              "n": "Italien-Spread (BTP–Bund)",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "kein Stand in den Quellen"
+            },
+            {
+              "n": "JGB 10J",
+              "v": "n. v.",
+              "c": "n. v.",
+              "note": "Tokio geschlossen; zuletzt ca. 2,7 %"
+            },
+            {
+              "n": "UK Gilt 10J",
+              "v": "5,14 %",
+              "c": "+7 bp",
+              "note": "Stand 31.12. (Bloomberg)"
+            }
+          ],
+          "comment": [
+            "Heute kein Anleihehandel. Die US-Kurve hat sich am letzten Handelstag parallel nach oben verschoben: Zwei- und zehnjährige Rendite je +15 bp. Der Abstand zwischen 10J und 2J bleibt mit rund 0,23 Prozentpunkten klein.",
+            "Treiber sind Öl- und Kupferpreise (Inflation) und die Erwartung weiterer Fed-Erhöhungen; Händler sehen eine Erhöhung im Januar als wahrscheinlich.",
+            "Nächste Woche wichtig für Anleihen: Inflation Deutschland (5.1.) und Eurozone (6.1., erwartet 3,7 %), US-Arbeitsmarktbericht (8.1.). Bund-Emissionen: Schatz-Aufstockung 5.1., neue zehnjährige Bundesanleihe 6.1."
+          ]
+        },
+        "commodities": [
+          {
+            "n": "Brent (März)",
+            "v": "90,33 $",
+            "c": "+7,1 %",
+            "note": "Schluss 31.12.; 2026 rund +48 %, stärkstes Jahr seit 2021"
+          },
+          {
+            "n": "WTI (Feb.)",
+            "v": "80,87 $",
+            "c": "+5,9 %",
+            "note": "Schluss 31.12.; 2026 rund +41 %"
+          },
+          {
+            "n": "Gold (Comex)",
+            "v": "3.588,90 $",
+            "c": "n. v.",
+            "note": "Schluss 31.12.; Spot ca. 3.576 $; 2026 rund −17 %"
+          },
+          {
+            "n": "Kupfer (Comex März)",
+            "v": "6,03 $/lb",
+            "c": "+10,1 %",
+            "note": "Schluss 31.12.; Zoll ab heute"
+          },
+          {
+            "n": "Silber",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "31.12. früh 42,51 $ (+4,8 %)"
+          }
+        ],
+        "fx": [
+          {
+            "n": "EUR/USD",
+            "v": "1,0552",
+            "c": "n. v.",
+            "note": "1.1. früh, dünner Feiertagshandel; Spanne 31.12.: 1,0537–1,0612"
+          },
+          {
+            "n": "USD/JPY",
+            "v": "n. v.",
+            "c": "n. v.",
+            "note": "zuletzt ca. 162,5"
+          },
+          {
+            "n": "Bitcoin",
+            "v": "ca. 49.300 $",
+            "c": "n. v.",
+            "note": "1.1. 07:41 Uhr MEZ; Spanne 31.12.: ca. 48.800–51.600 $; 2026 rund −41 %"
+          }
+        ],
+        "cfNews": [
+          "Rohstoffe heute ohne Handel. Öl geht mit einem kräftigen Risikoaufschlag ins neue Jahr; der Reuters-Prognoseschnitt für 2027 liegt bei nur 82 $ (Brent) wegen eines erwarteten Angebotsüberschusses.",
+          "Der Euro liegt nahe seinem 52-Wochen-Tief bei gut 1,05 $; Comex-Gold öffnet wieder Sonntag, 3.1., um Mitternacht MEZ."
+        ],
+        "tomorrow": [
+          "Wochenende: Iran plant für Sonntag ein Treffen regionaler Außenminister; Entscheidung der USA über neue Angriffe offen. Öl kann am Montag mit einer Lücke öffnen.",
+          "Montag, 4.1.: Xetra, London und New York handeln wieder. 09:55 Uhr Einkaufsmanagerindex Industrie Deutschland (final, erwartet 52,1), 10:00 Uhr Eurozone (52,1), 10:30 Uhr Sentix-Konjunkturindex (erwartet 1,0), 16:00 Uhr US-Bauausgaben. CES in Las Vegas mit Medientagen (4./5.1.).",
+          "Montag ist auch Picks-Tag: Top Picks der Woche, Erfolgsbilanz und Watchlist-Update.",
+          "Weitere Woche: 5.1. Inflation Deutschland (14:00 Uhr, erwartet 2,9 %) und ISM Industrie USA (16:00 Uhr, 55,1); 6.1. Inflation Eurozone (11:00 Uhr, 3,7 %), ADP (14:15 Uhr), Constellation Brands nach US-Schluss; 7.1. ISM Dienste (16:00 Uhr); 8.1. US-Arbeitsmarktbericht (14:30 Uhr, erwartet +70.000 Stellen, Quote 4,1 %)."
+        ],
+        "sources": [
+          {
+            "t": "CEO Economy: NYSE market close 31.12.2026",
+            "u": "https://ceoeconomy.com/article/nyse-market-close-2026-12-31"
+          },
+          {
+            "t": "StockTitan: Stock Market Today, 31.12.2026",
+            "u": "https://www.stocktitan.net/articles/stock-market-today-live-december-31-2026"
+          },
+          {
+            "t": "The Bay Area Brief: Wall Street 2026 final close",
+            "u": "https://thebayareabrief.com/articles/wall-street-2026-final-close-sp500-7266-dow-49521-longest-monthly-skid-2011-dec-31-2026"
+          },
+          {
+            "t": "Advisor Perspectives: Treasury Yields Snapshot 31.12.2026",
+            "u": "https://www.advisorperspectives.com/dshort/updates/2026/12/31/treasury-yields-snapshot-december-31-2026"
+          },
+          {
+            "t": "Business Standard (Reuters): Iran says it is ready for renewed war",
+            "u": "https://www.business-standard.com/world-news/iran-says-it-is-ready-for-renewed-war-as-trump-weighs-resuming-strikes-127010100115_1.html"
+          },
+          {
+            "t": "Energy News Beat: Iran's president says oil sales halted",
+            "u": "https://energynewsbeat.co/crude-oil/irans-president-says-oil-sales-halted-as-rial-falls-past-3-million-to-the-dollar/"
+          },
+          {
+            "t": "Particle: Oil rises sharply after Iran reports tanker fires",
+            "u": "https://particle.news/story/oil-rises-sharply-after-iran-reports-tanker-fires-in-strait-of-hormuz"
+          },
+          {
+            "t": "ANC Stock Investments: Gold, EUR/USD, Bitcoin 1.1.2027",
+            "u": "https://ancstockinvestments.com/blog/2027/01/01/gold-eurusd-bitcoin-analysis-today-1-january-2027-daily-market-outlook/"
+          },
+          {
+            "t": "FX Leaders: Week Ahead – US Jobs Report, ISM, Eurozone Inflation",
+            "u": "https://www.fxleaders.com/news/2027/01/01/week-ahead-us-jobs-report-nfp-ism-eurozone-inflation/"
+          },
+          {
+            "t": "Admirals: Week Ahead 4.–8. Januar 2027",
+            "u": "https://admiralmarkets.com/analytics/traders-blog/week-ahead-4-january-2027"
+          },
+          {
+            "t": "Ausgabe 31.12.2026 (Europa-, Asien- und Bund-Stände)",
+            "u": "https://eric9427.github.io/daily-stock-ideas/"
+          }
+        ]
+      }
+    },
     {
       "date": "2026-12-31",
       "marketUpdate": {
